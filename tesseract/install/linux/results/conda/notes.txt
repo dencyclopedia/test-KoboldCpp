@@ -1,4 +1,4 @@
-rootfs_kb_before=586016
-conda_kb_before=419388
-conda_kb_after=815616
-rootfs_kb_after=982268
+rootfs_kb_before=585936
+conda_kb_before=419396
+conda_kb_after=816568
+rootfs_kb_after=983132

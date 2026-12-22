@@ -9,12 +9,12 @@ tesseract: not installed
 sh: 1: tesseract: not found
 [1;32mroot@debian-12[0m:[1;34m/[0m# apt-get update
 0% [Working]            Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
-0% [1 InRelease 17.1 kB/151 kB 11%]                                   0% [Working]            Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
-0% [2 InRelease 11.4 kB/55.4 kB 21%]                                    0% [Working]            Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
-0% [3 InRelease 0 B/34.8 kB 0%]                               0% [Working]0% [Working]            Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
-0% [4 Packages 15.6 kB/8790 kB 0%]                                  0% [4 Packages 328 kB/8790 kB 4%]40% [4 Packages 2933 kB/8790 kB 33%]                                    90% [Working]90% [4 Packages store 0 B] [Waiting for headers]                                                Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
-90% [4 Packages store 0 B] [5 Packages 6924 B/6924 B 100%]                                                          90% [4 Packages store 0 B] [Waiting for headers]                                                Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [383 kB]
-90% [4 Packages store 0 B] [6 Packages 44.3 kB/383 kB 12%]                                                          93% [4 Packages store 0 B]93% [4 Packages store 0 B]                          96% [Working]96% [5 Packages store 0 B]                          98% [Working]98% [6 Packages store 0 B]                          100% [Working]              Fetched 9422 kB in 1s (10.2 MB/s)
+0% [1 InRelease 16.4 kB/151 kB 11%]                                   0% [Working]            Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+0% [2 InRelease 32.8 kB/55.4 kB 59%]                                    0% [Working]            Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [34.8 kB]
+0% [3 InRelease 32.8 kB/34.8 kB 94%]                                    0% [Working]0% [Working]            Get:4 http://deb.debian.org/debian bookworm/main amd64 Packages [8790 kB]
+0% [4 Packages 14.3 kB/8790 kB 0%]                                  0% [4 Packages 594 kB/8790 kB 7%]71% [4 Packages 6532 kB/8790 kB 74%]                                    90% [Working]90% [4 Packages store 0 B] [Waiting for headers]                                                Get:5 http://deb.debian.org/debian bookworm-updates/main amd64 Packages [6924 B]
+90% [4 Packages store 0 B] [5 Packages 0 B/6924 B 0%]                                                     Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [385 kB]
+91% [4 Packages store 0 B] [6 Packages 78.0 kB/385 kB 20%]                                                          93% [4 Packages store 0 B]93% [4 Packages store 0 B]                          96% [Working]96% [5 Packages store 0 B]                          98% [Working]98% [6 Packages store 0 B]                          100% [Working]              Fetched 9424 kB in 1s (10.2 MB/s)
 Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 94%Reading package lists... 94%Reading package lists... 95%Reading package lists... 95%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
 [1;32mroot@debian-12[0m:[1;34m/[0m# apt-cache policy tesseract-ocr
 tesseract-ocr:
@@ -48,81 +48,81 @@ The following NEW packages will be installed:
   libsasl2-2 libsasl2-modules libsasl2-modules-db libssh2-1 libssl3 libtesseract5 libthai-data libthai0 libtiff6
   libwebp7 libwebpmux3 libx11-6 libx11-data libxau6 libxcb-render0 libxcb-shm0 libxcb1 libxdmcp6 libxext6 libxml2
   libxrender1 openssl publicsuffix shared-mime-info tesseract-ocr tesseract-ocr-eng tesseract-ocr-osd xdg-user-dirs
-0 upgraded, 71 newly installed, 0 to remove and 5 not upgraded.
+0 upgraded, 71 newly installed, 0 to remove and 0 not upgraded.
 Need to get 36.9 MB of archives.
 After this operation, 120 MB of additional disk space will be used.
 0% [Working]            Get:1 http://deb.debian.org/debian-security bookworm-security/main amd64 libssl3 amd64 3.0.22-1~deb12u2 [2040 kB]
-0% [1 libssl3 17.1 kB/2040 kB 1%]                                 5% [Working]            Get:2 http://deb.debian.org/debian-security bookworm-security/main amd64 openssl amd64 3.0.22-1~deb12u2 [1442 kB]
-5% [2 openssl 0 B/1442 kB 0%]                             8% [Working]            Get:3 http://deb.debian.org/debian-security bookworm-security/main amd64 ca-certificates all 20250419~deb12u2 [161 kB]
-8% [3 ca-certificates 11.4 kB/161 kB 7%]                                        9% [Working]            Get:4 http://deb.debian.org/debian bookworm/main amd64 krb5-locales all 1.20.1-2+deb12u5 [63.5 kB]
-9% [4 krb5-locales 46.3 kB/63.5 kB 73%]                                       9% [Waiting for headers]                        Get:5 http://deb.debian.org/debian-security bookworm-security/main amd64 libexpat1 amd64 2.5.0-1+deb12u5 [108 kB]
-9% [5 libexpat1 47.5 kB/108 kB 44%]                                   10% [Waiting for headers]                         Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 libbrotli1 amd64 1.0.9-2+deb12u1 [275 kB]
-10% [6 libbrotli1 45.1 kB/275 kB 16%]                                     11% [Waiting for headers]                         Get:7 http://deb.debian.org/debian-security bookworm-security/main amd64 libpng16-16 amd64 1.6.39-2+deb12u6 [277 kB]
-11% [7 libpng16-16 27.8 kB/277 kB 10%]                                      11% [Waiting for headers]                         Get:8 http://deb.debian.org/debian bookworm/main amd64 libfreetype6 amd64 2.12.1+dfsg-5+deb12u4 [398 kB]
-11% [8 libfreetype6 2843 B/398 kB 1%]                                     13% [Working]             Get:9 http://deb.debian.org/debian bookworm/main amd64 fonts-dejavu-core all 2.37-6 [1068 kB]
-13% [9 fonts-dejavu-core 13.5 kB/1068 kB 1%]                                            15% [Waiting for headers]                         Get:10 http://deb.debian.org/debian bookworm/main amd64 fontconfig-config amd64 2.14.1-4 [315 kB]
-15% [10 fontconfig-config 43.3 kB/315 kB 14%]                                             16% [Waiting for headers]                         Get:11 http://deb.debian.org/debian bookworm/main amd64 libfontconfig1 amd64 2.14.1-4 [386 kB]
-16% [11 libfontconfig1 55.4 kB/386 kB 14%]                                          17% [Waiting for headers]                         Get:12 http://deb.debian.org/debian bookworm/main amd64 fontconfig amd64 2.14.1-4 [449 kB]
-17% [12 fontconfig 0 B/449 kB 0%]                                 19% [Working]             Get:13 http://deb.debian.org/debian bookworm/main amd64 libicu72 amd64 72.1-3+deb12u1 [9376 kB]
-19% [13 libicu72 21.3 kB/9376 kB 0%]                                    39% [Waiting for headers]                         Get:14 http://deb.debian.org/debian bookworm/main amd64 libxml2 amd64 2.9.14+dfsg-1.3~deb12u6 [689 kB]
-39% [14 libxml2 16.0 kB/689 kB 2%]                                  41% [Waiting for headers]                         Get:15 http://deb.debian.org/debian-security bookworm-security/main amd64 libarchive13 amd64 3.6.2-1+deb12u5 [345 kB]
-41% [15 libarchive13 8192 B/345 kB 2%]                                      42% [Waiting for headers]                         Get:16 http://deb.debian.org/debian bookworm/main amd64 libbsd0 amd64 0.11.7-2 [117 kB]
-42% [16 libbsd0 28.8 kB/117 kB 25%]                                   42% [Working]             Get:17 http://deb.debian.org/debian bookworm/main amd64 libpixman-1-0 amd64 0.42.2-1 [546 kB]
-43% [17 libpixman-1-0 41.8 kB/546 kB 8%]                                        44% [Working]             Get:18 http://deb.debian.org/debian bookworm/main amd64 libxau6 amd64 1:1.0.9-1 [19.7 kB]
-44% [18 libxau6 19.7 kB/19.7 kB 100%]                                     44% [Waiting for headers]                         Get:19 http://deb.debian.org/debian bookworm/main amd64 libxdmcp6 amd64 1:1.1.2-3 [26.3 kB]
-45% [Waiting for headers]                         Get:20 http://deb.debian.org/debian bookworm/main amd64 libxcb1 amd64 1.15-1 [144 kB]
-45% [20 libxcb1 37.9 kB/144 kB 26%]                                   45% [Waiting for headers]                         Get:21 http://deb.debian.org/debian bookworm/main amd64 libx11-data all 2:1.8.4-2+deb12u2 [292 kB]
-45% [21 libx11-data 32.8 kB/292 kB 11%]                                       46% [Waiting for headers]                         Get:22 http://deb.debian.org/debian bookworm/main amd64 libx11-6 amd64 2:1.8.4-2+deb12u2 [760 kB]
-46% [22 libx11-6 24.6 kB/760 kB 3%]                                   48% [Waiting for headers]                         Get:23 http://deb.debian.org/debian bookworm/main amd64 libxcb-render0 amd64 1.15-1 [115 kB]
-48% [23 libxcb-render0 0 B/115 kB 0%]                                     49% [Waiting for headers]                         Get:24 http://deb.debian.org/debian bookworm/main amd64 libxcb-shm0 amd64 1.15-1 [105 kB]
-49% [24 libxcb-shm0 0 B/105 kB 0%]                                  49% [Waiting for headers]                         Get:25 http://deb.debian.org/debian bookworm/main amd64 libxext6 amd64 2:1.3.4-1+b1 [52.9 kB]
-49% [25 libxext6 52.9 kB/52.9 kB 100%]                                      50% [Working]             Get:26 http://deb.debian.org/debian bookworm/main amd64 libxrender1 amd64 1:0.9.10-1.1 [33.2 kB]
-50% [26 libxrender1 33.2 kB/33.2 kB 100%]                                         50% [Working]             Get:27 http://deb.debian.org/debian bookworm/main amd64 libcairo2 amd64 1.16.0-7 [575 kB]
-50% [27 libcairo2 0 B/575 kB 0%]                                51% [Waiting for headers]                         Get:28 http://deb.debian.org/debian bookworm/main amd64 libkrb5support0 amd64 1.20.1-2+deb12u5 [33.2 kB]
-51% [28 libkrb5support0 33.2 kB/33.2 kB 100%]                                             Get:29 http://deb.debian.org/debian bookworm/main amd64 libk5crypto3 amd64 1.20.1-2+deb12u5 [79.7 kB]
-                                             52% [29 libk5crypto3 54.5 kB/79.7 kB 68%]                                         52% [Working]             Get:30 http://deb.debian.org/debian bookworm/main amd64 libkeyutils1 amd64 1.6.3-2 [8808 B]
-52% [30 libkeyutils1 8808 B/8808 B 100%]                                        52% [Working]             Get:31 http://deb.debian.org/debian bookworm/main amd64 libkrb5-3 amd64 1.20.1-2+deb12u5 [332 kB]
-53% [31 libkrb5-3 59.7 kB/332 kB 18%]                                     53% [Waiting for headers]                         Get:32 http://deb.debian.org/debian bookworm/main amd64 libgssapi-krb5-2 amd64 1.20.1-2+deb12u5 [135 kB]
-54% [32 libgssapi-krb5-2 54.4 kB/135 kB 40%]                                            54% [Waiting for headers]                         Get:33 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg-10+deb12u1 [20.5 kB]
-54% [33 libsasl2-modules-db 20.5 kB/20.5 kB 100%]                                                 54% [Working]             Get:34 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-2 amd64 2.1.28+dfsg-10+deb12u1 [59.9 kB]
-54% [34 libsasl2-2 27.1 kB/59.9 kB 45%]                                       55% [Working]             Get:35 http://deb.debian.org/debian bookworm/main amd64 libldap-2.5-0 amd64 2.5.13+dfsg-5 [183 kB]
-55% [35 libldap-2.5-0 0 B/183 kB 0%]                                    55% [Waiting for headers]                         Get:36 http://deb.debian.org/debian bookworm/main amd64 libnghttp2-14 amd64 1.52.0-1+deb12u3 [72.4 kB]
-56% [36 libnghttp2-14 45.4 kB/72.4 kB 63%]                                          56% [Working]             Get:37 http://deb.debian.org/debian bookworm/main amd64 libpsl5 amd64 0.21.2-1 [58.7 kB]
-56% [37 libpsl5 36.9 kB/58.7 kB 63%]                                    56% [Working]             Get:38 http://deb.debian.org/debian bookworm/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b2 [60.8 kB]
-56% [38 librtmp1 11.2 kB/60.8 kB 18%]                                     57% [Working]             Get:39 http://deb.debian.org/debian-security bookworm-security/main amd64 libssh2-1 amd64 1.10.0-3+deb12u1 [176 kB]
-57% [39 libssh2-1 47.9 kB/176 kB 27%]                                     57% [Waiting for headers]                         Get:40 http://deb.debian.org/debian bookworm/main amd64 libcurl4 amd64 7.88.1-10+deb12u15 [392 kB]
-57% [40 libcurl4 35.0 kB/392 kB 9%]                                   59% [Waiting for headers]                         Get:41 http://deb.debian.org/debian bookworm/main amd64 libdatrie1 amd64 0.2.13-2+b1 [43.3 kB]
-59% [41 libdatrie1 35.2 kB/43.3 kB 81%]                                       59% [Working]             Get:42 http://deb.debian.org/debian bookworm/main amd64 libdeflate0 amd64 1.14-1 [61.4 kB]
-59% [42 libdeflate0 24.1 kB/61.4 kB 39%]                                        59% [Working]             Get:43 http://deb.debian.org/debian bookworm/main amd64 libfribidi0 amd64 1.0.8-2.1 [65.0 kB]
-59% [43 libfribidi0 8568 B/65.0 kB 13%]                                       60% [Waiting for headers]                         Get:44 http://deb.debian.org/debian bookworm/main amd64 libgif7 amd64 5.2.1-2.5+deb12u1 [43.0 kB]
-60% [44 libgif7 24.3 kB/43.0 kB 57%]                                    60% [Waiting for headers]                         Get:45 http://deb.debian.org/debian bookworm/main amd64 libglib2.0-0 amd64 2.74.6-2+deb12u9 [1403 kB]
-60% [45 libglib2.0-0 27.1 kB/1403 kB 2%]                                        63% [Waiting for headers]                         Get:46 http://deb.debian.org/debian bookworm/main amd64 libglib2.0-data all 2.74.6-2+deb12u9 [1211 kB]
-64% [46 libglib2.0-data 21.3 kB/1211 kB 2%]                                           66% [Waiting for headers]                         Get:47 http://deb.debian.org/debian bookworm/main amd64 libgomp1 amd64 12.2.0-14+deb12u1 [116 kB]
-66% [47 libgomp1 32.6 kB/116 kB 28%]                                    67% [Waiting for headers]                         Get:48 http://deb.debian.org/debian bookworm/main amd64 libgraphite2-3 amd64 1.3.14-1+deb12u1 [74.6 kB]
-67% [48 libgraphite2-3 47.1 kB/74.6 kB 63%]                                           67% [Working]             Get:49 http://deb.debian.org/debian bookworm/main amd64 libharfbuzz0b amd64 6.0.0+dfsg-3 [1945 kB]
-67% [49 libharfbuzz0b 37.2 kB/1945 kB 2%]                                         72% [Waiting for headers]                         Get:50 http://deb.debian.org/debian bookworm/main amd64 libjbig0 amd64 2.1-6.1 [31.7 kB]
+0% [1 libssl3 14.3 kB/2040 kB 1%]                                 5% [Working]            Get:2 http://deb.debian.org/debian-security bookworm-security/main amd64 openssl amd64 3.0.22-1~deb12u2 [1442 kB]
+5% [2 openssl 8568 B/1442 kB 1%]                                8% [Waiting for headers]                        Get:3 http://deb.debian.org/debian-security bookworm-security/main amd64 ca-certificates all 20250419~deb12u2 [161 kB]
+8% [3 ca-certificates 12.4 kB/161 kB 8%]                                        9% [Waiting for headers]                        Get:4 http://deb.debian.org/debian bookworm/main amd64 krb5-locales all 1.20.1-2+deb12u5 [63.5 kB]
+9% [4 krb5-locales 0 B/63.5 kB 0%]                                  9% [Waiting for headers]                        Get:5 http://deb.debian.org/debian-security bookworm-security/main amd64 libexpat1 amd64 2.5.0-1+deb12u6 [111 kB]
+9% [5 libexpat1 48.4 kB/111 kB 44%]                                   10% [Working]             Get:6 http://deb.debian.org/debian-security bookworm-security/main amd64 libbrotli1 amd64 1.0.9-2+deb12u1 [275 kB]
+10% [6 libbrotli1 2331 B/275 kB 1%]                                   11% [Waiting for headers]                         Get:7 http://deb.debian.org/debian-security bookworm-security/main amd64 libpng16-16 amd64 1.6.39-2+deb12u6 [277 kB]
+11% [7 libpng16-16 26.1 kB/277 kB 9%]                                     11% [Working]             Get:8 http://deb.debian.org/debian bookworm/main amd64 libfreetype6 amd64 2.12.1+dfsg-5+deb12u4 [398 kB]
+11% [8 libfreetype6 15.8 kB/398 kB 4%]                                      13% [Working]             Get:9 http://deb.debian.org/debian bookworm/main amd64 fonts-dejavu-core all 2.37-6 [1068 kB]
+13% [9 fonts-dejavu-core 10.6 kB/1068 kB 1%]                                            15% [Waiting for headers]                         Get:10 http://deb.debian.org/debian bookworm/main amd64 fontconfig-config amd64 2.14.1-4 [315 kB]
+15% [10 fontconfig-config 8242 B/315 kB 3%]                                           16% [Waiting for headers]                         Get:11 http://deb.debian.org/debian bookworm/main amd64 libfontconfig1 amd64 2.14.1-4 [386 kB]
+16% [11 libfontconfig1 20.4 kB/386 kB 5%]                                         17% [Working]             Get:12 http://deb.debian.org/debian bookworm/main amd64 fontconfig amd64 2.14.1-4 [449 kB]
+17% [12 fontconfig 16.4 kB/449 kB 4%]                                     19% [Waiting for headers]                         Get:13 http://deb.debian.org/debian bookworm/main amd64 libicu72 amd64 72.1-3+deb12u1 [9376 kB]
+19% [13 libicu72 35.9 kB/9376 kB 0%]                                    39% [Waiting for headers]                         Get:14 http://deb.debian.org/debian bookworm/main amd64 libxml2 amd64 2.9.14+dfsg-1.3~deb12u6 [689 kB]
+39% [14 libxml2 30.6 kB/689 kB 4%]                                  41% [Waiting for headers]                         Get:15 http://deb.debian.org/debian-security bookworm-security/main amd64 libarchive13 amd64 3.6.2-1+deb12u5 [345 kB]
+41% [15 libarchive13 65.5 kB/345 kB 19%]                                        42% [Waiting for headers]                         Get:16 http://deb.debian.org/debian bookworm/main amd64 libbsd0 amd64 0.11.7-2 [117 kB]
+42% [16 libbsd0 25.9 kB/117 kB 22%]                                   42% [Working]             Get:17 http://deb.debian.org/debian bookworm/main amd64 libpixman-1-0 amd64 0.42.2-1 [546 kB]
+43% [17 libpixman-1-0 38.9 kB/546 kB 7%]                                        44% [Waiting for headers]                         Get:18 http://deb.debian.org/debian bookworm/main amd64 libxau6 amd64 1:1.0.9-1 [19.7 kB]
+44% [18 libxau6 19.7 kB/19.7 kB 100%]                                     Get:19 http://deb.debian.org/debian bookworm/main amd64 libxdmcp6 amd64 1:1.1.2-3 [26.3 kB]
+                                     45% [Waiting for headers]                         Get:20 http://deb.debian.org/debian bookworm/main amd64 libxcb1 amd64 1.15-1 [144 kB]
+45% [20 libxcb1 35.0 kB/144 kB 24%]                                   45% [Waiting for headers]                         Get:21 http://deb.debian.org/debian bookworm/main amd64 libx11-data all 2:1.8.4-2+deb12u2 [292 kB]
+45% [21 libx11-data 51.1 kB/292 kB 18%]                                       46% [Waiting for headers]                         Get:22 http://deb.debian.org/debian bookworm/main amd64 libx11-6 amd64 2:1.8.4-2+deb12u2 [760 kB]
+46% [22 libx11-6 20.7 kB/760 kB 3%]                                   48% [Waiting for headers]                         Get:23 http://deb.debian.org/debian bookworm/main amd64 libxcb-render0 amd64 1.15-1 [115 kB]
+48% [23 libxcb-render0 17.0 kB/115 kB 15%]                                          49% [Waiting for headers]                         Get:24 http://deb.debian.org/debian bookworm/main amd64 libxcb-shm0 amd64 1.15-1 [105 kB]
+49% [24 libxcb-shm0 12.9 kB/105 kB 12%]                                       49% [Waiting for headers]                         Get:25 http://deb.debian.org/debian bookworm/main amd64 libxext6 amd64 2:1.3.4-1+b1 [52.9 kB]
+49% [25 libxext6 37.8 kB/52.9 kB 71%]                                     Get:26 http://deb.debian.org/debian bookworm/main amd64 libxrender1 amd64 1:0.9.10-1.1 [33.2 kB]
+                                     Get:27 http://deb.debian.org/debian bookworm/main amd64 libcairo2 amd64 1.16.0-7 [575 kB]
+                                     50% [27 libcairo2 101 kB/575 kB 18%]                                    51% [Waiting for headers]                         Get:28 http://deb.debian.org/debian bookworm/main amd64 libkrb5support0 amd64 1.20.1-2+deb12u5 [33.2 kB]
+51% [28 libkrb5support0 33.2 kB/33.2 kB 100%]                                             52% [Working]             Get:29 http://deb.debian.org/debian bookworm/main amd64 libk5crypto3 amd64 1.20.1-2+deb12u5 [79.7 kB]
+52% [29 libk5crypto3 45.2 kB/79.7 kB 57%]                                         Get:30 http://deb.debian.org/debian bookworm/main amd64 libkeyutils1 amd64 1.6.3-2 [8808 B]
+                                         Get:31 http://deb.debian.org/debian bookworm/main amd64 libkrb5-3 amd64 1.20.1-2+deb12u5 [332 kB]
+                                         53% [31 libkrb5-3 253 kB/332 kB 76%]                                    53% [Working]             Get:32 http://deb.debian.org/debian bookworm/main amd64 libgssapi-krb5-2 amd64 1.20.1-2+deb12u5 [135 kB]
+54% [32 libgssapi-krb5-2 51.4 kB/135 kB 38%]                                            54% [Working]             Get:33 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg-10+deb12u1 [20.5 kB]
+54% [33 libsasl2-modules-db 15.5 kB/20.5 kB 75%]                                                54% [Working]             Get:34 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-2 amd64 2.1.28+dfsg-10+deb12u1 [59.9 kB]
+54% [34 libsasl2-2 0 B/59.9 kB 0%]                                  55% [Waiting for headers]                         Get:35 http://deb.debian.org/debian bookworm/main amd64 libldap-2.5-0 amd64 2.5.13+dfsg-5 [183 kB]
+55% [35 libldap-2.5-0 165 kB/183 kB 90%]                                        55% [Waiting for headers]                         Get:36 http://deb.debian.org/debian bookworm/main amd64 libnghttp2-14 amd64 1.52.0-1+deb12u3 [72.4 kB]
+56% [36 libnghttp2-14 42.5 kB/72.4 kB 59%]                                          56% [Working]             Get:37 http://deb.debian.org/debian bookworm/main amd64 libpsl5 amd64 0.21.2-1 [58.7 kB]
+56% [37 libpsl5 0 B/58.7 kB 0%]                               56% [Working]             Get:38 http://deb.debian.org/debian bookworm/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b2 [60.8 kB]
+56% [38 librtmp1 41.1 kB/60.8 kB 68%]                                     57% [Working]             Get:39 http://deb.debian.org/debian-security bookworm-security/main amd64 libssh2-1 amd64 1.10.0-3+deb12u1 [176 kB]
+57% [39 libssh2-1 45.0 kB/176 kB 26%]                                     57% [Waiting for headers]                         Get:40 http://deb.debian.org/debian bookworm/main amd64 libcurl4 amd64 7.88.1-10+deb12u15 [392 kB]
+57% [40 libcurl4 8192 B/392 kB 2%]                                  59% [Waiting for headers]                         Get:41 http://deb.debian.org/debian bookworm/main amd64 libdatrie1 amd64 0.2.13-2+b1 [43.3 kB]
+59% [41 libdatrie1 32.8 kB/43.3 kB 76%]                                       59% [Working]             Get:42 http://deb.debian.org/debian bookworm/main amd64 libdeflate0 amd64 1.14-1 [61.4 kB]
+59% [42 libdeflate0 21.1 kB/61.4 kB 34%]                                        59% [Working]             Get:43 http://deb.debian.org/debian bookworm/main amd64 libfribidi0 amd64 1.0.8-2.1 [65.0 kB]
+59% [43 libfribidi0 0 B/65.0 kB 0%]                                   60% [Waiting for headers]                         Get:44 http://deb.debian.org/debian bookworm/main amd64 libgif7 amd64 5.2.1-2.5+deb12u1 [43.0 kB]
+60% [44 libgif7 1428 B/43.0 kB 3%]                                  60% [Waiting for headers]                         Get:45 http://deb.debian.org/debian bookworm/main amd64 libglib2.0-0 amd64 2.74.6-2+deb12u9 [1403 kB]
+60% [45 libglib2.0-0 32.8 kB/1403 kB 2%]                                        63% [Waiting for headers]                         Get:46 http://deb.debian.org/debian bookworm/main amd64 libglib2.0-data all 2.74.6-2+deb12u9 [1211 kB]
+64% [46 libglib2.0-data 18.5 kB/1211 kB 2%]                                           66% [Waiting for headers]                         Get:47 http://deb.debian.org/debian bookworm/main amd64 libgomp1 amd64 12.2.0-14+deb12u1 [116 kB]
+66% [47 libgomp1 51.8 kB/116 kB 45%]                                    67% [Waiting for headers]                         Get:48 http://deb.debian.org/debian bookworm/main amd64 libgraphite2-3 amd64 1.3.14-1+deb12u1 [74.6 kB]
+67% [48 libgraphite2-3 50.9 kB/74.6 kB 68%]                                           67% [Working]             Get:49 http://deb.debian.org/debian bookworm/main amd64 libharfbuzz0b amd64 6.0.0+dfsg-3 [1945 kB]
+67% [49 libharfbuzz0b 41.0 kB/1945 kB 2%]                                         72% [Waiting for headers]                         Get:50 http://deb.debian.org/debian bookworm/main amd64 libjbig0 amd64 2.1-6.1 [31.7 kB]
 72% [50 libjbig0 31.7 kB/31.7 kB 100%]                                      72% [Working]             Get:51 http://deb.debian.org/debian bookworm/main amd64 libjpeg62-turbo amd64 1:2.1.5-2 [166 kB]
-             Get:52 http://deb.debian.org/debian bookworm/main amd64 libldap-common all 2.5.13+dfsg-5 [29.3 kB]
-             Get:53 http://deb.debian.org/debian bookworm/main amd64 libopenjp2-7 amd64 2.5.0-2+deb12u3 [189 kB]
-             Get:54 http://deb.debian.org/debian bookworm/main amd64 liblerc4 amd64 4.0.0+ds-2 [170 kB]
-75% [Waiting for headers]                         Get:55 http://deb.debian.org/debian bookworm/main amd64 libwebp7 amd64 1.2.4-0.2+deb12u1 [286 kB]
-75% [55 libwebp7 13.0 kB/286 kB 5%]                                   75% [Waiting for headers]                         Get:56 http://deb.debian.org/debian bookworm/main amd64 libtiff6 amd64 4.5.0-6+deb12u4 [316 kB]
-76% [56 libtiff6 54.4 kB/316 kB 17%]                                    76% [Waiting for headers]                         Get:57 http://deb.debian.org/debian bookworm/main amd64 libwebpmux3 amd64 1.2.4-0.2+deb12u1 [109 kB]
-77% [57 libwebpmux3 64.8 kB/109 kB 59%]                                       77% [Working]             Get:58 http://deb.debian.org/debian bookworm/main amd64 liblept5 amd64 1.82.0-3+b3 [1050 kB]
-77% [58 liblept5 20.1 kB/1050 kB 2%]                                    79% [Waiting for headers]                         Get:59 http://deb.debian.org/debian bookworm/main amd64 libthai-data all 0.1.29-1 [176 kB]
-80% [59 libthai-data 18.8 kB/176 kB 11%]                                        80% [Waiting for headers]                         Get:60 http://deb.debian.org/debian bookworm/main amd64 libthai0 amd64 0.1.29-1 [57.5 kB]
-80% [60 libthai0 23.2 kB/57.5 kB 40%]                                     81% [Waiting for headers]                         Get:61 http://deb.debian.org/debian bookworm/main amd64 libpango-1.0-0 amd64 1.50.12+ds-1 [212 kB]
-81% [61 libpango-1.0-0 45.8 kB/212 kB 22%]                                          81% [Waiting for headers]                         Get:62 http://deb.debian.org/debian bookworm/main amd64 libpangoft2-1.0-0 amd64 1.50.12+ds-1 [47.4 kB]
-81% [62 libpangoft2-1.0-0 29.9 kB/47.4 kB 63%]                                              82% [Working]             Get:63 http://deb.debian.org/debian bookworm/main amd64 libpangocairo-1.0-0 amd64 1.50.12+ds-1 [34.2 kB]
-             Get:64 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-modules amd64 2.1.28+dfsg-10+deb12u1 [66.9 kB]
-82% [Waiting for headers]                         Get:65 http://deb.debian.org/debian bookworm/main amd64 libtesseract5 amd64 5.3.0-2 [1279 kB]
-82% [65 libtesseract5 663 B/1279 kB 0%]                                       86% [Waiting for headers]                         Get:66 http://deb.debian.org/debian bookworm/main amd64 publicsuffix all 20230209.2326-1 [126 kB]
-86% [66 publicsuffix 64.5 kB/126 kB 51%]                                        86% [Waiting for headers]                         Get:67 http://deb.debian.org/debian bookworm/main amd64 shared-mime-info amd64 2.2-1 [729 kB]
-86% [67 shared-mime-info 45.5 kB/729 kB 6%]                                           88% [Waiting for headers]                         Get:68 http://deb.debian.org/debian bookworm/main amd64 tesseract-ocr-eng all 1:4.1.0-2 [1594 kB]
-88% [68 tesseract-ocr-eng 36.8 kB/1594 kB 2%]                                             92% [Waiting for headers]                         Get:69 http://deb.debian.org/debian bookworm/main amd64 tesseract-ocr-osd all 1:4.1.0-2 [2992 kB]
-92% [69 tesseract-ocr-osd 11.4 kB/2992 kB 0%]                                             98% [Waiting for headers]                         Get:70 http://deb.debian.org/debian bookworm/main amd64 tesseract-ocr amd64 5.3.0-2 [402 kB]
-99% [70 tesseract-ocr 33.2 kB/402 kB 8%]                                        100% [Working]              Get:71 http://deb.debian.org/debian bookworm/main amd64 xdg-user-dirs amd64 0.18-1 [54.4 kB]
-100% [71 xdg-user-dirs 23.5 kB/54.4 kB 43%]                                           100% [Working]              Fetched 36.9 MB in 0s (118 MB/s)
+72% [51 libjpeg62-turbo 44.0 kB/166 kB 26%]                                           73% [Waiting for headers]                         Get:52 http://deb.debian.org/debian bookworm/main amd64 libldap-common all 2.5.13+dfsg-5 [29.3 kB]
+73% [52 libldap-common 28.9 kB/29.3 kB 98%]                                           73% [Working]             Get:53 http://deb.debian.org/debian bookworm/main amd64 libopenjp2-7 amd64 2.5.0-2+deb12u3 [189 kB]
+73% [53 libopenjp2-7 43.5 kB/189 kB 23%]                                        74% [Waiting for headers]                         Get:54 http://deb.debian.org/debian bookworm/main amd64 liblerc4 amd64 4.0.0+ds-2 [170 kB]
+74% [54 liblerc4 131 kB/170 kB 77%]                                   75% [Working]             Get:55 http://deb.debian.org/debian bookworm/main amd64 libwebp7 amd64 1.2.4-0.2+deb12u1 [286 kB]
+75% [55 libwebp7 19.0 kB/286 kB 7%]                                   75% [Waiting for headers]                         Get:56 http://deb.debian.org/debian-security bookworm-security/main amd64 libtiff6 amd64 4.5.0-6+deb12u5 [316 kB]
+76% [56 libtiff6 51.4 kB/316 kB 16%]                                    76% [Waiting for headers]                         Get:57 http://deb.debian.org/debian bookworm/main amd64 libwebpmux3 amd64 1.2.4-0.2+deb12u1 [109 kB]
+76% [57 libwebpmux3 5278 B/109 kB 5%]                                     77% [Waiting for headers]                         Get:58 http://deb.debian.org/debian bookworm/main amd64 liblept5 amd64 1.82.0-3+b3 [1050 kB]
+77% [58 liblept5 16.4 kB/1050 kB 2%]                                    79% [Waiting for headers]                         Get:59 http://deb.debian.org/debian bookworm/main amd64 libthai-data all 0.1.29-1 [176 kB]
+80% [59 libthai-data 15.5 kB/176 kB 9%]                                       80% [Waiting for headers]                         Get:60 http://deb.debian.org/debian bookworm/main amd64 libthai0 amd64 0.1.29-1 [57.5 kB]
+80% [60 libthai0 0 B/57.5 kB 0%]                                81% [Waiting for headers]                         Get:61 http://deb.debian.org/debian bookworm/main amd64 libpango-1.0-0 amd64 1.50.12+ds-1 [212 kB]
+81% [61 libpango-1.0-0 42.6 kB/212 kB 20%]                                          81% [Waiting for headers]                         Get:62 http://deb.debian.org/debian bookworm/main amd64 libpangoft2-1.0-0 amd64 1.50.12+ds-1 [47.4 kB]
+81% [62 libpangoft2-1.0-0 26.7 kB/47.4 kB 56%]                                              82% [Working]             Get:63 http://deb.debian.org/debian bookworm/main amd64 libpangocairo-1.0-0 amd64 1.50.12+ds-1 [34.2 kB]
+82% [63 libpangocairo-1.0-0 34.2 kB/34.2 kB 100%]                                                 82% [Waiting for headers]                         Get:64 http://deb.debian.org/debian-security bookworm-security/main amd64 libsasl2-modules amd64 2.1.28+dfsg-10+deb12u1 [66.9 kB]
+                         Get:65 http://deb.debian.org/debian bookworm/main amd64 libtesseract5 amd64 5.3.0-2 [1279 kB]
+83% [65 libtesseract5 269 kB/1279 kB 21%]                                         86% [Waiting for headers]                         Get:66 http://deb.debian.org/debian bookworm/main amd64 publicsuffix all 20230209.2326-1 [126 kB]
+86% [66 publicsuffix 28.2 kB/126 kB 22%]                                        86% [Working]             Get:67 http://deb.debian.org/debian bookworm/main amd64 shared-mime-info amd64 2.2-1 [729 kB]
+86% [67 shared-mime-info 32.2 kB/729 kB 4%]                                           88% [Waiting for headers]                         Get:68 http://deb.debian.org/debian bookworm/main amd64 tesseract-ocr-eng all 1:4.1.0-2 [1594 kB]
+88% [68 tesseract-ocr-eng 33.5 kB/1594 kB 2%]                                             92% [Waiting for headers]                         Get:69 http://deb.debian.org/debian bookworm/main amd64 tesseract-ocr-osd all 1:4.1.0-2 [2992 kB]
+92% [69 tesseract-ocr-osd 45.4 kB/2992 kB 2%]                                             98% [Waiting for headers]                         Get:70 http://deb.debian.org/debian bookworm/main amd64 tesseract-ocr amd64 5.3.0-2 [402 kB]
+99% [70 tesseract-ocr 33.8 kB/402 kB 8%]                                        100% [Waiting for headers]                          Get:71 http://deb.debian.org/debian bookworm/main amd64 xdg-user-dirs amd64 0.18-1 [54.4 kB]
+100% [71 xdg-user-dirs 23.9 kB/54.4 kB 44%]                                           100% [Working]              Fetched 36.9 MB in 1s (53.4 MB/s)
 debconf: delaying package configuration, since apt-utils is not installed
 Selecting previously unselected package libssl3:amd64.
 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 6096 files and directories currently installed.)
@@ -138,8 +138,8 @@ Selecting previously unselected package krb5-locales.
 Preparing to unpack .../03-krb5-locales_1.20.1-2+deb12u5_all.deb ...
 Unpacking krb5-locales (1.20.1-2+deb12u5) ...
 Selecting previously unselected package libexpat1:amd64.
-Preparing to unpack .../04-libexpat1_2.5.0-1+deb12u5_amd64.deb ...
-Unpacking libexpat1:amd64 (2.5.0-1+deb12u5) ...
+Preparing to unpack .../04-libexpat1_2.5.0-1+deb12u6_amd64.deb ...
+Unpacking libexpat1:amd64 (2.5.0-1+deb12u6) ...
 Selecting previously unselected package libbrotli1:amd64.
 Preparing to unpack .../05-libbrotli1_1.0.9-2+deb12u1_amd64.deb ...
 Unpacking libbrotli1:amd64 (1.0.9-2+deb12u1) ...
@@ -291,8 +291,8 @@ Selecting previously unselected package libwebp7:amd64.
 Preparing to unpack .../54-libwebp7_1.2.4-0.2+deb12u1_amd64.deb ...
 Unpacking libwebp7:amd64 (1.2.4-0.2+deb12u1) ...
 Selecting previously unselected package libtiff6:amd64.
-Preparing to unpack .../55-libtiff6_4.5.0-6+deb12u4_amd64.deb ...
-Unpacking libtiff6:amd64 (4.5.0-6+deb12u4) ...
+Preparing to unpack .../55-libtiff6_4.5.0-6+deb12u5_amd64.deb ...
+Unpacking libtiff6:amd64 (4.5.0-6+deb12u5) ...
 Selecting previously unselected package libwebpmux3:amd64.
 Preparing to unpack .../56-libwebpmux3_1.2.4-0.2+deb12u1_amd64.deb ...
 Unpacking libwebpmux3:amd64 (1.2.4-0.2+deb12u1) ...
@@ -338,7 +338,7 @@ Unpacking tesseract-ocr (5.3.0-2) ...
 Selecting previously unselected package xdg-user-dirs.
 Preparing to unpack .../70-xdg-user-dirs_0.18-1_amd64.deb ...
 Unpacking xdg-user-dirs (0.18-1) ...
-Setting up libexpat1:amd64 (2.5.0-1+deb12u5) ...
+Setting up libexpat1:amd64 (2.5.0-1+deb12u6) ...
 Setting up libgraphite2-3:amd64 (1.3.14-1+deb12u1) ...
 Setting up libpixman-1-0:amd64 (0.42.2-1) ...
 Setting up libxau6:amd64 (1:1.0.9-1) ...
@@ -372,7 +372,7 @@ Setting up libk5crypto3:amd64 (1.20.1-2+deb12u5) ...
 Setting up libsasl2-2:amd64 (2.1.28+dfsg-10+deb12u1) ...
 Setting up libwebp7:amd64 (1.2.4-0.2+deb12u1) ...
 Setting up libgif7:amd64 (5.2.1-2.5+deb12u1) ...
-Setting up libtiff6:amd64 (4.5.0-6+deb12u4) ...
+Setting up libtiff6:amd64 (4.5.0-6+deb12u5) ...
 Setting up libopenjp2-7:amd64 (2.5.0-2+deb12u3) ...
 Setting up libthai-data (0.1.29-1) ...
 Setting up libssh2-1:amd64 (1.10.0-3+deb12u1) ...
@@ -413,7 +413,7 @@ Setting up libtesseract5:amd64 (5.3.0-2) ...
 Setting up libpangoft2-1.0-0:amd64 (1.50.12+ds-1) ...
 Setting up libpangocairo-1.0-0:amd64 (1.50.12+ds-1) ...
 Setting up tesseract-ocr (5.3.0-2) ...
-Processing triggers for libc-bin (2.36-9+deb12u14) ...
+Processing triggers for libc-bin (2.36-9+deb12u15) ...
 Processing triggers for ca-certificates (20250419~deb12u2) ...
 Updating certificates in /etc/ssl/certs...
 0 added, 0 removed; done.
@@ -433,7 +433,7 @@ libpangocairo-1.0-0 1.50.12+ds-1 103KiB
 libpangoft2-1.0-0 1.50.12+ds-1 142KiB
 libpng16-16 1.6.39-2+deb12u6 417KiB
 libtesseract5 5.3.0-2 3514KiB
-libtiff6 4.5.0-6+deb12u4 716KiB
+libtiff6 4.5.0-6+deb12u5 716KiB
 libwebp7 1.2.4-0.2+deb12u1 544KiB
 libwebpmux3 1.2.4-0.2+deb12u1 144KiB
 tesseract-ocr 5.3.0-2 2135KiB
@@ -615,7 +615,7 @@ Suggested packages:
 The following NEW packages will be installed:
   libarchive-dev libcurl3-nss libcurl4-nss-dev libleptonica-dev libnspr4 libnss3 libsqlite3-0 libtesseract-dev
   nss-plugin-pem
-0 upgraded, 9 newly installed, 0 to remove and 5 not upgraded.
+0 upgraded, 9 newly installed, 0 to remove and 0 not upgraded.
 Need to get 6752 kB of archives.
 After this operation, 25.2 MB of additional disk space will be used.
 Do you want to continue? [Y/n] N
@@ -686,7 +686,7 @@ The following NEW packages will be installed:
   tesseract-ocr-swe tesseract-ocr-syr tesseract-ocr-tam tesseract-ocr-tat tesseract-ocr-tel tesseract-ocr-tgk
   tesseract-ocr-tha tesseract-ocr-tir tesseract-ocr-ton tesseract-ocr-tur tesseract-ocr-uig tesseract-ocr-ukr
   tesseract-ocr-urd tesseract-ocr-uzb tesseract-ocr-uzb-cyrl tesseract-ocr-vie tesseract-ocr-yid tesseract-ocr-yor
-0 upgraded, 160 newly installed, 0 to remove and 5 not upgraded.
+0 upgraded, 160 newly installed, 0 to remove and 0 not upgraded.
 Need to get 282 MB of archives.
 After this operation, 686 MB of additional disk space will be used.
 Do you want to continue? [Y/n] N
@@ -729,13 +729,13 @@ Thank you for shopping!
 [1;32mroot@debian-12[0m:[1;34m/[0m# command -v tesseract; ls -la '/usr/share/tesseract-ocr/5/tessdata/'; du -sh '/usr/share/tesseract-ocr/5/tessdata/'
 /usr/bin/tesseract
 total 14356
-drwxr-xr-x 4 root root     4096 Nov 28 05:16 .
-drwxr-xr-x 3 root root     4096 Nov 28 05:16 ..
-drwxr-xr-x 2 root root     4096 Nov 28 05:16 configs
+drwxr-xr-x 4 root root     4096 Dec 22 20:28 .
+drwxr-xr-x 3 root root     4096 Dec 22 20:27 ..
+drwxr-xr-x 2 root root     4096 Dec 22 20:27 configs
 -rw-r--r-- 1 root root  4113088 Oct 30  2019 eng.traineddata
 -rw-r--r-- 1 root root 10562727 Oct 30  2019 osd.traineddata
 -rw-r--r-- 1 root root      572 Jan 11  2023 pdf.ttf
-drwxr-xr-x 2 root root     4096 Nov 28 05:16 tessconfigs
+drwxr-xr-x 2 root root     4096 Dec 22 20:27 tessconfigs
 15M	/usr/share/tesseract-ocr/5/tessdata/
 [1;32mroot@debian-12[0m:[1;34m/[0m# tesseract /samples/receipt.png - -l xyz
 Error opening data file /usr/share/tesseract-ocr/5/tessdata/xyz.traineddata

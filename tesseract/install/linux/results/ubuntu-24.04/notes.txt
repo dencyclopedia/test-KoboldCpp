@@ -1,2 +1,2 @@
 rootfs_kb_before=85584
-rootfs_kb_after=239472
+rootfs_kb_after=240768

@@ -1,3 +1,3 @@
-pull_seconds=2.07
-image_id=sha256:28c78786d96ae39c25f486212a5cbfd48b2f9755c559a161a17e199ec3023d72 image_size_bytes=120114890 created=2026-11-23T00:00:00Z digest=debian@sha256:3cda3ca472ce45507a5109c6a3907093e24d9ae67d55954c9a07a45665dafba2
+pull_seconds=2.08
+image_id=sha256:329938ef459e4c7ccaf8364ecc0ae8803253c31544bdf1396d22d2a188aecb2e image_size_bytes=120411905 created=2026-12-18T00:00:00Z digest=debian@sha256:db311a288aef4e4e0a3c2c1de9a948150774c7a16ac449fc117c899faff8902c
 container_exit=0

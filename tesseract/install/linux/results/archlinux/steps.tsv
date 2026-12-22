@@ -1,20 +1,20 @@
 step	seconds	exit	command
 os	0.01	0	cat /etc/os-release | head -4
 which-before	0.00	0	command -v tesseract || echo 'tesseract: not installed'
-run-before	0.01	127	tesseract --version
-sync	0.49	0	pacman -Sy --noconfirm
-provider-default	0.22	0	pacman -Sp --print-format '%n %v' --noconfirm tesseract
-install	1.21	0	pacman -S --noconfirm --needed tesseract tesseract-data-eng
-clean	0.01	0	pacman -Scc --noconfirm
+run-before	0.00	127	tesseract --version
+sync	0.90	0	pacman -Sy --noconfirm
+provider-default	0.23	0	pacman -Sp --print-format '%n %v' --noconfirm tesseract
+install	1.31	0	pacman -S --noconfirm --needed tesseract tesseract-data-eng
+clean	0.02	0	pacman -Scc --noconfirm
 pkgs	0.02	0	pacman -Q | grep -Ei 'tesseract|lept'
 info	0.02	0	pacman -Qi tesseract
-langs-search	0.24	0	pacman -Ss '^tesseract-data-' | grep -E '^[a-z]+/' | sort
-langs-count	0.23	0	pacman -Ssq '^tesseract-data-' | wc -l
-version	0.02	0	tesseract --version
+langs-search	0.28	0	pacman -Ss '^tesseract-data-' | grep -E '^[a-z]+/' | sort
+langs-count	0.24	0	pacman -Ssq '^tesseract-data-' | wc -l
+version	0.01	0	tesseract --version
 list-langs	0.02	0	tesseract --list-langs
-ocr	0.33	0	tesseract /samples/receipt.png -
+ocr	0.28	0	tesseract /samples/receipt.png -
 where	0.01	0	command -v tesseract; ls -la '/usr/share/tessdata/'; du -sh '/usr/share/tessdata/'
 err-lang	0.02	1	tesseract /samples/receipt.png - -l xyz
-err-tessdata	0.02	1	tesseract /samples/receipt.png - --tessdata-dir /nonexistent
+err-tessdata	0.01	1	tesseract /samples/receipt.png - --tessdata-dir /nonexistent
 err-prefix	0.01	1	TESSDATA_PREFIX=/tmp tesseract /samples/receipt.png -
-err-noimage	0.16	1	tesseract /samples/missing.png -
+err-noimage	0.19	1	tesseract /samples/missing.png -

@@ -184,11 +184,12 @@ tesseract 5.5.2
 List of available languages in "/usr/share/tessdata/" (1):
 equ
 === franky1/tesseract:latest
-tesseract 5.5.4
+tesseract 5.5.6
  leptonica-1.82.0
   libgif 5.2.1 : libjpeg 6b (libjpeg-turbo 2.1.2) : libpng 1.6.39 : libtiff 4.5.0 : zlib 1.2.13 : libwebp 1.2.4 : libopenjp2 2.5.0
  Found AVX512BW
  Found AVX512F
+ Found AVX512VL
  Found AVX512VNNI
  Found AVX2
  Found AVX

@@ -1,19 +1,19 @@
 step	seconds	exit	command
-os	0.04	0	cat /etc/os-release | head -4
+os	0.00	0	cat /etc/os-release | head -4
 which-before	0.00	0	command -v tesseract || echo 'tesseract: not installed'
 run-before	0.00	127	tesseract --version
-update	2.28	0	apt-get update
-prereq	15.30	0	apt-get install -y software-properties-common
-add-ppa	4.91	0	add-apt-repository -y ppa:alex-p/tesseract-ocr5
-policy	0.46	0	apt-cache policy tesseract-ocr
-install	5.47	0	apt-get install -y tesseract-ocr
+update	3.66	0	apt-get update
+prereq	15.89	0	apt-get install -y software-properties-common
+add-ppa	6.43	0	add-apt-repository -y ppa:alex-p/tesseract-ocr5
+policy	0.64	0	apt-cache policy tesseract-ocr
+install	7.10	0	apt-get install -y tesseract-ocr
 clean	0.01	0	apt-get clean
 pkgs	0.00	0	dpkg-query -W -f='${Package} ${Version} ${Installed-Size}KiB\n' | grep -Ei 'tesseract|lept'
-version	0.05	0	tesseract --version
+version	0.01	0	tesseract --version
 list-langs	0.01	0	tesseract --list-langs
-ocr	0.14	0	tesseract /samples/receipt.png -
+ocr	0.20	0	tesseract /samples/receipt.png -
 where	0.00	0	command -v tesseract; ls -la '/usr/share/tesseract-ocr/5/tessdata/'; du -sh '/usr/share/tesseract-ocr/5/tessdata/'
 err-lang	0.00	1	tesseract /samples/receipt.png - -l xyz
 err-tessdata	0.01	1	tesseract /samples/receipt.png - --tessdata-dir /nonexistent
 err-prefix	0.01	1	TESSDATA_PREFIX=/tmp tesseract /samples/receipt.png -
-err-noimage	0.05	1	tesseract /samples/missing.png -
+err-noimage	0.06	1	tesseract /samples/missing.png -

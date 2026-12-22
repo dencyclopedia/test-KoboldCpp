@@ -14,8 +14,8 @@ Retrieving notices: - done
 Channels:
  - conda-forge
 Platform: linux-64
-Collecting package metadata (repodata.json): | / - \ | / - \ | / - \ | / - \ | / - \ | / - done
-Solving environment: | / done
+Collecting package metadata (repodata.json): | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ done
+Solving environment: / - done
 
 ## Package Plan ##
 
@@ -31,20 +31,20 @@ The following packages will be downloaded:
     ---------------------------|-----------------
     ca-certificates-2026.11.20 |       hbd8a1cb_0         121 KB  conda-forge
     certifi-2026.11.20         |     pyhd8ed1ab_0          14 KB  conda-forge
-    conda-26.10.0              |  py314h9e666f3_1         1.5 MB  conda-forge
+    conda-26.11.1              |  py314h9e666f3_0         1.5 MB  conda-forge
     conda-pycosat-solver-26.10.0|     pyh5ded981_0          47 KB  conda-forge
     giflib-6.1.3               |       hebe6cf0_2          84 KB  conda-forge
     leptonica-1.87.0           |       hd4727f9_2         1.4 MB  conda-forge
     lerc-4.3.0                 |       he78707d_0         264 KB  conda-forge
     libdeflate-1.26            |       h351257e_0          73 KB  conda-forge
-    libjpeg-turbo-3.2.1        |       h7cc23a3_0         639 KB  conda-forge
+    libjpeg-turbo-3.2.2        |       hebe6cf0_2         714 KB  conda-forge
     libpng-1.6.59              |       h922cc85_0         309 KB  conda-forge
     libtiff-4.7.2              |       h6d37cbf_2         449 KB  conda-forge
     libwebp-base-1.6.0         |       hd42ef1d_1         418 KB  conda-forge
     openjpeg-2.5.4             |       heb1ab33_2         382 KB  conda-forge
-    tesseract-5.5.4            |       h00735b0_0       172.7 MB  conda-forge
+    tesseract-5.5.5            |       h9f0f3d7_0       172.8 MB  conda-forge
     ------------------------------------------------------------
-                                           Total:       178.2 MB
+                                           Total:       178.5 MB
 
 The following NEW packages will be INSTALLED:
 
@@ -53,29 +53,29 @@ The following NEW packages will be INSTALLED:
   leptonica          conda-forge/linux-64::leptonica-1.87.0-hd4727f9_2 
   lerc               conda-forge/linux-64::lerc-4.3.0-he78707d_0 
   libdeflate         conda-forge/linux-64::libdeflate-1.26-h351257e_0 
-  libjpeg-turbo      conda-forge/linux-64::libjpeg-turbo-3.2.1-h7cc23a3_0 
+  libjpeg-turbo      conda-forge/linux-64::libjpeg-turbo-3.2.2-hebe6cf0_2 
   libpng             conda-forge/linux-64::libpng-1.6.59-h922cc85_0 
   libtiff            conda-forge/linux-64::libtiff-4.7.2-h6d37cbf_2 
   libwebp-base       conda-forge/linux-64::libwebp-base-1.6.0-hd42ef1d_1 
   openjpeg           conda-forge/linux-64::openjpeg-2.5.4-heb1ab33_2 
-  tesseract          conda-forge/linux-64::tesseract-5.5.4-h00735b0_0 
+  tesseract          conda-forge/linux-64::tesseract-5.5.5-h9f0f3d7_0 
 
 The following packages will be UPDATED:
 
   ca-certificates                     2026.10.23-hbd8a1cb_0 --> 2026.11.20-hbd8a1cb_0 
   certifi                           2026.10.23-pyhd8ed1ab_3 --> 2026.11.20-pyhd8ed1ab_0 
-  conda                              26.9.4-py314h9e666f3_0 --> 26.10.0-py314h9e666f3_1 
+  conda                              26.9.4-py314h9e666f3_0 --> 26.11.1-py314h9e666f3_0 
 
 
 
 Downloading and Extracting Packages:
-tesseract-5.5.4      | 172.7 MB  |                                                                              |   0% 
-conda-26.10.0        | 1.5 MB    |                                                                              |   0% [A
+tesseract-5.5.5      | 172.8 MB  |                                                                              |   0% 
+conda-26.11.1        | 1.5 MB    |                                                                              |   0% [A
 
 leptonica-1.87.0     | 1.4 MB    |                                                                              |   0% [A[A
 
 
-libjpeg-turbo-3.2.1  | 639 KB    |                                                                              |   0% [A[A[A
+libjpeg-turbo-3.2.2  | 714 KB    |                                                                              |   0% [A[A[A
 
 
 
@@ -167,16 +167,10 @@ Downloading and Extracting Packages:
 libtiff-4.7.2        | 449 KB    | ############################################################################ | 100% [A[A[A[A
 
 
-libjpeg-turbo-3.2.1  | 639 KB    | ############################################################################ | 100% [A[A[A
+libjpeg-turbo-3.2.2  | 714 KB    | ############################################################################ | 100% [A[A[A
 
-leptonica-1.87.0     | 1.4 MB    | ############################################################################ | 100% [A[Atesseract-5.5.4      | 172.7 MB  | 5                                                                            |   1% 
-conda-26.10.0        | 1.5 MB    | ############################################################################ | 100% [A
-conda-26.10.0        | 1.5 MB    | ############################################################################ | 100% [A
-
-
-
-
-libwebp-base-1.6.0   | 418 KB    | ##9                                                                          |   4% [A[A[A[A[A
+leptonica-1.87.0     | 1.4 MB    | ############################################################################ | 100% [A[A
+conda-26.11.1        | 1.5 MB    | ############################################################################ | 100% [Atesseract-5.5.5      | 172.8 MB  | ##3                                                                          |   3% 
 
 
 
@@ -187,15 +181,7 @@ Downloading and Extracting Packages:
 
 
 
-openjpeg-2.5.4       | 382 KB    | ###1                                                                         |   4% [A[A[A[A[A[A
-
-
-
-
-
-
-
-lerc-4.3.0           | 264 KB    | ####6                                                                        |   6% [A[A[A[A[A[A[A[A
+openjpeg-2.5.4       | 382 KB    | ############################################################################ | 100% [A[A[A[A[A[A
 
 
 
@@ -215,15 +201,15 @@ Downloading and Extracting Packages:
 
 
 
-
-lerc-4.3.0           | 264 KB    | ############################################################################ | 100% [A[A[A[A[A[A[A[A
-
-
-
-
-
-
 libpng-1.6.59        | 309 KB    | ############################################################################ | 100% [A[A[A[A[A[A[A
+
+
+
+
+
+
+
+lerc-4.3.0           | 264 KB    | ####6                                                                        |   6% [A[A[A[A[A[A[A[A
 
 
 
@@ -233,17 +219,6 @@ Downloading and Extracting Packages:
 
 
 ca-certificates-2026 | 121 KB    | ##########                                                                   |  13% [A[A[A[A[A[A[A[A[A
-
-
-
-
-
-
-
-
-
-
-libdeflate-1.26      | 73 KB     | ################7                                                            |  22% [A[A[A[A[A[A[A[A[A[A[A
 
 
 
@@ -272,6 +247,46 @@ Downloading and Extracting Packages:
 
 
 
+giflib-6.1.3         | 84 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+lerc-4.3.0           | 264 KB    | ############################################################################ | 100% [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+libdeflate-1.26      | 73 KB     | ################7                                                            |  22% [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+libdeflate-1.26      | 73 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
 
 
 conda-pycosat-solver | 47 KB     | #########################6                                                   |  34% [A[A[A[A[A[A[A[A[A[A[A[A
@@ -284,27 +299,6 @@ Downloading and Extracting Packages:
 
 
 
-giflib-6.1.3         | 84 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A
-
-
-
-
-
-
-
-
-
-
-libdeflate-1.26      | 73 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A[A
-
-
-
-
-
-
-
-
-
 
 
 conda-pycosat-solver | 47 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A[A[A
@@ -333,143 +327,7 @@ Downloading and Extracting Packages:
 
 
 
-certifi-2026.11.20   | 14 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A[A[A[Atesseract-5.5.4      | 172.7 MB  | #########4                                                                   |  12% tesseract-5.5.4      | 172.7 MB  | ##################9                                                          |  25% tesseract-5.5.4      | 172.7 MB  | ###########################9                                                 |  37% tesseract-5.5.4      | 172.7 MB  | ###################################8                                         |  47% tesseract-5.5.4      | 172.7 MB  | #############################################7                               |  60% tesseract-5.5.4      | 172.7 MB  | ######################################################9                      |  72% tesseract-5.5.4      | 172.7 MB  | ###############################################################8             |  84% tesseract-5.5.4      | 172.7 MB  | ########################################################################5    |  96% tesseract-5.5.4      | 172.7 MB  | ############################################################################ | 100% 
-
-
-
-
-
-
-libpng-1.6.59        | 309 KB    | ############################################################################ | 100% [A[A[A[A[A[A[A
-
-
-
-
-
-
-libpng-1.6.59        | 309 KB    | ############################################################################ | 100% [A[A[A[A[A[A[A
-
-
-
-
-
-
-
-
-
-
-libdeflate-1.26      | 73 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A[A
-
-
-
-
-
-
-
-
-
-
-libdeflate-1.26      | 73 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A[A
-
-
-
-libtiff-4.7.2        | 449 KB    | ############################################################################ | 100% [A[A[A[A
-
-
-
-libtiff-4.7.2        | 449 KB    | ############################################################################ | 100% [A[A[A[A
-
-
-
-
-
-
-
-
-
-
-
-
-certifi-2026.11.20   | 14 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A
-
-
-
-
-
-
-
-lerc-4.3.0           | 264 KB    | ############################################################################ | 100% [A[A[A[A[A[A[A[A
-
-
-
-
-
-
-
-lerc-4.3.0           | 264 KB    | ############################################################################ | 100% [A[A[A[A[A[A[A[A
-
-
-
-
-
-openjpeg-2.5.4       | 382 KB    | ############################################################################ | 100% [A[A[A[A[A[A
-
-
-
-
-
-openjpeg-2.5.4       | 382 KB    | ############################################################################ | 100% [A[A[A[A[A[A
-conda-26.10.0        | 1.5 MB    | ############################################################################ | 100% [A
-
-
-
-
-
-
-
-
-
-
-
-conda-pycosat-solver | 47 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A[A[A
-
-
-
-
-
-
-
-
-
-
-
-conda-pycosat-solver | 47 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A[A[A
-
-
-libjpeg-turbo-3.2.1  | 639 KB    | ############################################################################ | 100% [A[A[A
-
-
-libjpeg-turbo-3.2.1  | 639 KB    | ############################################################################ | 100% [A[A[A
-
-
-
-
-
-
-
-
-
-giflib-6.1.3         | 84 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A
-
-
-
-
-
-
-
-
-
-giflib-6.1.3         | 84 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A
+certifi-2026.11.20   | 14 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A[A[A[Atesseract-5.5.5      | 172.8 MB  | ############7                                                                |  17% tesseract-5.5.5      | 172.8 MB  | ##########################3                                                  |  35% tesseract-5.5.5      | 172.8 MB  | #####################################                                        |  49% tesseract-5.5.5      | 172.8 MB  | ##################################################9                          |  67% tesseract-5.5.5      | 172.8 MB  | ################################################################4            |  85% tesseract-5.5.5      | 172.8 MB  | ############################################################################ | 100% 
 
 
 
@@ -480,10 +338,6 @@ Downloading and Extracting Packages:
 
 
 libwebp-base-1.6.0   | 418 KB    | ############################################################################ | 100% [A[A[A[A[A
-
-leptonica-1.87.0     | 1.4 MB    | ############################################################################ | 100% [A[A
-
-leptonica-1.87.0     | 1.4 MB    | ############################################################################ | 100% [A[A
 
 
 
@@ -501,7 +355,142 @@ Downloading and Extracting Packages:
 
 
 
-ca-certificates-2026 | 121 KB    | ############################################################################ | 100% [A[A[A[A[A[A[A[A[Atesseract-5.5.4      | 172.7 MB  | ############################################################################ | 100%                                                                                                                        
+ca-certificates-2026 | 121 KB    | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+libdeflate-1.26      | 73 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+libdeflate-1.26      | 73 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A[A
+
+leptonica-1.87.0     | 1.4 MB    | ############################################################################ | 100% [A[A
+
+leptonica-1.87.0     | 1.4 MB    | ############################################################################ | 100% [A[A
+
+
+
+
+
+
+
+
+
+
+
+
+certifi-2026.11.20   | 14 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+conda-pycosat-solver | 47 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+
+
+conda-pycosat-solver | 47 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+libpng-1.6.59        | 309 KB    | ############################################################################ | 100% [A[A[A[A[A[A[A
+
+
+
+
+
+
+libpng-1.6.59        | 309 KB    | ############################################################################ | 100% [A[A[A[A[A[A[A
+conda-26.11.1        | 1.5 MB    | ############################################################################ | 100% [A
+conda-26.11.1        | 1.5 MB    | ############################################################################ | 100% [A
+
+
+libjpeg-turbo-3.2.2  | 714 KB    | ############################################################################ | 100% [A[A[A
+
+
+libjpeg-turbo-3.2.2  | 714 KB    | ############################################################################ | 100% [A[A[A
+
+
+
+libtiff-4.7.2        | 449 KB    | ############################################################################ | 100% [A[A[A[A
+
+
+
+libtiff-4.7.2        | 449 KB    | ############################################################################ | 100% [A[A[A[A
+
+
+
+
+
+openjpeg-2.5.4       | 382 KB    | ############################################################################ | 100% [A[A[A[A[A[A
+
+
+
+
+
+
+
+lerc-4.3.0           | 264 KB    | ############################################################################ | 100% [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+lerc-4.3.0           | 264 KB    | ############################################################################ | 100% [A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+giflib-6.1.3         | 84 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[A
+
+
+
+
+
+
+
+
+
+giflib-6.1.3         | 84 KB     | ############################################################################ | 100% [A[A[A[A[A[A[A[A[A[Atesseract-5.5.5      | 172.8 MB  | ############################################################################ | 100%                                                                                                                        
                                                                                                                        [A
 
                                                                                                                        [A[A
@@ -593,22 +582,22 @@ Downloading and Extracting Packages:
 
 
                                                                                                                        [A[A[A[A[A[A[A[A[A[A[A[A[A
-Preparing transaction: \ done
-Verifying transaction: / done
-Executing transaction: \ | / - \ | / - \ | / done
+Preparing transaction: | done
+Verifying transaction: - done
+Executing transaction: | / - \ | / - \ | done
 [1;32mroot@conda[0m:[1;34m/[0m# conda clean -a -y
-Will remove 14 (178.2 MB) tarball(s).
+Will remove 14 (178.5 MB) tarball(s).
 Will remove 1 index cache(s).
 There are no unused package(s) to remove.
 There are no tempfile(s) to remove.
 There are no logfile(s) to remove.
 [1;32mroot@conda[0m:[1;34m/[0m# conda list | grep -Ei 'tesseract|lept'
 leptonica                  1.87.0           hd4727f9_2            conda-forge
-tesseract                  5.5.4            h00735b0_0            conda-forge
+tesseract                  5.5.5            h9f0f3d7_0            conda-forge
 [1;32mroot@conda[0m:[1;34m/[0m# command -v tesseract
 /opt/conda/bin/tesseract
 [1;32mroot@conda[0m:[1;34m/[0m# tesseract --version
-tesseract 5.5.4
+tesseract 5.5.5
  leptonica-1.87.0
   libgif 6.1.3 : libjpeg 8d (libjpeg-turbo 3.2.1) : libpng 1.6.59 : libtiff 4.7.2 : zlib 1.3.2 : libwebp 1.6.0 : libopenjp2 2.5.4
  Found AVX512BW
@@ -768,136 +757,136 @@ Thank you for shopping!
 [1;32mroot@conda[0m:[1;34m/[0m# command -v tesseract; ls -la '/opt/conda/share/tessdata/'; du -sh '/opt/conda/share/tessdata/'
 /opt/conda/bin/tesseract
 total 347348
-drwxr-xr-x 4 root root     4096 Nov 28 05:16 .
-drwxr-xr-x 1 root root     4096 Nov 28 05:16 ..
--rw-r--r-- 2 root root  2652786 Nov 11 08:59 afr.traineddata
--rw-r--r-- 2 root root  5470094 Nov 11 08:59 amh.traineddata
--rw-r--r-- 2 root root  1432056 Nov 11 08:59 ara.traineddata
--rw-r--r-- 2 root root  2045427 Nov 11 08:59 asm.traineddata
--rw-r--r-- 2 root root  3524799 Nov 11 08:59 aze.traineddata
--rw-r--r-- 2 root root  1943672 Nov 11 08:59 aze_cyrl.traineddata
--rw-r--r-- 2 root root  3692098 Nov 11 08:59 bel.traineddata
--rw-r--r-- 2 root root   855841 Nov 11 08:59 ben.traineddata
--rw-r--r-- 2 root root  1966440 Nov 11 08:59 bod.traineddata
--rw-r--r-- 2 root root  2498242 Nov 11 08:59 bos.traineddata
--rw-r--r-- 2 root root  6335007 Nov 11 08:59 bre.traineddata
--rw-r--r-- 2 root root  1675212 Nov 11 08:59 bul.traineddata
--rw-r--r-- 2 root root  1146012 Nov 11 08:59 cat.traineddata
--rw-r--r-- 2 root root   716214 Nov 11 08:59 ceb.traineddata
--rw-r--r-- 2 root root  3795684 Nov 11 08:59 ces.traineddata
--rw-r--r-- 2 root root  2469156 Nov 11 08:59 chi_sim.traineddata
--rw-r--r-- 2 root root  1927902 Nov 11 08:59 chi_sim_vert.traineddata
--rw-r--r-- 2 root root  2366642 Nov 11 08:59 chi_tra.traineddata
--rw-r--r-- 2 root root  1824756 Nov 11 08:59 chi_tra_vert.traineddata
--rw-r--r-- 2 root root   374944 Nov 11 08:59 chr.traineddata
-drwxr-xr-x 2 root root     4096 Nov 28 05:16 configs
--rw-r--r-- 2 root root  2299099 Nov 11 08:59 cos.traineddata
--rw-r--r-- 2 root root  2208919 Nov 11 08:59 cym.traineddata
--rw-r--r-- 2 root root  2580059 Nov 11 08:59 dan.traineddata
--rw-r--r-- 2 root root  1525436 Nov 11 08:59 deu.traineddata
--rw-r--r-- 2 root root  1774535 Nov 11 08:59 div.traineddata
--rw-r--r-- 2 root root   449596 Nov 11 08:59 dzo.traineddata
--rw-r--r-- 2 root root  1419514 Nov 11 08:59 ell.traineddata
--rw-r--r-- 2 root root  4113088 Nov 11 08:59 eng.traineddata
--rw-r--r-- 2 root root  3101551 Nov 11 08:59 enm.traineddata
--rw-r--r-- 2 root root  4728393 Nov 11 08:59 epo.traineddata
--rw-r--r-- 2 root root  2251950 Nov 11 08:59 equ.traineddata
--rw-r--r-- 2 root root  4458101 Nov 11 08:59 est.traineddata
--rw-r--r-- 2 root root  5175921 Nov 11 08:59 eus.traineddata
--rw-r--r-- 2 root root  3439772 Nov 11 08:59 fao.traineddata
--rw-r--r-- 2 root root   431500 Nov 11 08:59 fas.traineddata
--rw-r--r-- 2 root root  1841715 Nov 11 08:59 fil.traineddata
--rw-r--r-- 2 root root  7865732 Nov 11 08:59 fin.traineddata
--rw-r--r-- 2 root root  1130365 Nov 11 08:59 fra.traineddata
--rw-r--r-- 2 root root  6423052 Nov 11 08:59 frk.traineddata
--rw-r--r-- 2 root root  2024948 Nov 11 08:59 frm.traineddata
--rw-r--r-- 2 root root  1906018 Nov 11 08:59 fry.traineddata
--rw-r--r-- 2 root root  3068307 Nov 11 08:59 gla.traineddata
--rw-r--r-- 2 root root  1181824 Nov 11 08:59 gle.traineddata
--rw-r--r-- 2 root root  2554555 Nov 11 08:59 glg.traineddata
--rw-r--r-- 2 root root  2246328 Nov 11 08:59 grc.traineddata
--rw-r--r-- 2 root root  1418394 Nov 11 08:59 guj.traineddata
--rw-r--r-- 2 root root  1976902 Nov 11 08:59 hat.traineddata
--rw-r--r-- 2 root root   961404 Nov 11 08:59 heb.traineddata
--rw-r--r-- 2 root root  1122751 Nov 11 08:59 hin.traineddata
--rw-r--r-- 2 root root  4103348 Nov 11 08:59 hrv.traineddata
--rw-r--r-- 2 root root  5296273 Nov 11 08:59 hun.traineddata
--rw-r--r-- 2 root root  3463717 Nov 11 08:59 hye.traineddata
--rw-r--r-- 2 root root  2802266 Nov 11 08:59 iku.traineddata
--rw-r--r-- 2 root root  1122661 Nov 11 08:59 ind.traineddata
--rw-r--r-- 2 root root  2278973 Nov 11 08:59 isl.traineddata
--rw-r--r-- 2 root root  2701314 Nov 11 08:59 ita.traineddata
--rw-r--r-- 2 root root  3286123 Nov 11 08:59 ita_old.traineddata
--rw-r--r-- 2 root root  2982741 Nov 11 08:59 jav.traineddata
--rw-r--r-- 2 root root  2471260 Nov 11 08:59 jpn.traineddata
--rw-r--r-- 2 root root  3037480 Nov 11 08:59 jpn_vert.traineddata
--rw-r--r-- 2 root root  3608331 Nov 11 08:59 kan.traineddata
--rw-r--r-- 2 root root  2524769 Nov 11 08:59 kat.traineddata
--rw-r--r-- 2 root root   423167 Nov 11 08:59 kat_old.traineddata
--rw-r--r-- 2 root root  4734644 Nov 11 08:59 kaz.traineddata
--rw-r--r-- 2 root root  1446926 Nov 11 08:59 khm.traineddata
--rw-r--r-- 2 root root  9928497 Nov 11 08:59 kir.traineddata
--rw-r--r-- 2 root root  3568615 Nov 11 08:59 kmr.traineddata
--rw-r--r-- 2 root root  1677415 Nov 11 08:59 kor.traineddata
--rw-r--r-- 2 root root  1113715 Nov 11 08:59 kor_vert.traineddata
--rw-r--r-- 2 root root  6386744 Nov 11 08:59 lao.traineddata
--rw-r--r-- 2 root root  3187463 Nov 11 08:59 lat.traineddata
--rw-r--r-- 2 root root  2717247 Nov 11 08:59 lav.traineddata
--rw-r--r-- 2 root root  3154896 Nov 11 08:59 lit.traineddata
--rw-r--r-- 2 root root  2606426 Nov 11 08:59 ltz.traineddata
--rw-r--r-- 2 root root  5275996 Nov 11 08:59 mal.traineddata
--rw-r--r-- 2 root root  2118233 Nov 11 08:59 mar.traineddata
--rw-r--r-- 2 root root  1600188 Nov 11 08:59 mkd.traineddata
--rw-r--r-- 2 root root  2308796 Nov 11 08:59 mlt.traineddata
--rw-r--r-- 2 root root  2137042 Nov 11 08:59 mon.traineddata
--rw-r--r-- 2 root root   862973 Nov 11 08:59 mri.traineddata
--rw-r--r-- 2 root root  1747801 Nov 11 08:59 msa.traineddata
--rw-r--r-- 2 root root  4640561 Nov 11 08:59 mya.traineddata
--rw-r--r-- 2 root root  1002911 Nov 11 08:59 nep.traineddata
--rw-r--r-- 2 root root  6050296 Nov 11 08:59 nld.traineddata
--rw-r--r-- 2 root root  3610079 Nov 11 08:59 nor.traineddata
--rw-r--r-- 2 root root  6322087 Nov 11 08:59 oci.traineddata
--rw-r--r-- 2 root root  1480066 Nov 11 08:59 ori.traineddata
--rw-r--r-- 2 root root 10562727 Nov 11 08:59 osd.traineddata
--rw-r--r-- 2 root root   497721 Nov 11 08:59 pan.traineddata
--rw-r--r-- 2 root root      572 Nov 11 08:59 pdf.ttf
--rw-r--r-- 2 root root  4765518 Nov 11 08:59 pol.traineddata
--rw-r--r-- 2 root root  1982756 Nov 11 08:59 por.traineddata
--rw-r--r-- 2 root root  1772087 Nov 11 08:59 pus.traineddata
--rw-r--r-- 2 root root  5026336 Nov 11 08:59 que.traineddata
--rw-r--r-- 2 root root  2376323 Nov 11 08:59 ron.traineddata
--rw-r--r-- 2 root root  3861738 Nov 11 08:59 rus.traineddata
--rw-r--r-- 2 root root 12404677 Nov 11 08:59 san.traineddata
--rw-r--r-- 2 root root  1727413 Nov 11 08:59 sin.traineddata
--rw-r--r-- 2 root root  4427661 Nov 11 08:59 slk.traineddata
--rw-r--r-- 2 root root  3003829 Nov 11 08:59 slv.traineddata
--rw-r--r-- 2 root root  1694035 Nov 11 08:59 snd.traineddata
--rw-r--r-- 2 root root  2294433 Nov 11 08:59 spa.traineddata
--rw-r--r-- 2 root root  2894755 Nov 11 08:59 spa_old.traineddata
--rw-r--r-- 2 root root  1874705 Nov 11 08:59 sqi.traineddata
--rw-r--r-- 2 root root  2149931 Nov 11 08:59 srp.traineddata
--rw-r--r-- 2 root root  3281787 Nov 11 08:59 srp_latn.traineddata
--rw-r--r-- 2 root root  1369500 Nov 11 08:59 sun.traineddata
--rw-r--r-- 2 root root  2167651 Nov 11 08:59 swa.traineddata
--rw-r--r-- 2 root root  4167034 Nov 11 08:59 swe.traineddata
--rw-r--r-- 2 root root  2207208 Nov 11 08:59 syr.traineddata
--rw-r--r-- 2 root root  3237963 Nov 11 08:59 tam.traineddata
--rw-r--r-- 2 root root  1072896 Nov 11 08:59 tat.traineddata
--rw-r--r-- 2 root root  2769654 Nov 11 08:59 tel.traineddata
-drwxr-xr-x 2 root root     4096 Nov 28 05:16 tessconfigs
--rw-r--r-- 2 root root  2602685 Nov 11 08:59 tgk.traineddata
--rw-r--r-- 2 root root  1072600 Nov 11 08:59 tha.traineddata
--rw-r--r-- 2 root root   378822 Nov 11 08:59 tir.traineddata
--rw-r--r-- 2 root root   947249 Nov 11 08:59 ton.traineddata
--rw-r--r-- 2 root root  4550554 Nov 11 08:59 tur.traineddata
--rw-r--r-- 2 root root  2794272 Nov 11 08:59 uig.traineddata
--rw-r--r-- 2 root root  3825102 Nov 11 08:59 ukr.traineddata
--rw-r--r-- 2 root root  1398718 Nov 11 08:59 urd.traineddata
--rw-r--r-- 2 root root  6470703 Nov 11 08:59 uzb.traineddata
--rw-r--r-- 2 root root  1563501 Nov 11 08:59 uzb_cyrl.traineddata
--rw-r--r-- 2 root root   531275 Nov 11 08:59 vie.traineddata
--rw-r--r-- 2 root root   545606 Nov 11 08:59 yid.traineddata
--rw-r--r-- 2 root root   963400 Nov 11 08:59 yor.traineddata
+drwxr-xr-x 4 root root     4096 Dec 22 20:28 .
+drwxr-xr-x 1 root root     4096 Dec 22 20:28 ..
+-rw-r--r-- 2 root root  2652786 Nov 28 22:06 afr.traineddata
+-rw-r--r-- 2 root root  5470094 Nov 28 22:06 amh.traineddata
+-rw-r--r-- 2 root root  1432056 Nov 28 22:06 ara.traineddata
+-rw-r--r-- 2 root root  2045427 Nov 28 22:06 asm.traineddata
+-rw-r--r-- 2 root root  3524799 Nov 28 22:06 aze.traineddata
+-rw-r--r-- 2 root root  1943672 Nov 28 22:06 aze_cyrl.traineddata
+-rw-r--r-- 2 root root  3692098 Nov 28 22:06 bel.traineddata
+-rw-r--r-- 2 root root   855841 Nov 28 22:06 ben.traineddata
+-rw-r--r-- 2 root root  1966440 Nov 28 22:06 bod.traineddata
+-rw-r--r-- 2 root root  2498242 Nov 28 22:06 bos.traineddata
+-rw-r--r-- 2 root root  6335007 Nov 28 22:06 bre.traineddata
+-rw-r--r-- 2 root root  1675212 Nov 28 22:06 bul.traineddata
+-rw-r--r-- 2 root root  1146012 Nov 28 22:06 cat.traineddata
+-rw-r--r-- 2 root root   716214 Nov 28 22:06 ceb.traineddata
+-rw-r--r-- 2 root root  3795684 Nov 28 22:06 ces.traineddata
+-rw-r--r-- 2 root root  2469156 Nov 28 22:06 chi_sim.traineddata
+-rw-r--r-- 2 root root  1927902 Nov 28 22:06 chi_sim_vert.traineddata
+-rw-r--r-- 2 root root  2366642 Nov 28 22:06 chi_tra.traineddata
+-rw-r--r-- 2 root root  1824756 Nov 28 22:06 chi_tra_vert.traineddata
+-rw-r--r-- 2 root root   374944 Nov 28 22:06 chr.traineddata
+drwxr-xr-x 2 root root     4096 Dec 22 20:28 configs
+-rw-r--r-- 2 root root  2299099 Nov 28 22:06 cos.traineddata
+-rw-r--r-- 2 root root  2208919 Nov 28 22:06 cym.traineddata
+-rw-r--r-- 2 root root  2580059 Nov 28 22:06 dan.traineddata
+-rw-r--r-- 2 root root  1525436 Nov 28 22:06 deu.traineddata
+-rw-r--r-- 2 root root  1774535 Nov 28 22:06 div.traineddata
+-rw-r--r-- 2 root root   449596 Nov 28 22:06 dzo.traineddata
+-rw-r--r-- 2 root root  1419514 Nov 28 22:06 ell.traineddata
+-rw-r--r-- 2 root root  4113088 Nov 28 22:06 eng.traineddata
+-rw-r--r-- 2 root root  3101551 Nov 28 22:06 enm.traineddata
+-rw-r--r-- 2 root root  4728393 Nov 28 22:06 epo.traineddata
+-rw-r--r-- 2 root root  2251950 Nov 28 22:06 equ.traineddata
+-rw-r--r-- 2 root root  4458101 Nov 28 22:06 est.traineddata
+-rw-r--r-- 2 root root  5175921 Nov 28 22:06 eus.traineddata
+-rw-r--r-- 2 root root  3439772 Nov 28 22:06 fao.traineddata
+-rw-r--r-- 2 root root   431500 Nov 28 22:06 fas.traineddata
+-rw-r--r-- 2 root root  1841715 Nov 28 22:06 fil.traineddata
+-rw-r--r-- 2 root root  7865732 Nov 28 22:06 fin.traineddata
+-rw-r--r-- 2 root root  1130365 Nov 28 22:06 fra.traineddata
+-rw-r--r-- 2 root root  6423052 Nov 28 22:06 frk.traineddata
+-rw-r--r-- 2 root root  2024948 Nov 28 22:06 frm.traineddata
+-rw-r--r-- 2 root root  1906018 Nov 28 22:06 fry.traineddata
+-rw-r--r-- 2 root root  3068307 Nov 28 22:06 gla.traineddata
+-rw-r--r-- 2 root root  1181824 Nov 28 22:06 gle.traineddata
+-rw-r--r-- 2 root root  2554555 Nov 28 22:06 glg.traineddata
+-rw-r--r-- 2 root root  2246328 Nov 28 22:06 grc.traineddata
+-rw-r--r-- 2 root root  1418394 Nov 28 22:06 guj.traineddata
+-rw-r--r-- 2 root root  1976902 Nov 28 22:06 hat.traineddata
+-rw-r--r-- 2 root root   961404 Nov 28 22:06 heb.traineddata
+-rw-r--r-- 2 root root  1122751 Nov 28 22:06 hin.traineddata
+-rw-r--r-- 2 root root  4103348 Nov 28 22:06 hrv.traineddata
+-rw-r--r-- 2 root root  5296273 Nov 28 22:06 hun.traineddata
+-rw-r--r-- 2 root root  3463717 Nov 28 22:06 hye.traineddata
+-rw-r--r-- 2 root root  2802266 Nov 28 22:06 iku.traineddata
+-rw-r--r-- 2 root root  1122661 Nov 28 22:06 ind.traineddata
+-rw-r--r-- 2 root root  2278973 Nov 28 22:06 isl.traineddata
+-rw-r--r-- 2 root root  2701314 Nov 28 22:06 ita.traineddata
+-rw-r--r-- 2 root root  3286123 Nov 28 22:06 ita_old.traineddata
+-rw-r--r-- 2 root root  2982741 Nov 28 22:06 jav.traineddata
+-rw-r--r-- 2 root root  2471260 Nov 28 22:06 jpn.traineddata
+-rw-r--r-- 2 root root  3037480 Nov 28 22:06 jpn_vert.traineddata
+-rw-r--r-- 2 root root  3608331 Nov 28 22:06 kan.traineddata
+-rw-r--r-- 2 root root  2524769 Nov 28 22:06 kat.traineddata
+-rw-r--r-- 2 root root   423167 Nov 28 22:06 kat_old.traineddata
+-rw-r--r-- 2 root root  4734644 Nov 28 22:06 kaz.traineddata
+-rw-r--r-- 2 root root  1446926 Nov 28 22:06 khm.traineddata
+-rw-r--r-- 2 root root  9928497 Nov 28 22:06 kir.traineddata
+-rw-r--r-- 2 root root  3568615 Nov 28 22:06 kmr.traineddata
+-rw-r--r-- 2 root root  1677415 Nov 28 22:06 kor.traineddata
+-rw-r--r-- 2 root root  1113715 Nov 28 22:06 kor_vert.traineddata
+-rw-r--r-- 2 root root  6386744 Nov 28 22:06 lao.traineddata
+-rw-r--r-- 2 root root  3187463 Nov 28 22:06 lat.traineddata
+-rw-r--r-- 2 root root  2717247 Nov 28 22:06 lav.traineddata
+-rw-r--r-- 2 root root  3154896 Nov 28 22:06 lit.traineddata
+-rw-r--r-- 2 root root  2606426 Nov 28 22:06 ltz.traineddata
+-rw-r--r-- 2 root root  5275996 Nov 28 22:06 mal.traineddata
+-rw-r--r-- 2 root root  2118233 Nov 28 22:06 mar.traineddata
+-rw-r--r-- 2 root root  1600188 Nov 28 22:06 mkd.traineddata
+-rw-r--r-- 2 root root  2308796 Nov 28 22:06 mlt.traineddata
+-rw-r--r-- 2 root root  2137042 Nov 28 22:06 mon.traineddata
+-rw-r--r-- 2 root root   862973 Nov 28 22:06 mri.traineddata
+-rw-r--r-- 2 root root  1747801 Nov 28 22:06 msa.traineddata
+-rw-r--r-- 2 root root  4640561 Nov 28 22:06 mya.traineddata
+-rw-r--r-- 2 root root  1002911 Nov 28 22:06 nep.traineddata
+-rw-r--r-- 2 root root  6050296 Nov 28 22:06 nld.traineddata
+-rw-r--r-- 2 root root  3610079 Nov 28 22:06 nor.traineddata
+-rw-r--r-- 2 root root  6322087 Nov 28 22:06 oci.traineddata
+-rw-r--r-- 2 root root  1480066 Nov 28 22:06 ori.traineddata
+-rw-r--r-- 2 root root 10562727 Nov 28 22:06 osd.traineddata
+-rw-r--r-- 2 root root   497721 Nov 28 22:06 pan.traineddata
+-rw-r--r-- 2 root root      572 Nov 28 22:06 pdf.ttf
+-rw-r--r-- 2 root root  4765518 Nov 28 22:06 pol.traineddata
+-rw-r--r-- 2 root root  1982756 Nov 28 22:06 por.traineddata
+-rw-r--r-- 2 root root  1772087 Nov 28 22:06 pus.traineddata
+-rw-r--r-- 2 root root  5026336 Nov 28 22:06 que.traineddata
+-rw-r--r-- 2 root root  2376323 Nov 28 22:06 ron.traineddata
+-rw-r--r-- 2 root root  3861738 Nov 28 22:06 rus.traineddata
+-rw-r--r-- 2 root root 12404677 Nov 28 22:06 san.traineddata
+-rw-r--r-- 2 root root  1727413 Nov 28 22:06 sin.traineddata
+-rw-r--r-- 2 root root  4427661 Nov 28 22:06 slk.traineddata
+-rw-r--r-- 2 root root  3003829 Nov 28 22:06 slv.traineddata
+-rw-r--r-- 2 root root  1694035 Nov 28 22:06 snd.traineddata
+-rw-r--r-- 2 root root  2294433 Nov 28 22:06 spa.traineddata
+-rw-r--r-- 2 root root  2894755 Nov 28 22:06 spa_old.traineddata
+-rw-r--r-- 2 root root  1874705 Nov 28 22:06 sqi.traineddata
+-rw-r--r-- 2 root root  2149931 Nov 28 22:06 srp.traineddata
+-rw-r--r-- 2 root root  3281787 Nov 28 22:06 srp_latn.traineddata
+-rw-r--r-- 2 root root  1369500 Nov 28 22:06 sun.traineddata
+-rw-r--r-- 2 root root  2167651 Nov 28 22:06 swa.traineddata
+-rw-r--r-- 2 root root  4167034 Nov 28 22:06 swe.traineddata
+-rw-r--r-- 2 root root  2207208 Nov 28 22:06 syr.traineddata
+-rw-r--r-- 2 root root  3237963 Nov 28 22:06 tam.traineddata
+-rw-r--r-- 2 root root  1072896 Nov 28 22:06 tat.traineddata
+-rw-r--r-- 2 root root  2769654 Nov 28 22:06 tel.traineddata
+drwxr-xr-x 2 root root     4096 Dec 22 20:28 tessconfigs
+-rw-r--r-- 2 root root  2602685 Nov 28 22:06 tgk.traineddata
+-rw-r--r-- 2 root root  1072600 Nov 28 22:06 tha.traineddata
+-rw-r--r-- 2 root root   378822 Nov 28 22:06 tir.traineddata
+-rw-r--r-- 2 root root   947249 Nov 28 22:06 ton.traineddata
+-rw-r--r-- 2 root root  4550554 Nov 28 22:06 tur.traineddata
+-rw-r--r-- 2 root root  2794272 Nov 28 22:06 uig.traineddata
+-rw-r--r-- 2 root root  3825102 Nov 28 22:06 ukr.traineddata
+-rw-r--r-- 2 root root  1398718 Nov 28 22:06 urd.traineddata
+-rw-r--r-- 2 root root  6470703 Nov 28 22:06 uzb.traineddata
+-rw-r--r-- 2 root root  1563501 Nov 28 22:06 uzb_cyrl.traineddata
+-rw-r--r-- 2 root root   531275 Nov 28 22:06 vie.traineddata
+-rw-r--r-- 2 root root   545606 Nov 28 22:06 yid.traineddata
+-rw-r--r-- 2 root root   963400 Nov 28 22:06 yor.traineddata
 340M	/opt/conda/share/tessdata/
 [1;32mroot@conda[0m:[1;34m/[0m# tesseract /samples/receipt.png - -l xyz
 Error opening data file /opt/conda/share/tessdata/xyz.traineddata

@@ -1,20 +1,20 @@
 step	seconds	exit	command
-os	0.01	0	cat /etc/os-release | head -4
+os	0.00	0	cat /etc/os-release | head -4
 which-before	0.00	0	command -v tesseract || echo 'tesseract: not installed'
 run-before	0.00	127	tesseract --version
-refresh	11.43	0	zypper --non-interactive refresh
-install	4.75	0	zypper --non-interactive install tesseract-ocr
+refresh	15.64	0	zypper --non-interactive refresh
+install	5.92	0	zypper --non-interactive install tesseract-ocr
 langs-after-base	0.01	0	tesseract --list-langs
-install-eng	0.35	0	rpm -q tesseract-ocr-traineddata-english || zypper --non-interactive install tesseract-ocr-traineddata-english
+install-eng	0.44	0	rpm -q tesseract-ocr-traineddata-english || zypper --non-interactive install tesseract-ocr-traineddata-english
 clean	0.06	0	zypper clean --all
-pkgs	0.04	0	rpm -qa | grep -Ei 'tesseract|lept' | sort
-langs-search	11.24	0	zypper --non-interactive search 'tesseract-ocr-traineddata-*'
-langs-count	1.16	0	zypper --non-interactive search 'tesseract-ocr-traineddata-*' | grep -c 'tesseract-ocr-traineddata-'
+pkgs	0.06	0	rpm -qa | grep -Ei 'tesseract|lept' | sort
+langs-search	15.38	0	zypper --non-interactive search 'tesseract-ocr-traineddata-*'
+langs-count	1.31	0	zypper --non-interactive search 'tesseract-ocr-traineddata-*' | grep -c 'tesseract-ocr-traineddata-'
 version	0.01	0	tesseract --version
 list-langs	0.01	0	tesseract --list-langs
-ocr	0.15	0	tesseract /samples/receipt.png -
+ocr	0.16	0	tesseract /samples/receipt.png -
 where	0.01	0	command -v tesseract; ls -la '/usr/share/tessdata/'; du -sh '/usr/share/tessdata/'
 err-lang	0.01	1	tesseract /samples/receipt.png - -l xyz
 err-tessdata	0.01	1	tesseract /samples/receipt.png - --tessdata-dir /nonexistent
 err-prefix	0.01	1	TESSDATA_PREFIX=/tmp tesseract /samples/receipt.png -
-err-noimage	0.05	1	tesseract /samples/missing.png -
+err-noimage	0.08	1	tesseract /samples/missing.png -

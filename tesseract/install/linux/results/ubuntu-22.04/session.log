@@ -8,26 +8,26 @@ tesseract: not installed
 [1;32mroot@ubuntu-22.04[0m:[1;34m/[0m# tesseract --version
 sh: 1: tesseract: not found
 [1;32mroot@ubuntu-22.04[0m:[1;34m/[0m# apt-get update
-0% [Working]            Get:1 http://archive.ubuntu.com/ubuntu jammy InRelease [270 kB]
-0% [1 InRelease 5484 B/270 kB 2%] [Waiting for headers]                                                       Get:2 http://security.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
-0% [1 InRelease 14.2 kB/270 kB 5%] [2 InRelease 14.2 kB/129 kB 11%]                                                                   0% [1 InRelease 210 kB/270 kB 78%]                                  0% [Working]0% [Waiting for headers]0% [Waiting for headers] [Waiting for headers]                                              Get:3 http://archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
-0% [3 InRelease 4036 B/128 kB 3%] [Waiting for headers]                                                       Get:4 http://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages [4564 kB]
-0% [3 InRelease 102 kB/128 kB 80%] [4 Packages 2655 B/4564 kB 0%]                                                                 0% [4 Packages 15.7 kB/4564 kB 0%]0% [Waiting for headers] [4 Packages 101 kB/4564 kB 2%]                                                       Get:5 http://archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
-0% [5 InRelease 4036 B/127 kB 3%] [4 Packages 145 kB/4564 kB 3%]                                                                0% [4 Packages 197 kB/4564 kB 4%]14% [Waiting for headers] [4 Packages 289 kB/4564 kB 6%]                                                        Get:6 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages [1792 kB]
-14% [6 Packages 4103 B/1792 kB 0%] [4 Packages 421 kB/4564 kB 9%]                                                                 22% [Waiting for headers] [4 Packages 3621 kB/4564 kB 79%]                                                          Get:7 http://archive.ubuntu.com/ubuntu jammy/multiverse amd64 Packages [266 kB]
-22% [7 Packages 102 kB/266 kB 38%] [4 Packages 3621 kB/4564 kB 79%]22% [6 Packages store 0 B] [7 Packages 112 kB/266 kB 42%] [4 Packages 3652 kB/4564 kB 80%]                                                                                          23% [6 Packages store 0 B] [Waiting for headers] [4 Packages 3889 kB/4564 kB 85%]                                                                                 Get:8 http://archive.ubuntu.com/ubuntu jammy/universe amd64 Packages [17.5 MB]
-23% [6 Packages store 0 B] [8 Packages 9889 B/17.5 MB 0%] [4 Packages 3889 kB/4564 kB 85%]                                                                                          25% [6 Packages store 0 B] [8 Packages 533 kB/17.5 MB 3%]26% [8 Packages 1197 kB/17.5 MB 7%] [Waiting for headers]26% [7 Packages store 0 B] [8 Packages 1203 kB/17.5 MB 7%] [Waiting for headers]                                                                                27% [8 Packages 1425 kB/17.5 MB 8%] [Waiting for headers]27% [4 Packages store 0 B] [8 Packages 1425 kB/17.5 MB 8%] [Waiting for headers]                                                                                Get:9 http://security.ubuntu.com/ubuntu jammy-security/multiverse amd64 Packages [96.7 kB]
-31% [4 Packages store 0 B] [8 Packages 3404 kB/17.5 MB 19%] [9 Packages 15.7 kB/96.7 kB 16%]                                                                                            31% [4 Packages store 0 B] [8 Packages 3408 kB/17.5 MB 20%] [Waiting for headers]                                                                                 Get:10 http://security.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [8139 kB]
-31% [4 Packages store 0 B] [8 Packages 3444 kB/17.5 MB 20%] [10 Packages 4103 B/8139 kB 0%]                                                                                           52% [8 Packages 10.9 MB/17.5 MB 63%] [10 Packages 5538 kB/8139 kB 68%]52% [9 Packages store 0 B] [8 Packages 10.9 MB/17.5 MB 63%] [10 Packages 5542 kB/8139 kB 68%]                                                                                             54% [8 Packages 11.4 MB/17.5 MB 65%] [10 Packages 5892 kB/8139 kB 72%]                                                                      65% [8 Packages 15.8 MB/17.5 MB 90%] [Waiting for headers]                                                          Get:11 http://security.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1331 kB]
-65% [8 Packages 15.8 MB/17.5 MB 90%] [11 Packages 45.7 kB/1331 kB 3%]65% [10 Packages store 0 B] [8 Packages 15.8 MB/17.5 MB 90%] [11 Packages 45.7 kB/1331 kB 3%]                                                                                             70% [10 Packages store 0 B] [8 Packages 17.5 MB/17.5 MB 100%]                                                             Get:12 http://archive.ubuntu.com/ubuntu jammy/restricted amd64 Packages [164 kB]
-                                                             70% [10 Packages store 0 B] [12 Packages 43.9 kB/164 kB 27%]                                                            70% [10 Packages store 0 B] [Waiting for headers]                                                 Get:13 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1632 kB]
-70% [10 Packages store 0 B] [13 Packages 10.4 kB/1632 kB 1%]                                                            73% [10 Packages store 0 B]                           Get:14 http://archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages [8446 kB]
-73% [10 Packages store 0 B] [14 Packages 16.2 kB/8446 kB 0%]                                                            86% [10 Packages store 0 B] [Waiting for headers]                                                 Get:15 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [4900 kB]
-86% [10 Packages store 0 B] [15 Packages 74.6 kB/4900 kB 2%]                                                            94% [10 Packages store 0 B]                           Get:16 http://archive.ubuntu.com/ubuntu jammy-updates/multiverse amd64 Packages [104 kB]
-94% [10 Packages store 0 B] [16 Packages 24.1 kB/104 kB 23%]                                                            94% [10 Packages store 0 B]                           Get:17 http://archive.ubuntu.com/ubuntu jammy-backports/main amd64 Packages [82.9 kB]
-94% [10 Packages store 0 B] [17 Packages 19.2 kB/82.9 kB 23%]                                                             94% [10 Packages store 0 B]                           Get:18 http://archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages [35.6 kB]
-94% [10 Packages store 0 B] [18 Packages 1619 B/35.6 kB 5%]                                                           94% [10 Packages store 0 B]                           95% [Working]95% [11 Packages store 0 B]                           96% [Working]96% [8 Packages store 0 B]                          96% [Working]96% [12 Packages store 0 B]                           97% [Working]97% [13 Packages store 0 B]                           97% [Working]97% [14 Packages store 0 B]                           98% [Working]98% [15 Packages store 0 B]                           98% [Working]98% [16 Packages store 0 B]                           99% [Working]99% [17 Packages store 0 B]                           99% [Working]99% [18 Packages store 0 B]                           100% [Working]              Fetched 49.7 MB in 2s (20.1 MB/s)
-Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 34%Reading package lists... 34%Reading package lists... 34%Reading package lists... 34%Reading package lists... 45%Reading package lists... 45%Reading package lists... 64%Reading package lists... 64%Reading package lists... 67%Reading package lists... 67%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 78%Reading package lists... 78%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+0% [Working]            Get:1 http://security.ubuntu.com/ubuntu jammy-security InRelease [129 kB]
+0% [Waiting for headers] [1 InRelease 14.0 kB/129 kB 11%]                                                         Get:2 http://archive.ubuntu.com/ubuntu jammy InRelease [270 kB]
+0% [2 InRelease 12.3 kB/270 kB 5%] [1 InRelease 51.1 kB/129 kB 40%]                                                                   0% [2 InRelease 14.0 kB/270 kB 5%]0% [2 InRelease 14.0 kB/270 kB 5%]                                  Get:3 http://security.ubuntu.com/ubuntu jammy-security/universe amd64 Packages [1382 kB]
+0% [2 InRelease 16.8 kB/270 kB 6%] [3 Packages 4043 B/1382 kB 0%]                                                                 0% [2 InRelease 48.2 kB/270 kB 18%]0% [3 Packages store 0 B] [2 InRelease 48.2 kB/270 kB 18%] [Waiting for headers]                                                                                Get:4 http://security.ubuntu.com/ubuntu jammy-security/multiverse amd64 Packages [110 kB]
+0% [3 Packages store 0 B] [2 InRelease 62.5 kB/270 kB 23%] [4 Packages 8329 B/110 kB 8%]                                                                                        0% [3 Packages store 0 B] [2 InRelease 62.5 kB/270 kB 23%]                                                          Get:5 http://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages [4664 kB]
+0% [3 Packages store 0 B] [2 InRelease 62.5 kB/270 kB 23%] [5 Packages 17.1 kB/4664 kB 0%]                                                                                          0% [2 InRelease 65.4 kB/270 kB 24%] [5 Packages 421 kB/4664 kB 9%]0% [4 Packages store 0 B] [2 InRelease 65.4 kB/270 kB 24%] [5 Packages 432 kB/4664 kB 9%]                                                                                         0% [2 InRelease 68.2 kB/270 kB 25%] [5 Packages 714 kB/4664 kB 15%]                                                                   0% [2 InRelease 93.9 kB/270 kB 35%] [Waiting for headers]                                                         Get:6 http://security.ubuntu.com/ubuntu jammy-security/restricted amd64 Packages [8311 kB]
+0% [2 InRelease 93.9 kB/270 kB 35%] [6 Packages 71.0 kB/8311 kB 1%]0% [5 Packages store 0 B] [2 InRelease 93.9 kB/270 kB 35%] [6 Packages 71.0 kB/8311 kB 1%]                                                                                          0% [5 Packages store 0 B] [2 InRelease 160 kB/270 kB 59%]                                                         0% [2 InRelease 211 kB/270 kB 78%]0% [6 Packages store 0 B] [2 InRelease 211 kB/270 kB 78%]                                                         0% [6 Packages store 0 B]0% [6 Packages store 0 B] [Waiting for headers]                                               Get:7 http://archive.ubuntu.com/ubuntu jammy-updates InRelease [128 kB]
+0% [6 Packages store 0 B] [7 InRelease 2548 B/128 kB 2%]                                                        0% [6 Packages store 0 B]                         0% [Waiting for headers]0% [Waiting for headers]                        Get:8 http://archive.ubuntu.com/ubuntu jammy-backports InRelease [127 kB]
+0% [8 InRelease 5404 B/127 kB 4%]                                 0% [Working]38% [Waiting for headers]                         Get:9 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages [1792 kB]
+38% [9 Packages 2615 B/1792 kB 0%]                                  41% [Waiting for headers]                         Get:10 http://archive.ubuntu.com/ubuntu jammy/multiverse amd64 Packages [266 kB]
+41% [10 Packages 9996 B/266 kB 4%]41% [9 Packages store 0 B] [10 Packages 9996 B/266 kB 4%]                                                         42% [9 Packages store 0 B] [Waiting for headers]                                                Get:11 http://archive.ubuntu.com/ubuntu jammy/universe amd64 Packages [17.5 MB]
+42% [9 Packages store 0 B] [11 Packages 12.5 kB/17.5 MB 0%]                                                           43% [11 Packages 415 kB/17.5 MB 2%]43% [10 Packages store 0 B] [11 Packages 415 kB/17.5 MB 2%]                                                           44% [11 Packages 542 kB/17.5 MB 3%]63% [11 Packages 12.5 MB/17.5 MB 72%]                                     70% [Waiting for headers]                         Get:12 http://archive.ubuntu.com/ubuntu jammy/restricted amd64 Packages [164 kB]
+71% [12 Packages 63.1 kB/164 kB 38%]                                    Get:13 http://archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages [1679 kB]
+71% [11 Packages store 0 B] [13 Packages 193 kB/1679 kB 11%]                                                            73% [11 Packages store 0 B] [Waiting for headers]                                                 Get:14 http://archive.ubuntu.com/ubuntu jammy-updates/restricted amd64 Packages [8697 kB]
+73% [11 Packages store 0 B] [14 Packages 49.2 kB/8697 kB 1%]                                                            87% [11 Packages store 0 B] [Waiting for headers]                                                 Get:15 http://archive.ubuntu.com/ubuntu jammy-updates/multiverse amd64 Packages [104 kB]
+87% [11 Packages store 0 B] [15 Packages 73.4 kB/104 kB 71%]                                                            87% [11 Packages store 0 B] [Waiting for headers]                                                 Get:16 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages [5035 kB]
+87% [11 Packages store 0 B] [16 Packages 27.9 kB/5035 kB 1%]                                                            89% [16 Packages 421 kB/5035 kB 8%]89% [12 Packages store 0 B] [16 Packages 421 kB/5035 kB 8%]                                                           90% [16 Packages 675 kB/5035 kB 13%]90% [13 Packages store 0 B] [16 Packages 675 kB/5035 kB 13%]                                                            92% [16 Packages 1961 kB/5035 kB 39%]92% [14 Packages store 0 B] [16 Packages 1961 kB/5035 kB 39%]                                                             97% [14 Packages store 0 B] [Waiting for headers]                                                 Get:17 http://archive.ubuntu.com/ubuntu jammy-backports/universe amd64 Packages [39.1 kB]
+97% [14 Packages store 0 B] [Waiting for headers]                                                 Get:18 http://archive.ubuntu.com/ubuntu jammy-backports/main amd64 Packages [113 kB]
+97% [14 Packages store 0 B] [18 Packages 4045 B/113 kB 4%]                                                          97% [14 Packages store 0 B]                           98% [Working]98% [15 Packages store 0 B]                           98% [Working]98% [16 Packages store 0 B]                           99% [Working]99% [17 Packages store 0 B]                           99% [Working]99% [18 Packages store 0 B]                           100% [Working]              Fetched 50.5 MB in 3s (15.2 MB/s)
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 33%Reading package lists... 33%Reading package lists... 33%Reading package lists... 33%Reading package lists... 44%Reading package lists... 44%Reading package lists... 64%Reading package lists... 64%Reading package lists... 67%Reading package lists... 67%Reading package lists... 67%Reading package lists... 67%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 78%Reading package lists... 78%Reading package lists... 86%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
 [1;32mroot@ubuntu-22.04[0m:[1;34m/[0m# apt-cache policy tesseract-ocr
 tesseract-ocr:
   Installed: (none)
@@ -36,7 +36,7 @@ tesseract-ocr:
      4.1.1-2.1build1 500
         500 http://archive.ubuntu.com/ubuntu jammy/universe amd64 Packages
 [1;32mroot@ubuntu-22.04[0m:[1;34m/[0m# apt-get install -y tesseract-ocr
-Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 34%Reading package lists... 34%Reading package lists... 34%Reading package lists... 34%Reading package lists... 45%Reading package lists... 45%Reading package lists... 64%Reading package lists... 64%Reading package lists... 67%Reading package lists... 67%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 78%Reading package lists... 78%Reading package lists... 96%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 33%Reading package lists... 33%Reading package lists... 33%Reading package lists... 33%Reading package lists... 44%Reading package lists... 44%Reading package lists... 64%Reading package lists... 64%Reading package lists... 67%Reading package lists... 67%Reading package lists... 67%Reading package lists... 67%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 78%Reading package lists... 78%Reading package lists... 85%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
 Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
 Reading state information... 0% Reading state information... 0%Reading state information... Done
 The following additional packages will be installed:
@@ -55,63 +55,63 @@ The following NEW packages will be installed:
   libpangocairo-1.0-0 libpangoft2-1.0-0 libpixman-1-0 libpng16-16 libtesseract4 libthai-data libthai0 libtiff5
   libwebp7 libwebpmux3 libx11-6 libx11-data libxau6 libxcb-render0 libxcb-shm0 libxcb1 libxdmcp6 libxext6 libxml2
   libxrender1 shared-mime-info tesseract-ocr tesseract-ocr-eng tesseract-ocr-osd ucf xdg-user-dirs
-0 upgraded, 53 newly installed, 0 to remove and 4 not upgraded.
+0 upgraded, 53 newly installed, 0 to remove and 6 not upgraded.
 Need to get 27.2 MB of archives.
 After this operation, 85.9 MB of additional disk space will be used.
 0% [Working]            Get:1 http://archive.ubuntu.com/ubuntu jammy/main amd64 libmd0 amd64 1.0.4-1build1 [23.0 kB]
-0% [1 libmd0 14.2 kB/23.0 kB 62%]                                 0% [Working]            Get:2 http://archive.ubuntu.com/ubuntu jammy/main amd64 libbsd0 amd64 0.11.5-1 [44.8 kB]
-0% [2 libbsd0 2606 B/44.8 kB 6%]                                1% [Waiting for headers]                        Get:3 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libexpat1 amd64 2.4.7-1ubuntu0.10 [104 kB]
-1% [3 libexpat1 2442 B/104 kB 2%]                                 2% [Waiting for headers]                        Get:4 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libfribidi0 amd64 1.0.8-2ubuntu3.1 [26.1 kB]
-2% [4 libfribidi0 806 B/26.1 kB 3%]                                   2% [Waiting for headers]                        Get:5 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libglib2.0-0 amd64 2.72.4-0ubuntu2.11 [1469 kB]
-2% [5 libglib2.0-0 480 B/1469 kB 0%]                                    7% [Waiting for headers]                        Get:6 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libglib2.0-data all 2.72.4-0ubuntu2.11 [5602 B]
-7% [Waiting for headers]                        Get:7 http://archive.ubuntu.com/ubuntu jammy/main amd64 libicu70 amd64 70.1-2 [10.6 MB]
-7% [7 libicu70 12.4 kB/10.6 MB 0%]                                  39% [Waiting for headers]                         Get:8 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libxml2 amd64 2.9.13+dfsg-1ubuntu0.14 [765 kB]
-39% [8 libxml2 34.0 kB/765 kB 4%]                                 41% [Working]             Get:9 http://archive.ubuntu.com/ubuntu jammy/main amd64 shared-mime-info amd64 2.1-2 [454 kB]
-41% [9 shared-mime-info 19.4 kB/454 kB 4%]                                          43% [Waiting for headers]                         Get:10 http://archive.ubuntu.com/ubuntu jammy/main amd64 ucf all 3.0043 [56.1 kB]
-43% [10 ucf 24.2 kB/56.1 kB 43%]                                44% [Working]             Get:11 http://archive.ubuntu.com/ubuntu jammy/main amd64 xdg-user-dirs amd64 0.17-2ubuntu4 [53.9 kB]
-44% [11 xdg-user-dirs 33.4 kB/53.9 kB 62%]                                          44% [Working]             Get:12 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpng16-16 amd64 1.6.37-3ubuntu0.7 [192 kB]
-44% [12 libpng16-16 44.8 kB/192 kB 23%]                                       45% [Working]             Get:13 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxau6 amd64 1:1.0.9-1build5 [7634 B]
+0% [1 libmd0 14.0 kB/23.0 kB 61%]                                 0% [Working]            Get:2 http://archive.ubuntu.com/ubuntu jammy/main amd64 libbsd0 amd64 0.11.5-1 [44.8 kB]
+0% [2 libbsd0 2566 B/44.8 kB 6%]                                1% [Waiting for headers]                        Get:3 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libexpat1 amd64 2.4.7-1ubuntu0.13 [104 kB]
+1% [3 libexpat1 1782 B/104 kB 2%]                                 2% [Waiting for headers]                        Get:4 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libfribidi0 amd64 1.0.8-2ubuntu3.1 [26.1 kB]
+2% [4 libfribidi0 2224 B/26.1 kB 9%]                                    2% [Waiting for headers]                        Get:5 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libglib2.0-0 amd64 2.72.4-0ubuntu2.11 [1469 kB]
+2% [5 libglib2.0-0 1538 B/1469 kB 0%]                                     7% [Waiting for headers]                        Get:6 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libglib2.0-data all 2.72.4-0ubuntu2.11 [5602 B]
+                        Get:7 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libicu70 amd64 70.1-2ubuntu1.2 [10.6 MB]
+7% [7 libicu70 2946 B/10.6 MB 0%]                                 39% [Waiting for headers]                         Get:8 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libxml2 amd64 2.9.13+dfsg-1ubuntu0.14 [765 kB]
+39% [8 libxml2 63.7 kB/765 kB 8%]                                 41% [Waiting for headers]                         Get:9 http://archive.ubuntu.com/ubuntu jammy/main amd64 shared-mime-info amd64 2.1-2 [454 kB]
+41% [9 shared-mime-info 19.1 kB/454 kB 4%]                                          43% [Waiting for headers]                         Get:10 http://archive.ubuntu.com/ubuntu jammy/main amd64 ucf all 3.0043 [56.1 kB]
+43% [10 ucf 23.9 kB/56.1 kB 43%]                                44% [Waiting for headers]                         Get:11 http://archive.ubuntu.com/ubuntu jammy/main amd64 xdg-user-dirs amd64 0.17-2ubuntu4 [53.9 kB]
+44% [11 xdg-user-dirs 31.7 kB/53.9 kB 59%]                                          44% [Waiting for headers]                         Get:12 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpng16-16 amd64 1.6.37-3ubuntu0.7 [192 kB]
+44% [12 libpng16-16 32.8 kB/192 kB 17%]                                       45% [Waiting for headers]                         Get:13 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxau6 amd64 1:1.0.9-1build5 [7634 B]
 45% [13 libxau6 7634 B/7634 B 100%]                                   45% [Working]             Get:14 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxdmcp6 amd64 1:1.1.3-0ubuntu5 [10.9 kB]
-45% [14 libxdmcp6 10.9 kB/10.9 kB 100%]                                       46% [Working]             Get:15 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb1 amd64 1.14-3ubuntu3 [49.0 kB]
-46% [15 libxcb1 29.6 kB/49.0 kB 60%]                                    46% [Working]             Get:16 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libx11-data all 2:1.7.5-1ubuntu0.4 [120 kB]
-47% [16 libx11-data 45.8 kB/120 kB 38%]                                       47% [Working]             Get:17 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libx11-6 amd64 2:1.7.5-1ubuntu0.4 [668 kB]
-47% [17 libx11-6 56.4 kB/668 kB 8%]                                   49% [Waiting for headers]                         Get:18 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxext6 amd64 2:1.3.4-1build1 [31.8 kB]
-50% [18 libxext6 31.8 kB/31.8 kB 100%]                                      50% [Waiting for headers]                         Get:19 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libbrotli1 amd64 1.0.9-2ubuntu0.1 [315 kB]
+             Get:15 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb1 amd64 1.14-3ubuntu3 [49.0 kB]
+46% [15 libxcb1 24.6 kB/49.0 kB 50%]                                    46% [Working]             Get:16 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libx11-data all 2:1.7.5-1ubuntu0.4 [120 kB]
+46% [16 libx11-data 39.5 kB/120 kB 33%]                                       47% [Waiting for headers]                         Get:17 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libx11-6 amd64 2:1.7.5-1ubuntu0.4 [668 kB]
+47% [17 libx11-6 6848 B/668 kB 1%]                                  49% [Waiting for headers]                         Get:18 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxext6 amd64 2:1.3.4-1build1 [31.8 kB]
+50% [18 libxext6 31.8 kB/31.8 kB 100%]                                      50% [Working]             Get:19 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libbrotli1 amd64 1.0.9-2ubuntu0.1 [315 kB]
 50% [19 libbrotli1 65.2 kB/315 kB 21%]                                      51% [Waiting for headers]                         Get:20 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libfreetype6 amd64 2.11.1+dfsg-1ubuntu0.4 [388 kB]
 51% [20 libfreetype6 11.7 kB/388 kB 3%]                                       53% [Waiting for headers]                         Get:21 http://archive.ubuntu.com/ubuntu jammy/main amd64 fonts-dejavu-core all 2.37-2build1 [1041 kB]
 53% [21 fonts-dejavu-core 16.4 kB/1041 kB 2%]                                             56% [Waiting for headers]                         Get:22 http://archive.ubuntu.com/ubuntu jammy/main amd64 fontconfig-config all 2.13.1-4.2ubuntu5 [29.1 kB]
-56% [22 fontconfig-config 0 B/29.1 kB 0%]                                         57% [Waiting for headers]                         Get:23 http://archive.ubuntu.com/ubuntu jammy/main amd64 libfontconfig1 amd64 2.13.1-4.2ubuntu5 [131 kB]
-57% [23 libfontconfig1 6208 B/131 kB 5%]                                        57% [Waiting for headers]                         Get:24 http://archive.ubuntu.com/ubuntu jammy/main amd64 fontconfig amd64 2.13.1-4.2ubuntu5 [177 kB]
-57% [24 fontconfig 5554 B/177 kB 3%]                                    58% [Working]             Get:25 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libarchive13 amd64 3.6.0-1ubuntu1.9 [368 kB]
-58% [25 libarchive13 12.2 kB/368 kB 3%]                                       60% [Waiting for headers]                         Get:26 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpixman-1-0 amd64 0.40.0-1ubuntu0.22.04.1 [264 kB]
-60% [26 libpixman-1-0 37.4 kB/264 kB 14%]                                         61% [Working]             Get:27 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-render0 amd64 1.14-3ubuntu3 [16.4 kB]
+56% [22 fontconfig-config 23.4 kB/29.1 kB 81%]                                              57% [Working]             Get:23 http://archive.ubuntu.com/ubuntu jammy/main amd64 libfontconfig1 amd64 2.13.1-4.2ubuntu5 [131 kB]
+57% [23 libfontconfig1 32.8 kB/131 kB 25%]                                          57% [Waiting for headers]                         Get:24 http://archive.ubuntu.com/ubuntu jammy/main amd64 fontconfig amd64 2.13.1-4.2ubuntu5 [177 kB]
+58% [24 fontconfig 32.8 kB/177 kB 18%]                                      58% [Waiting for headers]                         Get:25 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libarchive13 amd64 3.6.0-1ubuntu1.10 [371 kB]
+58% [25 libarchive13 12.2 kB/371 kB 3%]                                       60% [Waiting for headers]                         Get:26 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpixman-1-0 amd64 0.40.0-1ubuntu0.22.04.1 [264 kB]
+60% [26 libpixman-1-0 34.1 kB/264 kB 13%]                                         61% [Waiting for headers]                         Get:27 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-render0 amd64 1.14-3ubuntu3 [16.4 kB]
 61% [27 libxcb-render0 16.4 kB/16.4 kB 100%]                                            61% [Working]             Get:28 http://archive.ubuntu.com/ubuntu jammy/main amd64 libxcb-shm0 amd64 1.14-3ubuntu3 [5780 B]
-61% [28 libxcb-shm0 5780 B/5780 B 100%]                                       62% [Waiting for headers]                         Get:29 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libxrender1 amd64 1:0.9.10-1ubuntu0.22.04.1 [19.8 kB]
-62% [29 libxrender1 19.8 kB/19.8 kB 100%]                                         62% [Waiting for headers]                         Get:30 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcairo2 amd64 1.16.0-5ubuntu2.1 [628 kB]
-62% [30 libcairo2 31.6 kB/628 kB 5%]                                    64% [Waiting for headers]                         Get:31 http://archive.ubuntu.com/ubuntu jammy/main amd64 libdatrie1 amd64 0.2.13-2 [19.9 kB]
-64% [31 libdatrie1 19.9 kB/19.9 kB 100%]                                        65% [Working]             Get:32 http://archive.ubuntu.com/ubuntu jammy/main amd64 libdeflate0 amd64 1.10-2 [70.9 kB]
-65% [32 libdeflate0 11.6 kB/70.9 kB 16%]                                        65% [Working]             Get:33 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgif7 amd64 5.1.9-2ubuntu0.3 [34.3 kB]
-65% [33 libgif7 5976 B/34.3 kB 17%]                                   66% [Working]             Get:34 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgomp1 amd64 12.3.0-1ubuntu1~22.04.3 [127 kB]
-66% [34 libgomp1 36.9 kB/127 kB 29%]                                    67% [Working]             Get:35 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgraphite2-3 amd64 1.3.14-1ubuntu0.1 [71.6 kB]
-67% [35 libgraphite2-3 3919 B/71.6 kB 5%]                                         67% [Working]             Get:36 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libharfbuzz0b amd64 2.7.4-1ubuntu3.2 [353 kB]
-67% [36 libharfbuzz0b 0 B/353 kB 0%]                                    69% [Waiting for headers]                         Get:37 http://archive.ubuntu.com/ubuntu jammy/main amd64 libjpeg-turbo8 amd64 2.1.2-0ubuntu1 [134 kB]
-69% [37 libjpeg-turbo8 53.3 kB/134 kB 40%]                                          69% [Working]             Get:38 http://archive.ubuntu.com/ubuntu jammy/main amd64 libjpeg8 amd64 8c-2ubuntu10 [2264 B]
-69% [38 libjpeg8 2264 B/2264 B 100%]                                    70% [Working]             Get:39 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libopenjp2-7 amd64 2.4.0-6ubuntu0.5 [158 kB]
-70% [39 libopenjp2-7 24.3 kB/158 kB 15%]                                        71% [Waiting for headers]                         Get:40 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libjbig0 amd64 2.1-3.1ubuntu0.22.04.1 [29.2 kB]
-71% [40 libjbig0 29.2 kB/29.2 kB 100%]                                      71% [Working]             Get:41 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libwebp7 amd64 1.2.2-2ubuntu0.22.04.2 [206 kB]
-71% [41 libwebp7 12.6 kB/206 kB 6%]                                   72% [Waiting for headers]                         Get:42 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libtiff5 amd64 4.3.0-6ubuntu0.14 [185 kB]
-72% [42 libtiff5 55.3 kB/185 kB 30%]                                    73% [Waiting for headers]                         Get:43 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libwebpmux3 amd64 1.2.2-2ubuntu0.22.04.2 [20.5 kB]
-73% [43 libwebpmux3 13.4 kB/20.5 kB 66%]                                        73% [Working]             Get:44 http://archive.ubuntu.com/ubuntu jammy/universe amd64 liblept5 amd64 1.82.0-3build1 [1107 kB]
-73% [44 liblept5 0 B/1107 kB 0%]                                77% [Waiting for headers]                         Get:45 http://archive.ubuntu.com/ubuntu jammy/main amd64 libthai-data all 0.1.29-1build1 [162 kB]
-77% [45 libthai-data 52.6 kB/162 kB 33%]                                        78% [Waiting for headers]                         Get:46 http://archive.ubuntu.com/ubuntu jammy/main amd64 libthai0 amd64 0.1.29-1build1 [19.2 kB]
-78% [46 libthai0 19.2 kB/19.2 kB 100%]                                      78% [Working]             Get:47 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpango-1.0-0 amd64 1.50.6+ds-2ubuntu1 [230 kB]
-78% [47 libpango-1.0-0 15.1 kB/230 kB 7%]                                         79% [Working]             Get:48 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpangoft2-1.0-0 amd64 1.50.6+ds-2ubuntu1 [54.0 kB]
-80% [48 libpangoft2-1.0-0 31.6 kB/54.0 kB 59%]                                              80% [Working]             Get:49 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpangocairo-1.0-0 amd64 1.50.6+ds-2ubuntu1 [39.8 kB]
-80% [49 libpangocairo-1.0-0 31.6 kB/39.8 kB 79%]                                                80% [Working]             Get:50 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libtesseract4 amd64 4.1.1-2.1build1 [1308 kB]
-81% [50 libtesseract4 18.6 kB/1308 kB 1%]                                         85% [Waiting for headers]                         Get:51 http://archive.ubuntu.com/ubuntu jammy/universe amd64 tesseract-ocr-eng all 1:4.00~git30-7274cfa-1.1 [1591 kB]
-85% [51 tesseract-ocr-eng 20.6 kB/1591 kB 1%]                                             90% [Waiting for headers]                         Get:52 http://archive.ubuntu.com/ubuntu jammy/universe amd64 tesseract-ocr-osd all 1:4.00~git30-7274cfa-1.1 [2990 kB]
-90% [52 tesseract-ocr-osd 40.5 kB/2990 kB 1%]                                             99% [Waiting for headers]                         Get:53 http://archive.ubuntu.com/ubuntu jammy/universe amd64 tesseract-ocr amd64 4.1.1-2.1build1 [236 kB]
-99% [53 tesseract-ocr 158 kB/236 kB 67%]                                        100% [Working]              Fetched 27.2 MB in 2s (16.7 MB/s)
+61% [28 libxcb-shm0 5780 B/5780 B 100%]                                       62% [Working]             Get:29 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libxrender1 amd64 1:0.9.10-1ubuntu0.22.04.1 [19.8 kB]
+62% [Waiting for headers]                         Get:30 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libcairo2 amd64 1.16.0-5ubuntu2.1 [628 kB]
+62% [30 libcairo2 65.2 kB/628 kB 10%]                                     64% [Waiting for headers]                         Get:31 http://archive.ubuntu.com/ubuntu jammy/main amd64 libdatrie1 amd64 0.2.13-2 [19.9 kB]
+64% [31 libdatrie1 19.9 kB/19.9 kB 100%]                                        65% [Waiting for headers]                         Get:32 http://archive.ubuntu.com/ubuntu jammy/main amd64 libdeflate0 amd64 1.10-2 [70.9 kB]
+65% [32 libdeflate0 65.2 kB/70.9 kB 92%]                                        65% [Waiting for headers]                         Get:33 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgif7 amd64 5.1.9-2ubuntu0.3 [34.3 kB]
+66% [33 libgif7 34.3 kB/34.3 kB 100%]                                     66% [Working]             Get:34 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgomp1 amd64 12.3.0-1ubuntu1~22.04.5 [127 kB]
+66% [34 libgomp1 33.3 kB/127 kB 26%]                                    67% [Working]             Get:35 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libgraphite2-3 amd64 1.3.14-1ubuntu0.1 [71.6 kB]
+67% [35 libgraphite2-3 3849 B/71.6 kB 5%]                                         67% [Waiting for headers]                         Get:36 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libharfbuzz0b amd64 2.7.4-1ubuntu3.2 [353 kB]
+67% [36 libharfbuzz0b 31.1 kB/353 kB 9%]                                        69% [Waiting for headers]                         Get:37 http://archive.ubuntu.com/ubuntu jammy/main amd64 libjpeg-turbo8 amd64 2.1.2-0ubuntu1 [134 kB]
+69% [37 libjpeg-turbo8 6848 B/134 kB 5%]                                        69% [Waiting for headers]                         Get:38 http://archive.ubuntu.com/ubuntu jammy/main amd64 libjpeg8 amd64 8c-2ubuntu10 [2264 B]
+69% [38 libjpeg8 2264 B/2264 B 100%]                                    70% [Working]             Get:39 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libopenjp2-7 amd64 2.4.0-6ubuntu0.6 [158 kB]
+70% [39 libopenjp2-7 57.3 kB/158 kB 36%]                                        71% [Waiting for headers]                         Get:40 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libjbig0 amd64 2.1-3.1ubuntu0.22.04.1 [29.2 kB]
+71% [40 libjbig0 0 B/29.2 kB 0%]                                71% [Working]             Get:41 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libwebp7 amd64 1.2.2-2ubuntu0.22.04.2 [206 kB]
+71% [41 libwebp7 8919 B/206 kB 4%]                                  72% [Waiting for headers]                         Get:42 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libtiff5 amd64 4.3.0-6ubuntu0.15 [186 kB]
+72% [42 libtiff5 55.3 kB/186 kB 30%]                                    73% [Waiting for headers]                         Get:43 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libwebpmux3 amd64 1.2.2-2ubuntu0.22.04.2 [20.5 kB]
+73% [43 libwebpmux3 428 B/20.5 kB 2%]                                     73% [Working]             Get:44 http://archive.ubuntu.com/ubuntu jammy/universe amd64 liblept5 amd64 1.82.0-3build1 [1107 kB]
+74% [44 liblept5 45.2 kB/1107 kB 4%]                                    77% [Waiting for headers]                         Get:45 http://archive.ubuntu.com/ubuntu jammy/main amd64 libthai-data all 0.1.29-1build1 [162 kB]
+77% [45 libthai-data 52.4 kB/162 kB 32%]                                        78% [Waiting for headers]                         Get:46 http://archive.ubuntu.com/ubuntu jammy/main amd64 libthai0 amd64 0.1.29-1build1 [19.2 kB]
+78% [46 libthai0 19.2 kB/19.2 kB 100%]                                      78% [Waiting for headers]                         Get:47 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpango-1.0-0 amd64 1.50.6+ds-2ubuntu1.1 [230 kB]
+78% [47 libpango-1.0-0 11.3 kB/230 kB 5%]                                         79% [Working]             Get:48 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpangoft2-1.0-0 amd64 1.50.6+ds-2ubuntu1.1 [54.0 kB]
+80% [48 libpangoft2-1.0-0 43.3 kB/54.0 kB 80%]                                              80% [Working]             Get:49 http://archive.ubuntu.com/ubuntu jammy-updates/main amd64 libpangocairo-1.0-0 amd64 1.50.6+ds-2ubuntu1.1 [39.8 kB]
+80% [49 libpangocairo-1.0-0 39.8 kB/39.8 kB 100%]                                                 80% [Working]             Get:50 http://archive.ubuntu.com/ubuntu jammy/universe amd64 libtesseract4 amd64 4.1.1-2.1build1 [1308 kB]
+81% [50 libtesseract4 14.5 kB/1308 kB 1%]                                         85% [Working]             Get:51 http://archive.ubuntu.com/ubuntu jammy/universe amd64 tesseract-ocr-eng all 1:4.00~git30-7274cfa-1.1 [1591 kB]
+85% [51 tesseract-ocr-eng 1716 B/1591 kB 0%]                                            90% [Waiting for headers]                         Get:52 http://archive.ubuntu.com/ubuntu jammy/universe amd64 tesseract-ocr-osd all 1:4.00~git30-7274cfa-1.1 [2990 kB]
+90% [52 tesseract-ocr-osd 0 B/2990 kB 0%]                                         99% [Waiting for headers]                         Get:53 http://archive.ubuntu.com/ubuntu jammy/universe amd64 tesseract-ocr amd64 4.1.1-2.1build1 [236 kB]
+99% [53 tesseract-ocr 22.8 kB/236 kB 10%]                                         100% [Working]              Fetched 27.2 MB in 2s (12.5 MB/s)
 debconf: delaying package configuration, since apt-utils is not installed
 Selecting previously unselected package libmd0:amd64.
 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 4393 files and directories currently installed.)
@@ -121,8 +121,8 @@ Selecting previously unselected package libbsd0:amd64.
 Preparing to unpack .../01-libbsd0_0.11.5-1_amd64.deb ...
 Unpacking libbsd0:amd64 (0.11.5-1) ...
 Selecting previously unselected package libexpat1:amd64.
-Preparing to unpack .../02-libexpat1_2.4.7-1ubuntu0.10_amd64.deb ...
-Unpacking libexpat1:amd64 (2.4.7-1ubuntu0.10) ...
+Preparing to unpack .../02-libexpat1_2.4.7-1ubuntu0.13_amd64.deb ...
+Unpacking libexpat1:amd64 (2.4.7-1ubuntu0.13) ...
 Selecting previously unselected package libfribidi0:amd64.
 Preparing to unpack .../03-libfribidi0_1.0.8-2ubuntu3.1_amd64.deb ...
 Unpacking libfribidi0:amd64 (1.0.8-2ubuntu3.1) ...
@@ -133,8 +133,8 @@ Selecting previously unselected package libglib2.0-data.
 Preparing to unpack .../05-libglib2.0-data_2.72.4-0ubuntu2.11_all.deb ...
 Unpacking libglib2.0-data (2.72.4-0ubuntu2.11) ...
 Selecting previously unselected package libicu70:amd64.
-Preparing to unpack .../06-libicu70_70.1-2_amd64.deb ...
-Unpacking libicu70:amd64 (70.1-2) ...
+Preparing to unpack .../06-libicu70_70.1-2ubuntu1.2_amd64.deb ...
+Unpacking libicu70:amd64 (70.1-2ubuntu1.2) ...
 Selecting previously unselected package libxml2:amd64.
 Preparing to unpack .../07-libxml2_2.9.13+dfsg-1ubuntu0.14_amd64.deb ...
 Unpacking libxml2:amd64 (2.9.13+dfsg-1ubuntu0.14) ...
@@ -188,8 +188,8 @@ Selecting previously unselected package fontconfig.
 Preparing to unpack .../23-fontconfig_2.13.1-4.2ubuntu5_amd64.deb ...
 Unpacking fontconfig (2.13.1-4.2ubuntu5) ...
 Selecting previously unselected package libarchive13:amd64.
-Preparing to unpack .../24-libarchive13_3.6.0-1ubuntu1.9_amd64.deb ...
-Unpacking libarchive13:amd64 (3.6.0-1ubuntu1.9) ...
+Preparing to unpack .../24-libarchive13_3.6.0-1ubuntu1.10_amd64.deb ...
+Unpacking libarchive13:amd64 (3.6.0-1ubuntu1.10) ...
 Selecting previously unselected package libpixman-1-0:amd64.
 Preparing to unpack .../25-libpixman-1-0_0.40.0-1ubuntu0.22.04.1_amd64.deb ...
 Unpacking libpixman-1-0:amd64 (0.40.0-1ubuntu0.22.04.1) ...
@@ -215,8 +215,8 @@ Selecting previously unselected package libgif7:amd64.
 Preparing to unpack .../32-libgif7_5.1.9-2ubuntu0.3_amd64.deb ...
 Unpacking libgif7:amd64 (5.1.9-2ubuntu0.3) ...
 Selecting previously unselected package libgomp1:amd64.
-Preparing to unpack .../33-libgomp1_12.3.0-1ubuntu1~22.04.3_amd64.deb ...
-Unpacking libgomp1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+Preparing to unpack .../33-libgomp1_12.3.0-1ubuntu1~22.04.5_amd64.deb ...
+Unpacking libgomp1:amd64 (12.3.0-1ubuntu1~22.04.5) ...
 Selecting previously unselected package libgraphite2-3:amd64.
 Preparing to unpack .../34-libgraphite2-3_1.3.14-1ubuntu0.1_amd64.deb ...
 Unpacking libgraphite2-3:amd64 (1.3.14-1ubuntu0.1) ...
@@ -230,8 +230,8 @@ Selecting previously unselected package libjpeg8:amd64.
 Preparing to unpack .../37-libjpeg8_8c-2ubuntu10_amd64.deb ...
 Unpacking libjpeg8:amd64 (8c-2ubuntu10) ...
 Selecting previously unselected package libopenjp2-7:amd64.
-Preparing to unpack .../38-libopenjp2-7_2.4.0-6ubuntu0.5_amd64.deb ...
-Unpacking libopenjp2-7:amd64 (2.4.0-6ubuntu0.5) ...
+Preparing to unpack .../38-libopenjp2-7_2.4.0-6ubuntu0.6_amd64.deb ...
+Unpacking libopenjp2-7:amd64 (2.4.0-6ubuntu0.6) ...
 Selecting previously unselected package libjbig0:amd64.
 Preparing to unpack .../39-libjbig0_2.1-3.1ubuntu0.22.04.1_amd64.deb ...
 Unpacking libjbig0:amd64 (2.1-3.1ubuntu0.22.04.1) ...
@@ -239,8 +239,8 @@ Selecting previously unselected package libwebp7:amd64.
 Preparing to unpack .../40-libwebp7_1.2.2-2ubuntu0.22.04.2_amd64.deb ...
 Unpacking libwebp7:amd64 (1.2.2-2ubuntu0.22.04.2) ...
 Selecting previously unselected package libtiff5:amd64.
-Preparing to unpack .../41-libtiff5_4.3.0-6ubuntu0.14_amd64.deb ...
-Unpacking libtiff5:amd64 (4.3.0-6ubuntu0.14) ...
+Preparing to unpack .../41-libtiff5_4.3.0-6ubuntu0.15_amd64.deb ...
+Unpacking libtiff5:amd64 (4.3.0-6ubuntu0.15) ...
 Selecting previously unselected package libwebpmux3:amd64.
 Preparing to unpack .../42-libwebpmux3_1.2.2-2ubuntu0.22.04.2_amd64.deb ...
 Unpacking libwebpmux3:amd64 (1.2.2-2ubuntu0.22.04.2) ...
@@ -254,14 +254,14 @@ Selecting previously unselected package libthai0:amd64.
 Preparing to unpack .../45-libthai0_0.1.29-1build1_amd64.deb ...
 Unpacking libthai0:amd64 (0.1.29-1build1) ...
 Selecting previously unselected package libpango-1.0-0:amd64.
-Preparing to unpack .../46-libpango-1.0-0_1.50.6+ds-2ubuntu1_amd64.deb ...
-Unpacking libpango-1.0-0:amd64 (1.50.6+ds-2ubuntu1) ...
+Preparing to unpack .../46-libpango-1.0-0_1.50.6+ds-2ubuntu1.1_amd64.deb ...
+Unpacking libpango-1.0-0:amd64 (1.50.6+ds-2ubuntu1.1) ...
 Selecting previously unselected package libpangoft2-1.0-0:amd64.
-Preparing to unpack .../47-libpangoft2-1.0-0_1.50.6+ds-2ubuntu1_amd64.deb ...
-Unpacking libpangoft2-1.0-0:amd64 (1.50.6+ds-2ubuntu1) ...
+Preparing to unpack .../47-libpangoft2-1.0-0_1.50.6+ds-2ubuntu1.1_amd64.deb ...
+Unpacking libpangoft2-1.0-0:amd64 (1.50.6+ds-2ubuntu1.1) ...
 Selecting previously unselected package libpangocairo-1.0-0:amd64.
-Preparing to unpack .../48-libpangocairo-1.0-0_1.50.6+ds-2ubuntu1_amd64.deb ...
-Unpacking libpangocairo-1.0-0:amd64 (1.50.6+ds-2ubuntu1) ...
+Preparing to unpack .../48-libpangocairo-1.0-0_1.50.6+ds-2ubuntu1.1_amd64.deb ...
+Unpacking libpangocairo-1.0-0:amd64 (1.50.6+ds-2ubuntu1.1) ...
 Selecting previously unselected package libtesseract4:amd64.
 Preparing to unpack .../49-libtesseract4_4.1.1-2.1build1_amd64.deb ...
 Unpacking libtesseract4:amd64 (4.1.1-2.1build1) ...
@@ -274,7 +274,7 @@ Unpacking tesseract-ocr-osd (1:4.00~git30-7274cfa-1.1) ...
 Selecting previously unselected package tesseract-ocr.
 Preparing to unpack .../52-tesseract-ocr_4.1.1-2.1build1_amd64.deb ...
 Unpacking tesseract-ocr (4.1.1-2.1build1) ...
-Setting up libexpat1:amd64 (2.4.7-1ubuntu0.10) ...
+Setting up libexpat1:amd64 (2.4.7-1ubuntu0.13) ...
 Setting up libgraphite2-3:amd64 (1.3.14-1ubuntu0.1) ...
 Setting up libpixman-1-0:amd64 (0.40.0-1ubuntu0.22.04.1) ...
 Setting up libxau6:amd64 (1:1.0.9-1build5) ...
@@ -285,7 +285,7 @@ No schema files found: doing nothing.
 Setting up libbrotli1:amd64 (1.0.9-2ubuntu0.1) ...
 Setting up libdeflate0:amd64 (1.10-2) ...
 Setting up tesseract-ocr-eng (1:4.00~git30-7274cfa-1.1) ...
-Setting up libgomp1:amd64 (12.3.0-1ubuntu1~22.04.3) ...
+Setting up libgomp1:amd64 (12.3.0-1ubuntu1~22.04.5) ...
 Setting up libjbig0:amd64 (2.1-3.1ubuntu0.22.04.1) ...
 Setting up libglib2.0-data (2.72.4-0ubuntu2.11) ...
 Setting up libx11-data (2:1.7.5-1ubuntu0.4) ...
@@ -297,12 +297,12 @@ Setting up libjpeg-turbo8:amd64 (2.1.2-0ubuntu1) ...
 Setting up libwebp7:amd64 (1.2.2-2ubuntu0.22.04.2) ...
 Setting up libgif7:amd64 (5.1.9-2ubuntu0.3) ...
 Setting up libmd0:amd64 (1.0.4-1build1) ...
-Setting up libopenjp2-7:amd64 (2.4.0-6ubuntu0.5) ...
+Setting up libopenjp2-7:amd64 (2.4.0-6ubuntu0.6) ...
 Setting up libthai-data (0.1.29-1build1) ...
 Setting up tesseract-ocr-osd (1:4.00~git30-7274cfa-1.1) ...
 Setting up libwebpmux3:amd64 (1.2.2-2ubuntu0.22.04.2) ...
 Setting up libbsd0:amd64 (0.11.5-1) ...
-Setting up libicu70:amd64 (70.1-2) ...
+Setting up libicu70:amd64 (70.1-2ubuntu1.2) ...
 Setting up libjpeg8:amd64 (8c-2ubuntu10) ...
 Setting up libxdmcp6:amd64 (1:1.1.3-0ubuntu5) ...
 Setting up libxcb1:amd64 (1.14-3ubuntu3) ...
@@ -313,39 +313,39 @@ Setting up libthai0:amd64 (0.1.29-1build1) ...
 Setting up libfreetype6:amd64 (2.11.1+dfsg-1ubuntu0.4) ...
 Setting up libx11-6:amd64 (2:1.7.5-1ubuntu0.4) ...
 Setting up libharfbuzz0b:amd64 (2.7.4-1ubuntu3.2) ...
-Setting up libtiff5:amd64 (4.3.0-6ubuntu0.14) ...
+Setting up libtiff5:amd64 (4.3.0-6ubuntu0.15) ...
 Setting up libfontconfig1:amd64 (2.13.1-4.2ubuntu5) ...
 Setting up libxml2:amd64 (2.9.13+dfsg-1ubuntu0.14) ...
 Setting up fontconfig (2.13.1-4.2ubuntu5) ...
 Regenerating fonts cache... done.
 Setting up libxrender1:amd64 (1:0.9.10-1ubuntu0.22.04.1) ...
-Setting up libarchive13:amd64 (3.6.0-1ubuntu1.9) ...
-Setting up libpango-1.0-0:amd64 (1.50.6+ds-2ubuntu1) ...
+Setting up libarchive13:amd64 (3.6.0-1ubuntu1.10) ...
+Setting up libpango-1.0-0:amd64 (1.50.6+ds-2ubuntu1.1) ...
 Setting up libxext6:amd64 (2:1.3.4-1build1) ...
 Setting up libcairo2:amd64 (1.16.0-5ubuntu2.1) ...
 Setting up liblept5:amd64 (1.82.0-3build1) ...
 Setting up shared-mime-info (2.1-2) ...
 Setting up libtesseract4:amd64 (4.1.1-2.1build1) ...
-Setting up libpangoft2-1.0-0:amd64 (1.50.6+ds-2ubuntu1) ...
-Setting up libpangocairo-1.0-0:amd64 (1.50.6+ds-2ubuntu1) ...
+Setting up libpangoft2-1.0-0:amd64 (1.50.6+ds-2ubuntu1.1) ...
+Setting up libpangocairo-1.0-0:amd64 (1.50.6+ds-2ubuntu1.1) ...
 Setting up tesseract-ocr (4.1.1-2.1build1) ...
-Processing triggers for libc-bin (2.35-0ubuntu3.18) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.19) ...
 [1;32mroot@ubuntu-22.04[0m:[1;34m/[0m# apt-get clean
 [1;32mroot@ubuntu-22.04[0m:[1;34m/[0m# dpkg-query -W -f='${Package} ${Version} ${Installed-Size}KiB\n' | grep -Ei 'tesseract|lept|libarchive|libtiff|libwebp|libgif|libpng|libjpeg|libopenjp|libicu|libpango|libcairo'
-libarchive13 3.6.0-1ubuntu1.9 877KiB
+libarchive13 3.6.0-1ubuntu1.10 877KiB
 libcairo2 1.16.0-5ubuntu2.1 1351KiB
 libgif7 5.1.9-2ubuntu0.3 73KiB
-libicu70 70.1-2 34444KiB
+libicu70 70.1-2ubuntu1.2 34445KiB
 libjpeg-turbo8 2.1.2-0ubuntu1 543KiB
 libjpeg8 8c-2ubuntu10 9KiB
 liblept5 1.82.0-3build1 2748KiB
-libopenjp2-7 2.4.0-6ubuntu0.5 408KiB
-libpango-1.0-0 1.50.6+ds-2ubuntu1 563KiB
-libpangocairo-1.0-0 1.50.6+ds-2ubuntu1 159KiB
-libpangoft2-1.0-0 1.50.6+ds-2ubuntu1 197KiB
+libopenjp2-7 2.4.0-6ubuntu0.6 408KiB
+libpango-1.0-0 1.50.6+ds-2ubuntu1.1 563KiB
+libpangocairo-1.0-0 1.50.6+ds-2ubuntu1.1 159KiB
+libpangoft2-1.0-0 1.50.6+ds-2ubuntu1.1 197KiB
 libpng16-16 1.6.37-3ubuntu0.7 354KiB
 libtesseract4 4.1.1-2.1build1 3201KiB
-libtiff5 4.3.0-6ubuntu0.14 585KiB
+libtiff5 4.3.0-6ubuntu0.15 586KiB
 libwebp7 1.2.2-2ubuntu0.22.04.2 439KiB
 libwebpmux3 1.2.2-2ubuntu0.22.04.2 63KiB
 tesseract-ocr 4.1.1-2.1build1 904KiB
@@ -517,21 +517,21 @@ tesseract-ocr-yor - tesseract-ocr language files for Yoruba
 [1;32mroot@ubuntu-22.04[0m:[1;34m/[0m# apt-cache search --names-only '^tesseract-ocr-' | grep -vE '^tesseract-ocr-(all|script-|osd|dev)' | wc -l
 123
 [1;32mroot@ubuntu-22.04[0m:[1;34m/[0m# apt-get install --assume-no libtesseract-dev
-Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 34%Reading package lists... 34%Reading package lists... 34%Reading package lists... 34%Reading package lists... 45%Reading package lists... 45%Reading package lists... 64%Reading package lists... 64%Reading package lists... 67%Reading package lists... 67%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 78%Reading package lists... 78%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 33%Reading package lists... 33%Reading package lists... 33%Reading package lists... 33%Reading package lists... 44%Reading package lists... 44%Reading package lists... 64%Reading package lists... 64%Reading package lists... 67%Reading package lists... 67%Reading package lists... 67%Reading package lists... 67%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 78%Reading package lists... 78%Reading package lists... 84%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
 Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
 Reading state information... 0% Reading state information... 1%Reading state information... Done
 The following additional packages will be installed:
   libarchive-dev libleptonica-dev
 The following NEW packages will be installed:
   libarchive-dev libleptonica-dev libtesseract-dev
-0 upgraded, 3 newly installed, 0 to remove and 4 not upgraded.
-Need to get 3744 kB of archives.
+0 upgraded, 3 newly installed, 0 to remove and 6 not upgraded.
+Need to get 3743 kB of archives.
 After this operation, 16.0 MB of additional disk space will be used.
 Do you want to continue? [Y/n] N
 Abort.
 [1;32mroot@ubuntu-22.04[0m:[1;34m/[0m# apt-get install --assume-no tesseract-ocr-all
-Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 34%Reading package lists... 34%Reading package lists... 34%Reading package lists... 34%Reading package lists... 45%Reading package lists... 45%Reading package lists... 64%Reading package lists... 64%Reading package lists... 67%Reading package lists... 67%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 78%Reading package lists... 78%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
-Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 3%Reading package lists... 33%Reading package lists... 33%Reading package lists... 33%Reading package lists... 33%Reading package lists... 44%Reading package lists... 44%Reading package lists... 64%Reading package lists... 64%Reading package lists... 67%Reading package lists... 67%Reading package lists... 67%Reading package lists... 67%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 68%Reading package lists... 78%Reading package lists... 78%Reading package lists... 80%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
 Reading state information... 0% Reading state information... 1%Reading state information... Done
 The following additional packages will be installed:
   tesseract-ocr-afr tesseract-ocr-amh tesseract-ocr-ara tesseract-ocr-asm tesseract-ocr-aze tesseract-ocr-aze-cyrl
@@ -595,7 +595,7 @@ The following NEW packages will be installed:
   tesseract-ocr-swe tesseract-ocr-syr tesseract-ocr-tam tesseract-ocr-tat tesseract-ocr-tel tesseract-ocr-tgk
   tesseract-ocr-tha tesseract-ocr-tir tesseract-ocr-ton tesseract-ocr-tur tesseract-ocr-uig tesseract-ocr-ukr
   tesseract-ocr-urd tesseract-ocr-uzb tesseract-ocr-uzb-cyrl tesseract-ocr-vie tesseract-ocr-yid tesseract-ocr-yor
-0 upgraded, 160 newly installed, 0 to remove and 4 not upgraded.
+0 upgraded, 160 newly installed, 0 to remove and 6 not upgraded.
 Need to get 281 MB of archives.
 After this operation, 686 MB of additional disk space will be used.
 Do you want to continue? [Y/n] N
