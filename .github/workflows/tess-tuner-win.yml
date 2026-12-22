@@ -1,0 +1,35 @@
+name: tess-tuner-win
+on:
+  push:
+    branches: [tesseract-556]
+    paths: ['.github/workflows/tess-tuner-win.yml']
+permissions: { contents: write }
+jobs:
+  tuner:
+    strategy:
+      fail-fast: false
+      matrix: { os: [windows-latest, windows-11-arm] }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    defaults: { run: { shell: pwsh } }
+    env: { CAP_OUT: 'C:\ocr\out', PYTHONUTF8: '1' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - name: Prepare
+        run: |
+          New-Item -ItemType Directory C:\ocr, C:\ocr\in, C:\ocr\out | Out-Null
+          Copy-Item tesseract\tunerwin\kit.zip, tesseract\tunerwin\test.py C:\ocr
+          Copy-Item tesseract\tunerwin\in\* C:\ocr\in
+          Copy-Item -Recurse tesseract\install\windows\scripts C:\ocr\scripts
+          Set-Content C:\ocr\scripts\ver.bat "@echo off`r`ntitle path check`r`nwhere tesseract`r`ntesseract --version`r`npause"
+          Invoke-WebRequest https://github.com/tesseract-ocr/tesseract/releases/download/5.5.6/tesseract-ocr-w64-setup-5.5.6.20261219.exe -OutFile C:\ocr\setup.exe
+          Start-Process C:\ocr\setup.exe -ArgumentList '/S' -Wait
+          python -m pip install --quiet pillow numpy pywinauto
+      - name: Test
+        working-directory: C:\ocr
+        run: python test.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'tuner-${{ matrix.os }}', path: 'C:\ocr\out' }
