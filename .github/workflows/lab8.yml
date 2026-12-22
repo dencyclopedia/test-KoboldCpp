@@ -1,0 +1,32 @@
+# lab8: two macOS checks: the quarantined 1.127 file from a shell, and a cut-off download on a Mac without aria2.
+name: lab8
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+env: { REL: "https://github.com/LostRuins/koboldcpp/releases/download", OUT: results-lab8/mac15, MAIN: koboldcpp-mac-arm64 }
+jobs:
+  mac:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p models "$OUT" b127 b126
+          curl -sSfLo models/qwen2.5-0.5b-instruct-q4_k_m.gguf https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/main/qwen2.5-0.5b-instruct-q4_k_m.gguf
+          curl -sSfLo "b127/$MAIN" "$REL/v1.127/$MAIN"; curl -sSfLo "b126/$MAIN" "$REL/v1.126.2/$MAIN"; chmod +x b127/* b126/*
+      - name: quarantined file
+        shell: bash {0}
+        run: |
+          cp "b127/$MAIN" q; xattr -w com.apple.quarantine "0083;5f3b0000;Safari;" q
+          { echo "== attribute"; xattr -l q; echo "== spctl"; spctl --assess --type execute --verbose=4 q 2>&1; echo "spctl exit $?"; echo "== run"; ./q --version 2>&1 | tail -5; echo "run exit ${PIPESTATUS[0]}"; } > "$OUT/quarantine.txt"; cat "$OUT/quarantine.txt"
+      - name: interrupted download without aria2
+        shell: bash {0}
+        run: |
+          echo "aria2c before: $(which aria2c)" | tee "$OUT/downloader.txt"; while p=$(which aria2c); do sudo rm "$p"; hash -r; done
+          echo "aria2c after: $(which aria2c); curl: $(which curl); wget: $(which wget)" | tee -a "$OUT/downloader.txt"
+          for v in 126 127; do python3 scripts/v1127_probe.py "b$v/$MAIN" models "$OUT/probe" "1.$v" download 5650; cat "$OUT/probe/1.$v-download.json"; done
+      - name: save
+        if: always()
+        run: |
+          find results-lab8 -name "*.gguf*" -delete
+          git config user.name "kcpp-lab"; git config user.email "lab@users.noreply.github.com"
+          git add results-lab8 && git commit -qm "lab8 results" && git pull -q --rebase && git push -q
