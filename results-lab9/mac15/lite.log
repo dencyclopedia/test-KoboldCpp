@@ -1,6 +1,6 @@
 ***
 Welcome to KoboldCpp - Version 1.127
-Loading Chat Completions Adapter: /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kcpp_adapters/AutoGuess.json
+Loading Chat Completions Adapter: /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kcpp_adapters/AutoGuess.json
 Chat Completions Adapter Loaded
 MacOS detected: Auto GPU layers set to maximum
 System: Darwin Darwin Kernel Version 24.6.0: Sun Oct 11 23:44:11 PDT 2026; root:xnu-11417.140.69.713.47~2/RELEASE_ARM64_VMAPPLE arm64 arm
@@ -12,86 +12,86 @@ Namespace(usecuda=None, usevulkan=None, usecpu=False, model=['/Users/runner/work
 ==========
 Loading Text Model: /Users/runner/work/test-KoboldCpp/test-KoboldCpp/models/qwen2.5-0.5b-instruct-q4_k_m.gguf
 ggml_metal_library_init: default.metallib not found, loading kernel sources
-ggml_metal_library_init: GGML_METAL_PATH_RESOURCES = /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_aux.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_f8_e4m3.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_f16.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_f32.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_q4_0.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_q4_1.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_q5_0.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_q5_1.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_q8_0.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_tensor.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_vec_f8_e4m3.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_vec_f16.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_vec_f32.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_vec_q4_0.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_vec_q4_1.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_vec_q5_0.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_vec_q5_1.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/fa_vec_q8_0.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/mul_mv.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/mul_mv_mma.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/mul_mm.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/mul_mm_tensor.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/quantize.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/softmax.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/norm.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/unary.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/binbcast.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/reduce.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/tri.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/ssm.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/wkv.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/gated_delta_net.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/solve_tri.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/rope.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/conv.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/upscale.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/argsort.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/pool.metal'
-ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000596KqDj4O/kernels/misc.metal'
-ggml_metal_library_compile_all: compiled 'fa_aux' library in 1.002 sec
-ggml_metal_library_compile_all: compiled 'fa_f8_e4m3' library in 1.740 sec
-ggml_metal_library_compile_all: compiled 'fa_f16' library in 2.438 sec
-ggml_metal_library_compile_all: compiled 'fa_f32' library in 3.144 sec
-ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 3.533 sec
-ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 4.381 sec
-ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 5.407 sec
-ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 4.625 sec
-ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 5.679 sec
-ggml_metal_library_compile_all: compiled 'fa_tensor' library in 4.580 sec
-ggml_metal_library_compile_all: compiled 'fa_vec_f8_e4m3' library in 6.204 sec
-ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 9.739 sec
-ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 6.880 sec
-ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 11.453 sec
-ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 14.482 sec
-ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 18.628 sec
-ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 15.681 sec
-ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 22.289 sec
-ggml_metal_library_compile_all: compiled 'mul_mv' library in 20.351 sec
-ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 17.974 sec
-ggml_metal_library_compile_all: compiled 'mul_mm' library in 24.775 sec
-ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 22.318 sec
-ggml_metal_library_compile_all: compiled 'quantize' library in 20.866 sec
-ggml_metal_library_compile_all: compiled 'softmax' library in 22.332 sec
-ggml_metal_library_compile_all: compiled 'norm' library in 24.815 sec
-ggml_metal_library_compile_all: compiled 'unary' library in 22.435 sec
-ggml_metal_library_compile_all: compiled 'binbcast' library in 24.909 sec
-ggml_metal_library_compile_all: compiled 'reduce' library in 24.801 sec
-ggml_metal_library_compile_all: compiled 'tri' library in 22.424 sec
-ggml_metal_library_compile_all: compiled 'ssm' library in 22.532 sec
-ggml_metal_library_compile_all: compiled 'wkv' library in 24.895 sec
-ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 22.445 sec
-ggml_metal_library_compile_all: compiled 'solve_tri' library in 24.879 sec
-ggml_metal_library_compile_all: compiled 'rope' library in 22.542 sec
-ggml_metal_library_compile_all: compiled 'conv' library in 22.729 sec
-ggml_metal_library_compile_all: compiled 'upscale' library in 24.907 sec
-ggml_metal_library_compile_all: compiled 'argsort' library in 22.786 sec
-ggml_metal_library_compile_all: compiled 'pool' library in 24.882 sec
-ggml_metal_library_compile_all: compiled 'misc' library in 25.066 sec
-ggml_metal_library_compile_all: loaded 39 libraries from source in 25.673 sec (max single = 25.066 sec)
+ggml_metal_library_init: GGML_METAL_PATH_RESOURCES = /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_aux.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_f8_e4m3.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_f16.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_f32.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_q4_0.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_q4_1.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_q5_0.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_q5_1.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_q8_0.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_tensor.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_vec_f8_e4m3.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_vec_f16.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_vec_f32.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_vec_q4_0.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_vec_q4_1.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_vec_q5_0.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_vec_q5_1.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/fa_vec_q8_0.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/mul_mv.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/mul_mv_mma.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/mul_mm.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/mul_mm_tensor.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/quantize.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/softmax.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/norm.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/unary.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/binbcast.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/reduce.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/tri.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/ssm.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/wkv.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/gated_delta_net.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/solve_tri.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/rope.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/conv.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/upscale.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/argsort.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/pool.metal'
+ggml_metal_library_init: loading '/private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00000557rR7San/kernels/misc.metal'
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 2.017 sec
+ggml_metal_library_compile_all: compiled 'fa_f8_e4m3' library in 1.660 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 1.757 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 2.836 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 3.749 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 2.969 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 3.808 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 4.719 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 4.683 sec
+ggml_metal_library_compile_all: compiled 'fa_tensor' library in 3.712 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f8_e4m3' library in 5.321 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 8.542 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 9.120 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 9.382 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 13.228 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 12.565 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 17.243 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 16.555 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 18.303 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 19.493 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 21.646 sec
+ggml_metal_library_compile_all: compiled 'mul_mm_tensor' library in 19.556 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 22.158 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 21.643 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 19.568 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 19.689 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 19.605 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 22.131 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 19.666 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 22.160 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 22.104 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 19.662 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 22.127 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 19.739 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 22.227 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 19.721 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 22.298 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 19.698 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 22.410 sec
+ggml_metal_library_compile_all: loaded 39 libraries from source in 23.005 sec (max single = 22.410 sec)
 ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
 ggml_metal_device_init: GPU name:   MTL0 (Apple Paravirtual device)
 ggml_metal_device_init: GPU family: MTLGPUFamilyApple5  (1005)
@@ -236,20 +236,20 @@ resolve_fused_ops: fused DeepSeek V4 HC post enabled
 sched_reserve:       MTL0 compute buffer size =     7.00 MiB
 sched_reserve:        CPU compute buffer size =   321.77 MiB
 sched_reserve: graph (pp bs=512, tg bs=1): nodes = 825 / 825, splits = 387 / 339, input objects = 4 / 4, input tensors = 9 / 9
-sched_reserve: reserve took 9.88 ms, sched copies = 1
+sched_reserve: reserve took 21.47 ms, sched copies = 1
 attach_threadpool: call
 ggml_metal_library_compile_pipeline: compiling pipeline: base = 'kernel_bin_fuse_f32_f32_f32_4', name = 'kernel_bin_fuse_f32_f32_f32_4_op=2_nf=1_rb=1_cb=0'
-ggml_metal_library_compile_pipeline: loaded kernel_bin_fuse_f32_f32_f32_4_op=2_nf=1_rb=1_cb=0   0x600002ce8280 | th_max = 1024 | th_width =   32
+ggml_metal_library_compile_pipeline: loaded kernel_bin_fuse_f32_f32_f32_4_op=2_nf=1_rb=1_cb=0   0x600001688780 | th_max = 1024 | th_width =   32
 ggml_metal_library_compile_pipeline: compiling pipeline: base = 'kernel_bin_fuse_f32_f32_f32_4', name = 'kernel_bin_fuse_f32_f32_f32_4_op=0_nf=1_rb=1_cb=0'
-ggml_metal_library_compile_pipeline: loaded kernel_bin_fuse_f32_f32_f32_4_op=0_nf=1_rb=1_cb=0   0x600002ce85a0 | th_max = 1024 | th_width =   32
+ggml_metal_library_compile_pipeline: loaded kernel_bin_fuse_f32_f32_f32_4_op=0_nf=1_rb=1_cb=0   0x6000016fc280 | th_max = 1024 | th_width =   32
 ggml_metal_library_compile_pipeline: compiling pipeline: base = 'kernel_rope_neox_f32', name = 'kernel_rope_neox_f32_imrope=0_is_back=0'
-ggml_metal_library_compile_pipeline: loaded kernel_rope_neox_f32_imrope=0_is_back=0    0x600002c90960 | th_max = 1024 | th_width =   32
+ggml_metal_library_compile_pipeline: loaded kernel_rope_neox_f32_imrope=0_is_back=0    0x6000016b2760 | th_max = 1024 | th_width =   32
 ggml_metal_library_compile_pipeline: compiling pipeline: base = 'kernel_set_rows_f32_i64_f16', name = 'kernel_set_rows_f32_i64_f16'
-ggml_metal_library_compile_pipeline: loaded kernel_set_rows_f32_i64_f16                0x600002ce8640 | th_max = 1024 | th_width =   32
+ggml_metal_library_compile_pipeline: loaded kernel_set_rows_f32_i64_f16                0x6000016fc320 | th_max = 1024 | th_width =   32
 ggml_metal_library_compile_pipeline: compiling pipeline: base = 'kernel_bin_fuse_f32_f32_f32_4', name = 'kernel_bin_fuse_f32_f32_f32_4_op=0_nf=1_rb=0_cb=0'
-ggml_metal_library_compile_pipeline: loaded kernel_bin_fuse_f32_f32_f32_4_op=0_nf=1_rb=0_cb=0   0x600002ce86e0 | th_max = 1024 | th_width =   32
+ggml_metal_library_compile_pipeline: loaded kernel_bin_fuse_f32_f32_f32_4_op=0_nf=1_rb=0_cb=0   0x6000016b26c0 | th_max = 1024 | th_width =   32
 ggml_metal_library_compile_pipeline: compiling pipeline: base = 'kernel_get_rows_f32', name = 'kernel_get_rows_f32'
-ggml_metal_library_compile_pipeline: loaded kernel_get_rows_f32                        0x600002ce0000 | th_max = 1024 | th_width =   32
+ggml_metal_library_compile_pipeline: loaded kernel_get_rows_f32                        0x600001688aa0 | th_max = 1024 | th_width =   32
 Load Text Model OK: True
 Chat completion heuristic: ChatML (Qwen 2.5 based)
 Embedded KoboldAI Lite loaded.
@@ -265,3 +265,27 @@ Starting OpenAI Compatible API on port 5001 at http://localhost:5001/v1/
 Starting llama.cpp secondary WebUI at http://localhost:5001/lcpp/
 ======
 Please connect to custom endpoint at http://localhost:5001
+
+The reported GGUF Arch is: qwen2
+Arch Category: 24
+
+---
+Identified as GGUF model.
+Attempting to Load...
+---
+Using automatic RoPE scaling for GGUF. If the model has custom RoPE settings, they'll be used directly instead!
+System Info: AVX = 0 | AVX_VNNI = 0 | AVX2 = 0 | AVX512 = 0 | AVX512_VBMI = 0 | AVX512_VNNI = 0 | AVX512_BF16 = 0 | AMX_INT8 = 0 | FMA = 0 | NEON = 1 | SVE = 0 | ARM_FMA = 1 | F16C = 0 | FP16_VA = 1 | RISCV_VECT = 0 | WASM_SIMD = 0 | SSE3 = 0 | SSSE3 = 0 | VSX = 0 | MATMUL_INT8 = 0 | LLAMAFILE = 1 | 
+Number of Backends: 4
+Backend 0: MTL
+Backend 1: BLAS
+Backend 2: RPC
+Backend 3: CPU
+
+This model does not use SWA
+Automatic RoPE Scaling: Using model internal value.
+Threadpool set to 1 threads and 1 blasthreads...
+
+This architecture has explicitly disabled the BOS token - if you need it, you must add it manually.
+Starting model warm up, please wait a moment...
+
+[14:05:05] CtxLimit:40/16384, Init:0.17s, Processed:17 in 1.01s (16.90T/s), Generated:23/2048 in 4.17s (5.52T/s), Total:5.34s
