@@ -3,170 +3,170 @@
     "strategy": "pytesseract per call (loop)",
     "omp_thread_limit": "1",
     "images": 30,
-    "median_s": 17.302,
-    "min_s": 17.29,
-    "max_s": 17.32,
-    "images_per_s": 1.734,
-    "cer_mean_first10": 0.00631,
+    "median_s": 11.501,
+    "min_s": 11.441,
+    "max_s": 11.617,
+    "images_per_s": 2.608,
+    "cer_mean_first10": 0.00403,
     "all_s": [
-      17.32,
-      17.302,
-      17.29,
-      17.304,
-      17.297
+      11.441,
+      11.501,
+      11.605,
+      11.617,
+      11.488
     ]
   },
   {
     "strategy": "pytesseract + multiprocessing.Pool(1)",
     "omp_thread_limit": "1",
     "images": 30,
-    "median_s": 17.227,
-    "min_s": 17.209,
-    "max_s": 17.242,
-    "images_per_s": 1.741,
-    "cer_mean_first10": 0.00631,
+    "median_s": 11.532,
+    "min_s": 11.42,
+    "max_s": 11.649,
+    "images_per_s": 2.601,
+    "cer_mean_first10": 0.00403,
     "all_s": [
-      17.227,
-      17.232,
-      17.242,
-      17.209,
-      17.218
+      11.532,
+      11.529,
+      11.649,
+      11.604,
+      11.42
     ]
   },
   {
     "strategy": "pytesseract + multiprocessing.Pool(2)",
     "omp_thread_limit": "1",
     "images": 30,
-    "median_s": 9.151,
-    "min_s": 9.133,
-    "max_s": 9.193,
-    "images_per_s": 3.278,
-    "cer_mean_first10": 0.00631,
+    "median_s": 6.263,
+    "min_s": 6.195,
+    "max_s": 6.328,
+    "images_per_s": 4.79,
+    "cer_mean_first10": 0.00403,
     "all_s": [
-      9.151,
-      9.15,
-      9.133,
-      9.184,
-      9.193
+      6.22,
+      6.272,
+      6.263,
+      6.195,
+      6.328
     ]
   },
   {
     "strategy": "pytesseract + multiprocessing.Pool(4)",
     "omp_thread_limit": "1",
     "images": 30,
-    "median_s": 6.245,
-    "min_s": 6.199,
-    "max_s": 6.291,
-    "images_per_s": 4.804,
-    "cer_mean_first10": 0.00631,
+    "median_s": 4.23,
+    "min_s": 4.178,
+    "max_s": 4.386,
+    "images_per_s": 7.092,
+    "cer_mean_first10": 0.00403,
     "all_s": [
-      6.234,
-      6.199,
-      6.291,
-      6.245,
-      6.259
+      4.386,
+      4.29,
+      4.178,
+      4.221,
+      4.23
     ]
   },
   {
     "strategy": "tesserocr, one PyTessBaseAPI reused",
     "omp_thread_limit": "1",
     "images": 30,
-    "median_s": 9.812,
-    "min_s": 9.787,
-    "max_s": 9.869,
-    "images_per_s": 3.057,
+    "median_s": 8.059,
+    "min_s": 7.728,
+    "max_s": 8.208,
+    "images_per_s": 3.723,
     "cer_mean_first10": 0.00861,
     "all_s": [
-      9.795,
-      9.869,
-      9.812,
-      9.827,
-      9.787
+      8.161,
+      8.059,
+      8.208,
+      7.728,
+      7.997
     ]
   },
   {
     "strategy": "tesserocr, Pool(4), one API per worker",
     "omp_thread_limit": "1",
     "images": 30,
-    "median_s": 3.927,
-    "min_s": 3.884,
-    "max_s": 3.961,
-    "images_per_s": 7.64,
+    "median_s": 3.118,
+    "min_s": 3.1,
+    "max_s": 3.141,
+    "images_per_s": 9.621,
     "cer_mean_first10": 0.00861,
     "all_s": [
-      3.884,
-      3.89,
-      3.927,
-      3.961,
-      3.94
+      3.141,
+      3.1,
+      3.132,
+      3.109,
+      3.118
     ]
   },
   {
     "strategy": "pytesseract on one multi-page TIFF (single call)",
     "omp_thread_limit": "1",
     "images": 30,
-    "median_s": 9.388,
-    "min_s": 9.318,
-    "max_s": 9.427,
-    "images_per_s": 3.196,
-    "cer_mean_first10": 0.00566,
+    "median_s": 4.308,
+    "min_s": 4.206,
+    "max_s": 4.326,
+    "images_per_s": 6.964,
+    "cer_mean_first10": 0.00421,
     "all_s": [
-      9.388,
-      9.427,
-      9.406,
-      9.351,
-      9.318
+      4.207,
+      4.206,
+      4.326,
+      4.319,
+      4.308
     ]
   },
   {
     "strategy": "tesseract CLI on one multi-page TIFF (single call)",
     "omp_thread_limit": "1",
     "images": 30,
-    "median_s": 9.308,
-    "min_s": 9.293,
-    "max_s": 9.322,
-    "images_per_s": 3.223,
-    "cer_mean_first10": 0.00566,
+    "median_s": 4.322,
+    "min_s": 4.235,
+    "max_s": 4.332,
+    "images_per_s": 6.941,
+    "cer_mean_first10": 0.00421,
     "all_s": [
-      9.293,
-      9.322,
-      9.302,
-      9.308,
-      9.317
+      4.311,
+      4.235,
+      4.332,
+      4.322,
+      4.326
     ]
   },
   {
     "strategy": "tesseract CLI on an image list (single call)",
     "omp_thread_limit": "1",
     "images": 30,
-    "median_s": 9.88,
-    "min_s": 9.865,
-    "max_s": 9.895,
-    "images_per_s": 3.037,
-    "cer_mean_first10": 0.00566,
+    "median_s": 4.701,
+    "min_s": 4.678,
+    "max_s": 4.805,
+    "images_per_s": 6.382,
+    "cer_mean_first10": 0.00421,
     "all_s": [
-      9.865,
-      9.88,
-      9.866,
-      9.895,
-      9.888
+      4.805,
+      4.706,
+      4.678,
+      4.701,
+      4.686
     ]
   },
   {
     "strategy": "pytesseract per call (loop), OMP_THREAD_LIMIT unset",
     "omp_thread_limit": "unset",
     "images": 30,
-    "median_s": 18.027,
-    "min_s": 17.98,
-    "max_s": 18.068,
-    "images_per_s": 1.664,
-    "cer_mean_first10": 0.00631,
+    "median_s": 11.758,
+    "min_s": 11.615,
+    "max_s": 11.919,
+    "images_per_s": 2.551,
+    "cer_mean_first10": 0.00403,
     "all_s": [
-      17.982,
-      18.056,
-      17.98,
-      18.068,
-      18.027
+      11.875,
+      11.698,
+      11.758,
+      11.919,
+      11.615
     ]
   },
   {
@@ -174,7 +174,9 @@
     "omp_thread_limit": "unset",
     "images": 30,
     "status": "stopped after 600 s budget",
-    "completed_timed_runs_s": [],
+    "completed_timed_runs_s": [
+      272.978
+    ],
     "elapsed_s": 600.0
   }
 ]

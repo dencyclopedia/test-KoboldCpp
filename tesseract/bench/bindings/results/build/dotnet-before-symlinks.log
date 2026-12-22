@@ -14,4 +14,4 @@ Unhandled exception. System.Reflection.TargetInvocationException: Exception has 
    at Tesseract.Interop.TessApi.get_Native()
    at Tesseract.TesseractEngine..ctor(String datapath, String language, EngineMode engineMode, IEnumerable`1 configFiles, IDictionary`2 initialOptions, Boolean setOnlyNonDebugVariables)
    at Tesseract.TesseractEngine..ctor(String datapath, String language, EngineMode engineMode)
-   at Program.<Main>$(String[] args) in /home/runner/work/test/test/bench/bindings/dotnet/Program.cs:line 10
+   at Program.<Main>$(String[] args) in /home/runner/work/test-KoboldCpp/test-KoboldCpp/tesseract/bench/bindings/dotnet/Program.cs:line 10

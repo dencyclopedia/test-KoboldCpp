@@ -1,6 +1,6 @@
 
 added 13 packages in 2s
-tesseractjs-harness@ /home/runner/work/test/test/bench/bindings/node
+tesseractjs-harness@ /home/runner/work/test-KoboldCpp/test-KoboldCpp/tesseract/bench/bindings/node
 └─┬ tesseract.js@7.0.0
   ├── bmp-js@0.1.0
   ├── idb-keyval@6.3.0
