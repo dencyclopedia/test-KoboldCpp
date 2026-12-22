@@ -1,3 +1,4 @@
+brotli
 cairo
 fontconfig
 freetype
@@ -7,7 +8,7 @@ giflib
 glib
 graphite2
 harfbuzz
-icu4c@78
+icu4c@79
 jpeg-turbo
 json-c
 leptonica

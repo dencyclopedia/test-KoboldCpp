@@ -1,6 +1,0 @@
-[32mrunner@iad01-ar509-f374fb8a-f75c-4e8a-8aba-97026977b74f-3A4732517AC3[39m [34m~[39m % which tesseract
-tesseract not found
-[32mrunner@iad01-ar509-f374fb8a-f75c-4e8a-8aba-97026977b74f-3A4732517AC3[39m [34m~[39m % tesseract --version
-/tmp/macos-terminal-02-version.command:8: command not found: tesseract
-[32mrunner@iad01-ar509-f374fb8a-f75c-4e8a-8aba-97026977b74f-3A4732517AC3[39m [34m~[39m % tesseract --list-langs
-/tmp/macos-terminal-02-version.command:10: command not found: tesseract

@@ -2,11 +2,13 @@ tesseract
 ├── cairo
 │   ├── fontconfig
 │   │   ├── freetype
+│   │   │   ├── brotli
 │   │   │   └── libpng
 │   │   └── gettext
 │   │       ├── json-c
 │   │       └── libunistring
 │   ├── freetype
+│   │   ├── brotli
 │   │   └── libpng
 │   ├── glib
 │   │   ├── pcre2
@@ -51,6 +53,7 @@ tesseract
 │       └── libunistring
 ├── fontconfig
 │   ├── freetype
+│   │   ├── brotli
 │   │   └── libpng
 │   └── gettext
 │       ├── json-c
@@ -64,11 +67,13 @@ tesseract
 │   ├── cairo
 │   │   ├── fontconfig
 │   │   │   ├── freetype
+│   │   │   │   ├── brotli
 │   │   │   │   └── libpng
 │   │   │   └── gettext
 │   │   │       ├── json-c
 │   │   │       └── libunistring
 │   │   ├── freetype
+│   │   │   ├── brotli
 │   │   │   └── libpng
 │   │   ├── glib
 │   │   │   ├── pcre2
@@ -112,6 +117,7 @@ tesseract
 │   │       ├── json-c
 │   │       └── libunistring
 │   ├── freetype
+│   │   ├── brotli
 │   │   └── libpng
 │   ├── glib
 │   │   ├── pcre2
@@ -119,9 +125,9 @@ tesseract
 │   │       ├── json-c
 │   │       └── libunistring
 │   ├── graphite2
-│   ├── icu4c@78
+│   ├── icu4c@79
 │   └── libpng
-├── icu4c@78
+├── icu4c@79
 ├── leptonica
 │   ├── giflib
 │   ├── jpeg-turbo
@@ -175,11 +181,13 @@ tesseract
 │   ├── cairo
 │   │   ├── fontconfig
 │   │   │   ├── freetype
+│   │   │   │   ├── brotli
 │   │   │   │   └── libpng
 │   │   │   └── gettext
 │   │   │       ├── json-c
 │   │   │       └── libunistring
 │   │   ├── freetype
+│   │   │   ├── brotli
 │   │   │   └── libpng
 │   │   ├── glib
 │   │   │   ├── pcre2
@@ -224,11 +232,13 @@ tesseract
 │   │       └── libunistring
 │   ├── fontconfig
 │   │   ├── freetype
+│   │   │   ├── brotli
 │   │   │   └── libpng
 │   │   └── gettext
 │   │       ├── json-c
 │   │       └── libunistring
 │   ├── freetype
+│   │   ├── brotli
 │   │   └── libpng
 │   ├── fribidi
 │   ├── glib
@@ -240,11 +250,13 @@ tesseract
 │   │   ├── cairo
 │   │   │   ├── fontconfig
 │   │   │   │   ├── freetype
+│   │   │   │   │   ├── brotli
 │   │   │   │   │   └── libpng
 │   │   │   │   └── gettext
 │   │   │   │       ├── json-c
 │   │   │   │       └── libunistring
 │   │   │   ├── freetype
+│   │   │   │   ├── brotli
 │   │   │   │   └── libpng
 │   │   │   ├── glib
 │   │   │   │   ├── pcre2
@@ -288,6 +300,7 @@ tesseract
 │   │   │       ├── json-c
 │   │   │       └── libunistring
 │   │   ├── freetype
+│   │   │   ├── brotli
 │   │   │   └── libpng
 │   │   ├── glib
 │   │   │   ├── pcre2
@@ -295,11 +308,12 @@ tesseract
 │   │   │       ├── json-c
 │   │   │       └── libunistring
 │   │   ├── graphite2
-│   │   ├── icu4c@78
+│   │   ├── icu4c@79
 │   │   └── libpng
 │   └── libthai
 │       └── libdatrie
 ├── freetype
+│   ├── brotli
 │   └── libpng
 └── gettext
     ├── json-c

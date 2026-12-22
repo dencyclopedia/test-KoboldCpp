@@ -1,4 +1,0 @@
-[32mrunner@iad01-ar509-f374fb8a-f75c-4e8a-8aba-97026977b74f-3A4732517AC3[39m [34m~[39m % tesseract samples/receipt.png - -l fra
-/tmp/macos-terminal-04-error-missing-language.command:6: command not found: tesseract
-[32mrunner@iad01-ar509-f374fb8a-f75c-4e8a-8aba-97026977b74f-3A4732517AC3[39m [34m~[39m % tesseract samples/receipt.png - -l xyz
-/tmp/macos-terminal-04-error-missing-language.command:8: command not found: tesseract

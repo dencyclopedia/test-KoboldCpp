@@ -1,3 +1,3 @@
-{"os": "macOS 15.7.9 (24G830)", "arch": "x86_64",
- "cpu": "Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz", "cores": 4, "runner_image": "macos15 20260824.0482.1",
- "brew": "Homebrew 6.0.18", "date_utc": "2026-11-28T05:16:27Z", "run": "GitHub Actions run 46111320475", "git_sha": "a6fa865540abd61fa98e77ec279920788a6ea746"}
+{"os": "macOS 15.8.3 (24H241)", "arch": "x86_64",
+ "cpu": "Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz", "cores": 4, "runner_image": "macos15 20261215.0925.1",
+ "brew": "Homebrew 7.0.21", "date_utc": "2026-12-22T20:28:03Z", "run": "https://github.com/dencyclopedia/test-KoboldCpp/actions/runs/51161774279", "git_sha": "a90c5abd3466c80e1691c52b397e013e07fc5265"}
