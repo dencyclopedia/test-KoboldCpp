@@ -1,0 +1,341 @@
+[32mrunner@iad01-dz253-e4749285-d209-46e2-adec-16e405ffbd54-36AEEA5A269B[39m [34m~[39m % export HOMEBREW_NO_AUTO_UPDATE=1
+[32mrunner@iad01-dz253-e4749285-d209-46e2-adec-16e405ffbd54-36AEEA5A269B[39m [34m~[39m % time brew install tesseract
+::warning::You are using macOS on Intel x86_64.%0AWe do not provide support for this platform (as-of September 2026, announced August 2025).%0A%0AApple have stopped selling Intel Macs and dropped Intel x86_64 support%0Ain macOS Golden Gate (27).%0AGitHub Actions are dropping macOS Intel x86_64 runners in 2027.%0AHomebrew is a non-profit project run entirely by volunteers, not employees.%0AAs macOS and CI support for Intel x86_64 goes away, we cannot keep%0Abuilding or testing for it.%0A%0AHomebrew no longer builds bottles for this configuration.%0AConsider MacPorts, which provides binary packages for this macOS version:%0A  https://www.macports.org
+
+[34m==>[0m [1mWould install 1 formula:[0m
+tesseract 5.5.6
+[34m==>[0m [1mWould install 23 dependencies for tesseract:[0m
+openssl@4              4.1.1
+python@3.15            3.15.3
+meson                  1.13.1
+bison                  3.8.2
+python-setuptools      84.2.1
+util-macros            1.20.2
+xtrans                 1.6.0
+icu4c@79               79.1
+gobject-introspection  1.86.0_6
+nasm                   3.02
+fmt                    12.2.1
+spdlog                 1.17.0
+doxygen                1.18.0
+openjpeg               2.5.4_1
+leptonica              1.87.0
+libb2                  0.98.1
+libarchive             3.8.11
+help2man               1.49.3_5
+fribidi                1.0.18
+libdatrie              0.2.14
+libthai                0.1.30
+pango                  1.59.0
+automake               1.20
+[34m==>[0m [1mWould upgrade 21 dependencies for tesseract:[0m
+cmake            4.4.3      -> 4.5.2
+brotli           1.2.0      -> 1.2.1
+libpng           1.6.58     -> 1.6.59
+pkgconf          3.0.6      -> 3.0.11
+freetype         2.14.3     -> 2.15.0
+libunistring     1.4.2      -> 1.5
+ca-certificates  2026-08-13 -> 2026-12-03
+readline         8.3.3      -> 8.3.6
+sqlite           3.53.4     -> 3.55.0
+xz               5.8.3      -> 5.8.5
+lz4              1.10.0     -> 1.11.1
+zstd             1.5.7_1    -> 1.6.0
+fontconfig       2.18.3     -> 2.18.4
+glib             2.88.3     -> 2.90.3
+xorgproto        2025.1     -> 2026.1
+libx11           1.8.13     -> 1.8.14
+libxrender       0.9.12     -> 0.9.13
+cairo            1.18.4     -> 1.18.6
+harfbuzz         14.4.0     -> 15.2.0
+jpeg-turbo       3.2.0      -> 3.2.2
+little-cms2      2.19.1     -> 2.20
+[34m==>[0m [1m30 homebrew/core formulae that would build from source[0m
+tesseract
+cmake
+brotli
+libpng
+pkgconf
+freetype
+libunistring
+openssl@4
+readline
+sqlite
+xz
+lz4
+zstd
+python@3.15
+fontconfig
+glib
+xorgproto
+libx11
+libxrender
+cairo
+icu4c@79
+gobject-introspection
+harfbuzz
+jpeg-turbo
+little-cms2
+fmt
+openjpeg
+libarchive
+fribidi
+pango
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/c/cmake.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/71f2367bd8198cbd7b1d1e580a7f8c8e55a55643401ccc4ed9b3c69ef09b3ac9--cmake.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/b/brotli.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/916ec57cfa660917281b7a9fe267ac8ce30e8997ea48f8c2d543bd67f8883df8--brotli.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/lib/libpng.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/b1d31ce263ac50058e2fbf08fb80ba39a0e75c73d907d2729e45824a81c53788--libpng.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/p/pkgconf.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/28b04cd54e97a2778a6f42606e3007fd271302190c8f1fd9ec42aa06e23ab310--pkgconf.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/f/freetype.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/dad1a27c9b89fcc65ce35044b8ba72040dfe71ec3031796b6262a482c6caabc6--freetype.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/lib/libunistring.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/57a8aa40d42e0e68f2204ac43ca2fdf2f45914e023ce1b785b81edafebad6adb--libunistring.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/o/openssl@4.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/fe661b360378a8c8c83b736af8c6a89923fd8b85a6fcfc571c4bc67afafa1709--openssl@4.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/r/readline.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/9a537da1040171bb927bb77fbc43d584038c7db5e2e351d76eb0513690e49f32--readline.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/s/sqlite.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/74628f5202b65a7a24cb6491f2c6631140aa5b6eecf55a634d7efa6d2fac50d2--sqlite.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/x/xz.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/270570631acfdf1701dcc71f4909f0e57673f3c30f5c5c9aa2ea3ce211a5ab0e--xz.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/l/lz4.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/9ce169c3debe2487ea45fae12b56e510fe171dac0bd1afe7e17534a74ae5bf86--lz4.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/z/zstd.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/b19b8e4e3d465d388ff2a3af449106fb6066db53c48200fd38aa9409a9f10029--zstd.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/p/python@3.15.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/83d91abf14d27d7dc5222f1651626794d73e2c2eae9173bc5fdc26d2939a0f78--python@3.15.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Patches/python/3.13-sysconfig.diff[0m
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/f/fontconfig.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/4c1bf5b1157abf97df3c6cfd0c4e756ca1ee530ff26d6f2339a4ba6b08ee294e--fontconfig.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/g/glib.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/f020b6bd4db9cbeea0f153577a9406b5338d14ab957d21eb3e12811a31cf057e--glib.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Patches/glib/hardcoded-paths.diff[0m
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/x/xorgproto.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/d9146dfd356eed7e7fe6b408d951e084fe2d83e5090dc5afa935ee1d9c88ab66--xorgproto.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/lib/libx11.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/eea618e07ff2e734ca93cde56553a952bf632c8f82ea6ca61bd79a3606e3708b--libx11.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/lib/libxrender.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/252bf8d24eb1b37f82f1fdbcd3a9143d486dfa2ef485fdb4e7bbfdfe3bb5dce9--libxrender.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/c/cairo.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/481749bb3841fa7a1da7393b4903a5458fab922b699a22cb2a33687d8e96f785--cairo.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/i/icu4c@79.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/46276564802b4c8c6c3193e3025ef1b482559c7faaa574b8924d90af6c7f8de5--icu4c@79.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/g/gobject-introspection.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/541cd9475dbfb49a80f6496bb37c2f7846e3b201cdaddf4104f89549c341c08f--gobject-introspection.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/h/harfbuzz.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/81704c3126e174b500eadc5c811a92910f5f1b968677dbf77d90ba71e4229512--harfbuzz.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/j/jpeg-turbo.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/dff534fc13d64cf94007d009ff8f7c51d3f16346454242195ecf8af8f22b74e1--jpeg-turbo.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/l/little-cms2.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/b2511733cf107f322144e1051563ff8d62edf99d7c939cf27ad3724b132422a6--little-cms2.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/f/fmt.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/c56fa6d554c07d3972cdef9d18ac9dfd96c043526fadfc36d857209e45791211--fmt.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/o/openjpeg.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/46bedffd28d90fd2f1eb19d8fc875f72db5f3ec88bf94c495a6c9c2be8088095--openjpeg.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/lib/libarchive.rb[0m
+::warning::Waiting for another Homebrew process to finish downloading /Users/runner/Library/Caches/Homebrew/downloads/856ba04a5cf30acea3bd9d6920df02f2b96d24f24e785525fed30586fc2cffbf--fribidi.rb.incomplete...
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/f/fribidi.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/856ba04a5cf30acea3bd9d6920df02f2b96d24f24e785525fed30586fc2cffbf--fribidi.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1dac2bbaa44d6aec5f98fd9ab2bd4e2b0d4cfcd6/Formula/p/pango.rb[0m
+[32m==>[0m [1mFetching downloads for: [32mtesseract[39m[0m
+✔︎ API Source tesseract.rb
+✔︎ API Source cmake.rb
+✔︎ Formula cmake (4.5.2)
+✔︎ API Source brotli.rb
+✔︎ Formula brotli (1.2.1)
+✔︎ API Source libpng.rb
+✔︎ Formula libpng (1.6.59)
+✔︎ API Source pkgconf.rb
+✔︎ Formula pkgconf (3.0.11)
+✔︎ API Source freetype.rb
+✔︎ Formula freetype (2.15.0)
+✔︎ API Source libunistring.rb
+✔︎ Formula libunistring (1.5)
+✔︎ Bottle Manifest ca-certificates (2026-12-03)
+✔︎ Bottle ca-certificates (2026-12-03)
+✔︎ API Source openssl@4.rb
+✔︎ Formula openssl@4 (4.1.1)
+✔︎ API Source readline.rb
+✔︎ Patch readline83-001
+✔︎ Patch readline83-002
+✔︎ Patch readline83-003
+✔︎ Patch readline83-004
+✔︎ Patch readline83-005
+✔︎ Patch readline83-006
+✔︎ Formula readline (8.3.6)
+✔︎ API Source sqlite.rb
+✔︎ Formula sqlite (3.55.0)
+✔︎ API Source xz.rb
+✔︎ Formula xz (5.8.5)
+✔︎ API Source lz4.rb
+✔︎ Formula lz4 (1.11.1)
+✔︎ API Source zstd.rb
+✔︎ Formula zstd (1.6.0)
+✔︎ API Source python@3.15.rb
+✔︎ Resource python@3.15--flit-core
+✔︎ Resource python@3.15--pip
+✔︎ Formula python@3.15 (3.15.3)
+✔︎ Bottle Manifest meson (1.13.1)
+✔︎ Bottle meson (1.13.1)
+✔︎ API Source fontconfig.rb
+✔︎ Formula fontconfig (2.18.4)
+✔︎ Bottle Manifest bison (3.8.2)
+✔︎ Bottle bison (3.8.2)
+✔︎ Bottle Manifest python-setuptools (84.2.1)
+✔︎ Bottle python-setuptools (84.2.1)
+✔︎ API Source glib.rb
+✔︎ Resource glib--gobject-introspection
+✔︎ Formula glib (2.90.3)
+✔︎ Bottle Manifest util-macros (1.20.2)
+✔︎ Bottle util-macros (1.20.2)
+✔︎ API Source xorgproto.rb
+✔︎ Formula xorgproto (2026.1)
+✔︎ Bottle Manifest xtrans (1.6.0)
+✔︎ Bottle xtrans (1.6.0)
+✔︎ API Source libx11.rb
+✔︎ Formula libx11 (1.8.14)
+✔︎ API Source libxrender.rb
+✔︎ Formula libxrender (0.9.13)
+✔︎ API Source cairo.rb
+✔︎ Formula cairo (1.18.6)
+✔︎ API Source icu4c@79.rb
+✔︎ Formula icu4c@79 (79.1)
+✔︎ API Source gobject-introspection.rb
+✔︎ Resource gobject-introspection--mako
+✔︎ Resource gobject-introspection--markdown
+✔︎ Resource gobject-introspection--markupsafe
+✔︎ Resource gobject-introspection--setuptools
+✔︎ Formula gobject-introspection (1.86.0)
+✔︎ API Source harfbuzz.rb
+✔︎ Formula harfbuzz (15.2.0)
+✔︎ Bottle Manifest nasm (3.02)
+✔︎ Bottle nasm (3.02)
+✔︎ API Source jpeg-turbo.rb
+✔︎ Formula jpeg-turbo (3.2.2)
+✔︎ API Source little-cms2.rb
+✔︎ Formula little-cms2 (2.20)
+✔︎ API Source fmt.rb
+✔︎ Formula fmt (12.2.1)
+✔︎ Bottle Manifest spdlog (1.17.0)
+✔︎ Bottle Manifest doxygen (1.18.0)
+✔︎ API Source openjpeg.rb
+✔︎ Patch 91d08b11a72764f6d199f32fa0c1b1abd4edc2ad.patch?full_index=1
+✔︎ Patch 839936aa33eb8899bbbd80fda02796bb65068951.patch?full_index=1
+✔︎ Formula openjpeg (2.5.4)
+✔︎ Bottle Manifest leptonica (1.87.0)
+✔︎ Bottle Manifest libb2 (0.98.1)
+✔︎ API Source libarchive.rb
+✔︎ Bottle Manifest help2man (1.49.3_5)
+✔︎ API Source fribidi.rb
+✔︎ Formula libarchive (3.8.11)
+✔︎ Formula fribidi (1.0.18)
+✔︎ Bottle Manifest libdatrie (0.2.14)
+✔︎ Formula libarchive (3.8.11)
+✔︎ Formula fribidi (1.0.18)
+✔︎ Bottle Manifest libdatrie (0.2.14)
+✔︎ Bottle spdlog (1.17.0)
+✔︎ Bottle Manifest libthai (0.1.30)
+✔︎ API Source pango.rb
+✔︎ Bottle doxygen (1.18.0)
+✔︎ Bottle Manifest automake (1.20)
+✔︎ Formula pango (1.59.0)
+✔︎ Resource tesseract--eng
+✔︎ Resource tesseract--osd
+✔︎ Bottle leptonica (1.87.0)
+✔︎ Formula tesseract (5.5.6)
+✔︎ Bottle libb2 (0.98.1)
+✔︎ Bottle help2man (1.49.3_5)
+✔︎ Bottle libdatrie (0.2.14)
+✔︎ Bottle libthai (0.1.30)
+✔︎ Bottle automake (1.20)
+[32m==>[0m [1mInstalling dependencies for tesseract:[0m [32mautomake[39m, [32mpkgconf[39m, [32mcmake[39m, [32mbrotli[39m, [32mlibpng[39m, [32mfreetype[39m, [32mlibunistring[39m, [32mca-certificates[39m, [32mopenssl@4[39m, [32mreadline[39m, [32msqlite[39m, [32mxz[39m, [32mlz4[39m, [32mzstd[39m, [32mpython@3.15[39m, [32mmeson[39m, [32mfontconfig[39m, [32mbison[39m, [32mpython-setuptools[39m, [32mglib[39m, [32mutil-macros[39m, [32mxorgproto[39m, [32mxtrans[39m, [32mlibx11[39m, [32mlibxrender[39m, [32mcairo[39m, [32micu4c@79[39m, [32mgobject-introspection[39m, [32mharfbuzz[39m, [32mnasm[39m, [32mjpeg-turbo[39m, [32mlittle-cms2[39m, [32mfmt[39m, [32mspdlog[39m, [32mdoxygen[39m, [32mopenjpeg[39m, [32mleptonica[39m, [32mlibb2[39m, [32mlibarchive[39m, [32mhelp2man[39m, [32mfribidi[39m, [32mlibdatrie[39m, [32mlibthai[39m and [32mpango[39m[0m
+[32m==>[0m [1mInstalling tesseract dependency: [32mautomake[39m (1.20)[0m
+[34m==>[0m [1mPouring automake--1.20.all.bottle.1.tar.gz[0m
+🍺  /usr/local/Cellar/automake/1.20: 137 files, 3.7MB
+[32m==>[0m [1mUpgrading tesseract dependency: [32mpkgconf[39m (3.0.6 -> 3.0.11)[0m
+[34m==>[0m [1m./configure --disable-silent-rules --with-pkg-config-dir=/usr/local/lib/pkgc[0m
+[34m==>[0m [1mmake[0m
+[34m==>[0m [1mmake install[0m
+🍺  /usr/local/Cellar/pkgconf/3.0.11: 35 files, 608.2KB, built in 41 seconds
+[32m==>[0m [1mUpgrading tesseract dependency: [32mcmake[39m (4.4.3 -> 4.5.2)[0m
+[34m==>[0m [1m./bootstrap --prefix=/usr/local/Cellar/cmake/4.5.2 --no-system-libs --parall[0m
+[34m==>[0m [1mmake[0m
+[34m==>[0m [1mmake install[0m
+🍺  /usr/local/Cellar/cmake/4.5.2: 4,291 files, 75.4MB, built in 25 minutes
+[32m==>[0m [1mUpgrading tesseract dependency: [32mbrotli[39m (1.2.0 -> 1.2.1)[0m
+[34m==>[0m [1mcmake -S . -B build -DCMAKE_INSTALL_RPATH=@loader_path/../lib[0m
+[34m==>[0m [1mcmake --build build --verbose[0m
+[34m==>[0m [1mctest --test-dir build --verbose[0m
+[34m==>[0m [1mcmake --install build[0m
+[34m==>[0m [1mcmake -S . -B build-static -DBUILD_SHARED_LIBS=OFF[0m
+[34m==>[0m [1mcmake --build build-static[0m
+🍺  /usr/local/Cellar/brotli/1.2.1: 33 files, 1.8MB, built in 26 seconds
+[32m==>[0m [1mUpgrading tesseract dependency: [32mlibpng[39m (1.6.58 -> 1.6.59)[0m
+[34m==>[0m [1m./configure --disable-silent-rules[0m
+[34m==>[0m [1mmake[0m
+[34m==>[0m [1mmake test[0m
+[34m==>[0m [1mmake install[0m
+🍺  /usr/local/Cellar/libpng/1.6.59: 28 files, 1.3MB, built in 1 minute 10 seconds
+[32m==>[0m [1mUpgrading tesseract dependency: [32mfreetype[39m (2.14.3 -> 2.15.0)[0m
+[34m==>[0m [1m./configure --enable-freetype-config --with-brotli --without-harfbuzz[0m
+[34m==>[0m [1mmake[0m
+[34m==>[0m [1mmake install[0m
+🍺  /usr/local/Cellar/freetype/2.15.0: 68 files, 2.9MB, built in 32 seconds
+[32m==>[0m [1mUpgrading tesseract dependency: [32mlibunistring[39m (1.4.2 -> 1.5)[0m
+[34m==>[0m [1m./configure --disable-silent-rules[0m
+[34m==>[0m [1mmake[0m
+[34m==>[0m [1mmake install[0m
+🍺  /usr/local/Cellar/libunistring/1.5: 59 files, 5.9MB, built in 4 minutes 53 seconds
+[32m==>[0m [1mUpgrading tesseract dependency: [32mca-certificates[39m (2026-08-13 -> 2026-12-03)[0m
+[34m==>[0m [1mPouring ca-certificates--2026-12-03.all.bottle.tar.gz[0m
+🍺  /usr/local/Cellar/ca-certificates/2026-12-03: 5 files, 184.7KB
+[32m==>[0m [1mInstalling tesseract dependency: [32mopenssl@4[39m (4.1.1)[0m
+[34m==>[0m [1mperl ./Configure --prefix=/usr/local/Cellar/openssl@4/4.1.1 --openssldir=/us[0m
+[34m==>[0m [1mmake[0m
+[34m==>[0m [1mmake install MANDIR=/usr/local/Cellar/openssl@4/4.1.1/share/man MANSUFFIX=ss[0m
+Unlinking /usr/local/Cellar/openssl@3/3.6.3... 6565 symlinks removed.
+::warning::These files were overwritten during the `brew link` step:
+/usr/local/bin/openssl
+
+They have been backed up to: /Users/runner/Library/Caches/Homebrew/Backup
+[34m==>[0m [1mSummary[0m
+🍺  /usr/local/Cellar/openssl@4/4.1.1: 6,864 files, 25.2MB, built in 6 minutes
+[32m==>[0m [1mUpgrading tesseract dependency: [32mreadline[39m (8.3.3 -> 8.3.6)[0m
+[34m==>[0m [1mPatching[0m
+[34m==>[0m [1mApplying readline83-001[0m
+[34m==>[0m [1mApplying readline83-002[0m
+[34m==>[0m [1mApplying readline83-003[0m
+[34m==>[0m [1mApplying readline83-004[0m
+[34m==>[0m [1mApplying readline83-005[0m
+[34m==>[0m [1mApplying readline83-006[0m
+[34m==>[0m [1m./configure --with-curses[0m
+[34m==>[0m [1mmake install SHLIB_LIBS=-lcurses[0m
+🍺  /usr/local/Cellar/readline/8.3.6: 56 files, 2.6MB, built in 33 seconds
+[32m==>[0m [1mUpgrading tesseract dependency: [32msqlite[39m (3.53.4 -> 3.55.0)[0m
+[34m==>[0m [1m./configure --disable-static-shell --enable-readline --disable-editline --en[0m
+[34m==>[0m [1mmake install[0m
+🍺  /usr/local/Cellar/sqlite/3.55.0: 13 files, 4.2MB, built in 34 seconds
+[32m==>[0m [1mUpgrading tesseract dependency: [32mxz[39m (5.8.3 -> 5.8.5)[0m
+[34m==>[0m [1m./configure --disable-silent-rules --disable-nls[0m
+[34m==>[0m [1mmake check[0m
+[34m==>[0m [1mmake install[0m
+🍺  /usr/local/Cellar/xz/5.8.5: 96 files, 2.6MB, built in 1 minute 14 seconds
+[32m==>[0m [1mUpgrading tesseract dependency: [32mlz4[39m (1.10.0 -> 1.11.1)[0m
+[34m==>[0m [1mmake install PREFIX=/usr/local/Cellar/lz4/1.11.1[0m
+[34m==>[0m [1mcmake -S build/cmake -B build -DBUILD_SHARED_LIBS=ON -DBUILD_STATIC_LIBS=ON [0m
+[34m==>[0m [1mcmake --build build[0m
+[34m==>[0m [1mcmake --install build[0m
+🍺  /usr/local/Cellar/lz4/1.11.1: 28 files, 774.7KB, built in 22 seconds
+[32m==>[0m [1mUpgrading tesseract dependency: [32mzstd[39m (1.5.7_1 -> 1.6.0)[0m
+[34m==>[0m [1mcmake -S build/cmake -B builddir -DBUILD_SHARED_LIBS=ON -DZSTD_PROGRAMS_LINK[0m
+[34m==>[0m [1mcmake --build builddir[0m
+[34m==>[0m [1mcmake --install builddir[0m
+🍺  /usr/local/Cellar/zstd/1.6.0: 35 files, 3MB, built in 36 seconds
+[32m==>[0m [1mInstalling tesseract dependency: [32mpython@3.15[39m (3.15.3)[0m
+[34m==>[0m [1mPatching[0m
+[34m==>[0m [1mApplying python/3.13-sysconfig.diff[0m
+[34m==>[0m [1m./configure --enable-ipv6 --datarootdir=/usr/local/Cellar/python@3.15/3.15.3[0m
+[34m==>[0m [1mmake[0m

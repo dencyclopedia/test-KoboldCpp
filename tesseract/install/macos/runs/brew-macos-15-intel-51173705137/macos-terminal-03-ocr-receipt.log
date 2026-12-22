@@ -1,0 +1,2 @@
+[32mrunner@iad01-dz253-e4749285-d209-46e2-adec-16e405ffbd54-36AEEA5A269B[39m [34m~[39m % tesseract samples/receipt.png -
+/tmp/macos-terminal-03-ocr-receipt.command:6: command not found: tesseract

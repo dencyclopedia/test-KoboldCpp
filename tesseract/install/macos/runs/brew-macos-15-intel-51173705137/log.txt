@@ -1,0 +1,44 @@
+{"os": "macOS 15.8.3 (24H241)", "arch": "x86_64",
+ "cpu": "Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz", "cores": 4, "runner_image": "macos15 20261215.0925.1",
+ "brew": "Homebrew 7.0.21", "date_utc": "2026-12-22T21:24:53Z", "run": "https://github.com/dencyclopedia/test-KoboldCpp/actions/runs/51173705137", "git_sha": "45221de2994dc146d28912397c776edd47320a1d"}
+which tesseract before: not found
+brew prefix: /usr/local
+brew deps tesseract (recursive) count: 38
+direct dependencies: 
+deps already installed on the runner: 29 (brotli cairo fontconfig freetype gettext giflib glib graphite2 harfbuzz jpeg-turbo json-c libpng libtiff libunistring libx11 libxau libxcb libxdmcp libxext libxrender little-cms2 lz4 lzo pcre2 pixman webp xorgproto xz zstd )
+brew update seconds: 9
+free_kb_before 109248192
+macos-terminal-01-brew-install-tesseract: finished=NO-timeout wall_seconds=1801
+  window shot macos-terminal-01-brew-install-tesseract.png (id 30)
+  desktop shot macos-terminal-01-brew-install-tesseract-desktop.png
+free_kb_after 108923868
+installed now: 144 formulae
+du: /usr/local/opt/tesseract/: No such file or directory
+du: /usr/local/Cellar/tesseract: No such file or directory
+du: /usr/local/share/tessdata: No such file or directory
+tessdata dir: ls: /usr/local/share/tessdata/: No such file or directory
+macos-terminal-02-version: finished=yes wall_seconds=2
+  window shot macos-terminal-02-version.png (id 38)
+  desktop shot macos-terminal-02-version-desktop.png
+macos-terminal-03-ocr-receipt: finished=yes wall_seconds=2
+  window shot macos-terminal-03-ocr-receipt.png (id 43)
+  desktop shot macos-terminal-03-ocr-receipt-desktop.png
+macos-terminal-04-error-missing-language: finished=yes wall_seconds=2
+  window shot macos-terminal-04-error-missing-language.png (id 48)
+  desktop shot macos-terminal-04-error-missing-language-desktop.png
+macos-terminal-05-brew-install-tesseract-lang: finished=yes wall_seconds=59
+  window shot macos-terminal-05-brew-install-tesseract-lang.png (id 53)
+  desktop shot macos-terminal-05-brew-install-tesseract-lang-desktop.png
+du: /usr/local/opt/tesseract-lang/: No such file or directory
+du: /usr/local/Cellar/tesseract-lang: No such file or directory
+macos-terminal-06-ocr-french-after-lang: finished=yes wall_seconds=2
+  window shot macos-terminal-06-ocr-french-after-lang.png (id 58)
+  desktop shot macos-terminal-06-ocr-french-after-lang-desktop.png
+free_kb_after_lang 107715696
+
+[notice] A new release of pip is available: 26.2.1 -> 26.3.1
+[notice] To update, run: /private/tmp/venv/bin/python3.14 -m pip install --upgrade pip
+macos-terminal-07-error-pytesseract-not-found: finished=yes wall_seconds=2
+  window shot macos-terminal-07-error-pytesseract-not-found.png (id 63)
+  desktop shot macos-terminal-07-error-pytesseract-not-found-desktop.png
+done

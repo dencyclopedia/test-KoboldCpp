@@ -1,0 +1,13 @@
+[32m==>[0m [1mtesseract-lang[0m: stable 4.1.0 (bottled) (Formula)
+Enables extra languages support for Tesseract
+[4mhttps://github.com/tesseract-ocr/tessdata_fast/[24m
+Not installed
+Bottle Size: 344.9MB
+From: [4mhttps://github.com/Homebrew/homebrew-core/blob/HEAD/Formula/t/tesseract-lang.rb[24m
+License: Apache-2.0
+[34m==>[0m [1mDependencies[0m
+Required (1): tesseract
+[34m==>[0m [1mAnalytics[0m
+install: 4,284 (30 days), 11,043 (90 days), 67,780 (365 days)
+install-on-request: 4,276 (30 days), 11,034 (90 days), 67,702 (365 days)
+build-error: 0 (30 days)

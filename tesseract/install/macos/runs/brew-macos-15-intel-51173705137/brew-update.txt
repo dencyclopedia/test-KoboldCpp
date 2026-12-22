@@ -1,0 +1,176 @@
+[34m==>[0m [1mUpdating Homebrew...[0m
+[34m==>[0m [1mHomebrew analytics are disabled.[0m
+They help our volunteer maintainers. Learn what Homebrew collects:
+  [4mhttps://docs.brew.sh/Analytics[24m[0m
+To enable them, run:
+  brew analytics on
+[34m==>[0m [1mHomebrew is run entirely by unpaid volunteers. Please consider donating:[0m
+  [4mhttps://github.com/Homebrew/brew#-donations[24m
+
+[34m==>[0m [1mUpdated Homebrew from 9aca2ad52d to 7.0.22 (31cc2ee41b).[0m
+Updated 3 taps (azure/bicep, homebrew/core and homebrew/cask).
+[34m==>[0m [1mNew Formulae[0m
+ast-bro: Fast AST-based code navigation, search, rewrite, and log squeezing
+cgreen: Modern, readable & portable unit testing & mocking for C and C++
+cve-lite-cli: Vulnerability scanner for JavaScript and TypeScript dependencies
+darkline-cli: Command-line tools for PDFs
+darnit: MCP server and CLI for declarative compliance auditing of software projects
+f5c: Methylation calling and event alignment for nanopore sequencing data
+materialcraft-cli: Headless MaterialCraft CLI and MCP server to cook, export and render materials
+pynitrokey: Python client for Nitrokey devices
+pyperf: Toolkit to run Python benchmarks
+python-sbom: SBOMs for Python distributions: write PEP 770 CycloneDX SBOMs into wheels
+rclip: Local, offline image search for the terminal
+runyte: Terminal workspace built around a modal text editor
+seven-kingdoms-ambition: Real-time strategy game, based on 7K:AA by Trevor Chan of Enlight Software
+taxonkit: NCBI taxonomy toolkit
+terrahour: World clock for the terminal with a day and night map and a 24-hour timeline
+textql: Execute SQL against structured text like CSV or TSV
+texturecraft-cli: Headless TextureCraft CLI and MCP server to build, bake and export textures
+tokedex: Administrative CLI for self-hosted Tokedex LLM gateways
+[34m==>[0m [1mNew Casks[0m
+atomic-chat: Chat client and local inference server for large language models
+auracle-x: Control iConnectivity Audio Devices
+autoclip: Create video highlights and compilations with AI
+backglow: Menu bar app to control the glowing logo on the MacBook Pro
+betterwispr: Voice dictation and meeting notes
+chatcut: Video editor controlled through chat
+chatterfly: AI voice input assistant
+crossdesk: Remote desktop software
+crypt: Email client
+darkline: PDF reader and editor
+dbcode: Database client for SQL and NoSQL databases
+decimator-ucp: Utility to control and update Decimator Converters
+diffcode: Git diff viewer and commit tool
+doubao-cli: Command-line interface for Doubao AI
+drivecraft: Sync client for OneDrive, Dropbox, Box and other cloud storage services
+easyeda-pro: PCB and schematic design tool
+editroom: Video editor
+enttec-emu: Set up and manage ENTTEC DMX devices
+fenn: File manager
+gp-connect: Unofficial GlobalProtect VPN client
+hermes-conduit: Desktop client for Hermes Agent
+inputconfig: Input mapper for game controllers, keyboards, mice and MIDI devices
+kettu: Workspace for running multiple coding agents side by side
+magnitude: AI inference engine
+mcpsafari: MCP server for Safari browser automation
+mrbizarro-phosphene: AI video, image, speech and music generator
+msty-handy: Collection of offline utilities
+myagents: AI assistant and task automation workbench
+omnigent: Run and orchestrate AI coding agents
+op-studio: Vector design, prototyping and 3D modelling tool
+parallel-code: Workspace for running coding agents in parallel git worktrees
+patchy: Layered image editor
+pi-roam: Shared workspace for AI agents
+raycast-agents: Client for AI coding agents
+removemacai: Turns off Apple Intelligence and removes its models
+stencil-tern: Terminal emulator
+strata-files: Dual-pane file manager
+suzuri: Writing environment built on Zed
+tally-arbiter: Camera tally light system
+tauon: Music player
+vmpal: Virtual machine manager
+yab: Web browser with built-in AI agents
+[34m==>[0m [1mOutdated Formulae[0m
+ant
+aom
+apr-util
+aria2
+aws-sam-cli
+bazelisk
+bicep
+brotli
+c-ares
+ca-certificates
+cairo
+certifi
+cffi
+cmake
+composer
+cryptography
+curl
+dav1d
+fontconfig
+freetds
+freetype
+gh
+git
+git-lfs
+glib
+gnu-tar
+gnupg
+gnutls
+gradle
+gradle-completion
+harfbuzz
+httpd
+icu4c@78
+jpeg-turbo
+kotlin
+krb5
+libgcrypt
+libgit2
+libgpg-error
+libksba
+libnghttp2
+libnghttp3
+libngtcp2
+libpng
+libpq
+libssh2
+libunistring
+libuv
+libvmaf
+libx11
+libxrender
+libyaml
+libzip
+little-cms2
+llhttp
+lz4
+maturin
+maven
+net-snmp
+node@22
+openjdk
+openldap
+openssl@3
+p11-kit
+pcre2
+php
+pipx
+pkgconf
+pycparser
+pydantic
+python@3.13
+python@3.14
+readline
+rpds-py
+ruby@3.3
+rust
+rustup
+selenium-server
+simdjson
+simdutf
+sqlite
+swiftformat
+tcl-tk@8
+wget
+xorgproto
+xz
+yq
+zstd
+[34m==>[0m [1mOutdated Casks[0m
+firefox
+google-chrome
+microsoft-edge
+session-manager-plugin
+
+You have [1m88[0m outdated formulae and [1m4[0m outdated casks installed.
+You can upgrade them with [1mbrew upgrade[0m
+or list them with [1mbrew outdated[0m.
+
+The 7.0.0 release notes are available on the Homebrew Blog:
+  [4mhttps://brew.sh/blog/7.0.0[24m
+The 7.0.22 changelog can be found at:
+  [4mhttps://github.com/Homebrew/brew/releases/tag/7.0.22[24m
