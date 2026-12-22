@@ -1,6 +1,6 @@
 $ curl -sS -i -F "file=@receipt.png" "http://localhost:8000/ocr?lang=eng"
 HTTP/1.1 200 OK
-date: Sat, 28 Nov 2026 07:05:55 GMT
+date: Tue, 22 Dec 2026 21:18:21 GMT
 server: uvicorn
 content-length: 319
 content-type: application/json
@@ -9,7 +9,7 @@ content-type: application/json
 
 $ curl -sS -i -F "file=@receipt.png" "http://localhost:8000/ocr?lang=fra"
 HTTP/1.1 400 Bad Request
-date: Sat, 28 Nov 2026 07:05:55 GMT
+date: Tue, 22 Dec 2026 21:18:21 GMT
 server: uvicorn
 content-length: 33
 content-type: application/json
@@ -18,7 +18,7 @@ content-type: application/json
 
 $ curl -sS -i http://localhost:8000/health
 HTTP/1.1 200 OK
-date: Sat, 28 Nov 2026 07:05:55 GMT
+date: Tue, 22 Dec 2026 21:18:21 GMT
 server: uvicorn
 content-length: 15
 content-type: application/json
@@ -29,7 +29,7 @@ $ curl -sS -i -F "file=@big.bin" "http://localhost:8000/ocr?lang=eng"   # 11 MB 
 HTTP/1.1 100 Continue
 
 HTTP/1.1 413 Request Entity Too Large
-date: Sat, 28 Nov 2026 07:05:55 GMT
+date: Tue, 22 Dec 2026 21:18:21 GMT
 server: uvicorn
 content-length: 27
 content-type: application/json
@@ -38,7 +38,7 @@ content-type: application/json
 
 $ curl -sS -i -F "file=@bad.png" "http://localhost:8000/ocr?lang=eng"
 HTTP/1.1 500 Internal Server Error
-date: Sat, 28 Nov 2026 07:05:55 GMT
+date: Tue, 22 Dec 2026 21:18:21 GMT
 server: uvicorn
 content-length: 21
 content-type: text/plain; charset=utf-8
