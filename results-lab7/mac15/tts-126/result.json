@@ -1,0 +1,63 @@
+{
+ "kokoro": {
+  "file_mb": 188.9,
+  "ready_s": 4.9,
+  "started": true,
+  "exit": null,
+  "speech": {
+   "short": {
+    "status": 200,
+    "chars": 12,
+    "seconds": [
+     14.24,
+     14.59,
+     14.06
+    ],
+    "audio_s": 1.45,
+    "rate": 24000,
+    "real_time_factor": 9.82,
+    "sha256": "276d8c8bba9aac2434bbddb09fed6bc6ff31cf92d398d7baacabb65bcc54c038"
+   },
+   "medium": {
+    "status": 200,
+    "chars": 70,
+    "seconds": [
+     52.45,
+     51.65,
+     51.71
+    ],
+    "audio_s": 4.8,
+    "rate": 24000,
+    "real_time_factor": 10.774,
+    "sha256": "7a3ccc8cf9c71991ec39ad87227f6ff2ef0ba1bafc3316854fd5e6472c164d9f"
+   },
+   "long": {
+    "status": 200,
+    "chars": 195,
+    "seconds": [
+     124.0,
+     123.14,
+     122.38
+    ],
+    "audio_s": 11.05,
+    "rate": 24000,
+    "real_time_factor": 11.144,
+    "sha256": "4a8b4b50b2a09eb95d09fca38de5ca979a0ad40c64afb687800a382844b12ee7",
+    "transcribed_back": " Cobbled runs language models on your own computer. It can also make pictures, write down speech and read text aloud, and none of it needs an internet connection once the files are on your disk."
+   }
+  },
+  "voices": {
+   "status": "ok",
+   "voices": [
+    "kobo",
+    "cheery",
+    "sleepy",
+    "shouty",
+    "chatty",
+    "random",
+    "instruct"
+   ]
+  },
+  "peak_rss_mb": 0
+ }
+}
