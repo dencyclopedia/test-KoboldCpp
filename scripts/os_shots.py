@@ -38,7 +38,8 @@ def up(port, wait):
 
 def console(name, binary, version, port):
     cmd = f'{os.path.basename(binary)} --quiet --nomodel --ttsmodel Kokoro_no_espeak_Q4.gguf --port {port} --skiplauncher'
-    d = os.path.join(OUT, 'work-' + version)
+    d = os.path.join(os.path.dirname(NEW), '..', 'work-' + version)
+    d = os.path.abspath(d)
     os.makedirs(d, exist_ok=True)
     for src in (binary, f'{M}/Kokoro_no_espeak_Q4.gguf'):
         if not os.path.exists(os.path.join(d, os.path.basename(src))):
@@ -78,6 +79,7 @@ def lite():
         pg = b.new_context(no_viewport=True).new_page()
         pg.goto('http://localhost:5001/')
         pg.wait_for_timeout(4000)
+        pg.evaluate("() => { if (typeof hide_popups === 'function') hide_popups(); document.getElementById('welcomecontainer')?.classList.add('hidden'); }")
         pg.fill('#input_text', 'Write two short sentences about a lighthouse.')
         pg.locator('#btnsend').click()
         pg.wait_for_timeout(20000)

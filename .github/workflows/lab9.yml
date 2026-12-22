@@ -31,7 +31,6 @@ jobs:
       - run: python scripts/os_shots.py "b127/$MAIN" "b126/$MAIN" models "$OUT"
       - if: always()
         run: |
-          rm -rf "$OUT"/work-*
           git config user.name "kcpp-lab"; git config user.email "lab@users.noreply.github.com"
           git add results-lab9 && git commit -qm "lab9 results ${{ matrix.id }}" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i*5)); done
