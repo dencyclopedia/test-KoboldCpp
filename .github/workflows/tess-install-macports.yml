@@ -1,5 +1,5 @@
 name: tess-install-macports
-# MacPorts is not preinstalled on GitHub's macOS runners: install the official .pkg, then port install tesseract. (rev 4)
+# MacPorts is not preinstalled on GitHub's macOS runners: install the official .pkg, then port install tesseract. (rev 5)
 on:
   push:
     branches: [tesseract-556]
@@ -11,7 +11,11 @@ defaults:
     working-directory: tesseract
 jobs:
   macports:
-    runs-on: macos-26
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-15, macos-26]
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 60
     env:
       RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
@@ -27,7 +31,7 @@ jobs:
       - name: Commit results
         if: always()
         run: |
-          d=install/macos/macports; rm -rf $d; mkdir -p install/macos; cp -R out/macports $d
+          d=install/macos/macports-${{ matrix.runner }}; rm -rf $d; mkdir -p install/macos; cp -R out/macports $d
           echo "run: $RUN_URL" > $d/RUN.txt
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add $d; git commit -q -m "macOS MacPorts capture (run ${{ github.run_id }})" || exit 0
