@@ -1,0 +1,23 @@
+{
+  "date_utc": "2026-12-22T21:22:05+00:00",
+  "runner": "github-actions",
+  "runner_image": "ubuntu24-arm64 20261213.212.1",
+  "os": "Ubuntu 24.04.5 LTS",
+  "kernel": "7.0.0-1020-azure",
+  "cpu_model": "Neoverse-V3",
+  "cpu_cores_logical": 4,
+  "mem_total": "15Gi",
+  "engine": "tesseract 5.5.6 |  leptonica-1.82.0",
+  "engine_path": "/opt/tess556/bin/tesseract",
+  "models": {
+    "tessdata_fast": "87416418657359cb625c412a48b6e1d6d41c29bd",
+    "tessdata": "ced78752cc61322fb554c280d13360b35b8684e4",
+    "tessdata_best": "e12c65a915945e4c28e237a9b52bc4a8f39a0cec"
+  },
+  "git_sha": "b47daa74ca9fb7bf7c8bca1c3abfbf469750da95",
+  "run_url": "https://github.com/dencyclopedia/test-KoboldCpp/actions/runs/51170009352",
+  "python": "3.12.3",
+  "input": "synthetic: 10 images 2481x1170 px 300 DPI, seeded scan noise",
+  "omp_thread_limit": "1",
+  "passes": 9
+}
