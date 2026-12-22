@@ -1,4 +1,4 @@
-[32m==>[0m [1mtesseract[0m: stable 5.5.4 (bottled), HEAD
+[32m==>[0m [1mtesseract[0m: stable 5.5.5 (bottled), HEAD
 OCR (Optical Character Recognition) engine
 [4mhttps://tesseract-ocr.github.io/[24m
 Not installed
@@ -13,6 +13,6 @@ Required (10): cairo, fontconfig, glib, harfbuzz, icu4c@79, leptonica, libarchiv
 This formula contains only the "eng" and "osd" language data files.
 If you need any other supported languages, run `brew install tesseract-lang`.
 [34m==>[0m [1mAnalytics[0m
-install: 52,275 (30 days), 108,337 (90 days), 565,965 (365 days)
-install-on-request: 27,335 (30 days), 57,105 (90 days), 267,643 (365 days)
-build-error: 56 (30 days)
+install: 71,730 (30 days), 152,655 (90 days), 569,642 (365 days)
+install-on-request: 37,848 (30 days), 81,089 (90 days), 281,926 (365 days)
+build-error: 25 (30 days)

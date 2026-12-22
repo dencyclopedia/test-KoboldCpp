@@ -1,8 +1,8 @@
-[32mrunner@sat12-bq154-1896b8c6-c071-4a5f-be24-9a4d4209a155-164D655A326F[39m [34m~[39m % env PATH=/usr/bin:/bin /tmp/venv/bin/python /tmp/ocr_test.py
+[32mrunner@sat12-dp150-74911503-f5e2-4a35-a597-104b9d5eb8c2-1A661B3150B0[39m [34m~[39m % env PATH=/usr/bin:/bin /tmp/venv/bin/python /tmp/ocr_test.py
 Traceback (most recent call last):
   File "/private/tmp/venv/lib/python3.15/site-packages/pytesseract/pytesseract.py", line 275, in run_tesseract
     proc = subprocess.Popen(cmd_args, **subprocess_args())
-  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 1213, in __init__
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 1243, in __init__
     self._execute_child(args, executable, preexec_fn, close_fds,
     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
                         pass_fds, cwd, env,
@@ -12,7 +12,7 @@ Traceback (most recent call last):
                         ^^^^^^^^^^^^^^^^^^^^^^
                         start_new_session, process_group)
                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 2156, in _execute_child
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 2186, in _execute_child
     raise child_exception_type(errno_num, err_msg, err_filename)
 FileNotFoundError: [Errno 2] No such file or directory: 'tesseract'
 
@@ -39,7 +39,7 @@ Traceback (most recent call last):
   File "/private/tmp/venv/lib/python3.15/site-packages/pytesseract/pytesseract.py", line 280, in run_tesseract
     raise TesseractNotFoundError()
 pytesseract.pytesseract.TesseractNotFoundError: tesseract is not installed or it's not in your PATH. See README file for more information.
-[32mrunner@sat12-bq154-1896b8c6-c071-4a5f-be24-9a4d4209a155-164D655A326F[39m [34m~[39m % /tmp/venv/bin/python /tmp/ocr_test.py
+[32mrunner@sat12-dp150-74911503-f5e2-4a35-a597-104b9d5eb8c2-1A661B3150B0[39m [34m~[39m % /tmp/venv/bin/python /tmp/ocr_test.py
 CORNER MARKET
 12 Harbour Street
 

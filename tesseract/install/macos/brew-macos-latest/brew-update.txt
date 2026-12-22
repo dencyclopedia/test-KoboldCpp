@@ -7,47 +7,95 @@ Please reconsider re-enabling analytics to help our volunteer maintainers with:
 [34m==>[0m [1mHomebrew is run entirely by unpaid volunteers. Please consider donating:[0m
   [4mhttps://github.com/Homebrew/brew#-donations[24m
 
-Updated 3 taps (hashicorp/tap, homebrew/core and homebrew/cask).
+Updated 3 taps (azure/bicep, homebrew/core and homebrew/cask).
 [34m==>[0m [1mNew Formulae[0m
-agent-deck: Terminal command center for AI coding agents
-discordchatexporter: Saves Discord chat logs to a file
-gemini-api-cli: CLI for Gemini models, media generation, and managed agents
-ikea-availability-checker: Check availability of IKEA products in stores and countries
-jotter: Jupyter notebook TUI with Vim keys, inline plots and rendered LaTeX
-lan-orangutan: Self-hosted network scanner and device inventory with a web dashboard
-libxml++@2: C++ wrapper for libxml
-meow: High-performance, rule-based tunneling proxy kernel
+ast-bro: Fast AST-based code navigation, search, rewrite, and log squeezing
+cgreen: Modern, readable & portable unit testing & mocking for C and C++
+cve-lite-cli: Vulnerability scanner for JavaScript and TypeScript dependencies
+darkline-cli: Command-line tools for PDFs
+darnit: MCP server and CLI for declarative compliance auditing of software projects
+f5c: Methylation calling and event alignment for nanopore sequencing data
+materialcraft-cli: Headless MaterialCraft CLI and MCP server to cook, export and render materials
+pynitrokey: Python client for Nitrokey devices
+pyperf: Toolkit to run Python benchmarks
+python-sbom: SBOMs for Python distributions: write PEP 770 CycloneDX SBOMs into wheels
+rclip: Local, offline image search for the terminal
+runyte: Terminal workspace built around a modal text editor
+seven-kingdoms-ambition: Real-time strategy game, based on 7K:AA by Trevor Chan of Enlight Software
+taxonkit: NCBI taxonomy toolkit
+terrahour: World clock for the terminal with a day and night map and a 24-hour timeline
+textql: Execute SQL against structured text like CSV or TSV
+texturecraft-cli: Headless TextureCraft CLI and MCP server to build, bake and export textures
+tokedex: Administrative CLI for self-hosted Tokedex LLM gateways
 [34m==>[0m [1mNew Casks[0m
-anomaly-spaceman: Tiling window manager
-chapar: Native API client
-codeql-bundle: Semantic code analysis engine with precompiled standard query packs
-dimble: Menu bar manager
-insta360-wave-controller: Controller for Insta360 Wave devices
-ladybird: Web browser
-layout-department: Imposition software for laying out books, zines and booklets from PDFs
-passenger-ide: IDE for C# and .NET
-stablebar: Configurable menu bar
-tactile: System-wide haptic feedback for Force Touch trackpads
-velaterm: Terminal multiplexer and agentic development environment for AI coding agents
+atomic-chat: Chat client and local inference server for large language models
+auracle-x: Control iConnectivity Audio Devices
+autoclip: Create video highlights and compilations with AI
+backglow: Menu bar app to control the glowing logo on the MacBook Pro
+betterwispr: Voice dictation and meeting notes
+chatcut: Video editor controlled through chat
+chatterfly: AI voice input assistant
+crossdesk: Remote desktop software
+crypt: Email client
+darkline: PDF reader and editor
+dbcode: Database client for SQL and NoSQL databases
+decimator-ucp: Utility to control and update Decimator Converters
+diffcode: Git diff viewer and commit tool
+doubao-cli: Command-line interface for Doubao AI
+drivecraft: Sync client for OneDrive, Dropbox, Box and other cloud storage services
+easyeda-pro: PCB and schematic design tool
+editroom: Video editor
+enttec-emu: Set up and manage ENTTEC DMX devices
+fenn: File manager
+gp-connect: Unofficial GlobalProtect VPN client
+hermes-conduit: Desktop client for Hermes Agent
+inputconfig: Input mapper for game controllers, keyboards, mice and MIDI devices
+kettu: Workspace for running multiple coding agents side by side
+magnitude: AI inference engine
+mcpsafari: MCP server for Safari browser automation
+mrbizarro-phosphene: AI video, image, speech and music generator
+msty-handy: Collection of offline utilities
+myagents: AI assistant and task automation workbench
+omnigent: Run and orchestrate AI coding agents
+op-studio: Vector design, prototyping and 3D modelling tool
+parallel-code: Workspace for running coding agents in parallel git worktrees
+patchy: Layered image editor
+pi-roam: Shared workspace for AI agents
+raycast-agents: Client for AI coding agents
+removemacai: Turns off Apple Intelligence and removes its models
+stencil-tern: Terminal emulator
+strata-files: Dual-pane file manager
+suzuri: Writing environment built on Zed
+tally-arbiter: Camera tally light system
+tauon: Music player
+vmpal: Virtual machine manager
+yab: Web browser with built-in AI agents
 [34m==>[0m [1mOutdated Formulae[0m
-aws-c-mqtt
-aws-sam-cli
-bazelisk
+aws-c-auth
+aws-c-common
+bicep
+cmake
 gh
+git
 glib
-libyaml
+gnupg
+jpeg-turbo
+krb5
+libnghttp2
+libnghttp3
+libngtcp2
 node@24
-packer
+pcre2
 pipx
-selenium-server
+rustup
 simdjson
-xcodes
-zstd
+tcl-tk@8
 [34m==>[0m [1mOutdated Casks[0m
 firefox
 google-chrome
 microsoft-edge
+session-manager-plugin
 
-You have [1m13[0m outdated formulae and [1m3[0m outdated casks installed.
+You have [1m19[0m outdated formulae and [1m4[0m outdated casks installed.
 You can upgrade them with [1mbrew upgrade[0m
 or list them with [1mbrew outdated[0m.

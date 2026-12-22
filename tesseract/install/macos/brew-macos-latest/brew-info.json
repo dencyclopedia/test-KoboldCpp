@@ -11,17 +11,17 @@
       "license": "Apache-2.0",
       "homepage": "https://tesseract-ocr.github.io/",
       "versions": {
-        "stable": "5.5.4",
+        "stable": "5.5.5",
         "head": "HEAD",
         "bottle": true
       },
       "urls": {
         "stable": {
-          "url": "https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.4.tar.gz",
+          "url": "https://github.com/tesseract-ocr/tesseract/archive/refs/tags/5.5.5.tar.gz",
           "tag": null,
           "revision": null,
           "using": null,
-          "checksum": "a8dbf8b8c8ee427ff6ad1d99116502feaf59440af1adb893caf60a6576826cf4"
+          "checksum": "b02cf6f37cfc95be5bf7e4b2d39e51997b1ac41f7beb4e2bd16777bb67561c79"
         },
         "head": {
           "url": "https://github.com/tesseract-ocr/tesseract.git",
@@ -44,8 +44,8 @@
           "files": {
             "arm64_tahoe": {
               "cellar": "/opt/homebrew/Cellar",
-              "url": "https://ghcr.io/v2/homebrew/core/tesseract/blobs/sha256:776289553b4fa083cc1aff802da6b5e21ce237b3c27ea7f38ab0db69970c8a56",
-              "sha256": "776289553b4fa083cc1aff802da6b5e21ce237b3c27ea7f38ab0db69970c8a56"
+              "url": "https://ghcr.io/v2/homebrew/core/tesseract/blobs/sha256:a001de99294eb1b94508759e434ee58315b7060851e23ac14f40b18f049658b8",
+              "sha256": "a001de99294eb1b94508759e434ee58315b7060851e23ac14f40b18f049658b8"
             }
           }
         }
@@ -102,10 +102,10 @@
       "post_install_steps": [],
       "post_install_defined": false,
       "service": null,
-      "tap_git_head": "7d5406968ff7cf006dbd1a5a67fcc3274e3f2396",
+      "tap_git_head": "1aef07f8188e2e4973a3ed52f013ed0c611ce4cf",
       "ruby_source_path": "Formula/t/tesseract.rb",
       "ruby_source_checksum": {
-        "sha256": "0e8b9ae80c4ff4a0e2887316599e63539f9d2ee1e76641d70ba1f51231685c7b"
+        "sha256": "7c6223ecc368f8ed42e96cd3829e6c6a5bfaa8243af1529cbc937308f4618db9"
       }
     }
   ],

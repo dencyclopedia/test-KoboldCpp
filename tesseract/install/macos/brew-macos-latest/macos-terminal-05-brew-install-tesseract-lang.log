@@ -1,17 +1,21 @@
-[32mrunner@sat12-bq154-1896b8c6-c071-4a5f-be24-9a4d4209a155-164D655A326F[39m [34m~[39m % export HOMEBREW_NO_AUTO_UPDATE=1
-[32mrunner@sat12-bq154-1896b8c6-c071-4a5f-be24-9a4d4209a155-164D655A326F[39m [34m~[39m % time brew install tesseract-lang
+[32mrunner@sat12-dp150-74911503-f5e2-4a35-a597-104b9d5eb8c2-1A661B3150B0[39m [34m~[39m % export HOMEBREW_NO_AUTO_UPDATE=1
+[32mrunner@sat12-dp150-74911503-f5e2-4a35-a597-104b9d5eb8c2-1A661B3150B0[39m [34m~[39m % time brew install tesseract-lang
 [32m==>[0m [1mDownloading bottle manifests[0m
 ✔︎ Bottle Manifest tesseract-lang (4.1.0)
+[34m==>[0m [1mWould install 1 formula:[0m
+tesseract-lang 4.1.0 (344.9MB)
+[34m==>[0m [1mWould upgrade 1 dependency for tesseract-lang:[0m
+pcre2 10.49 -> 10.50
 [32m==>[0m [1mFetching downloads for: [32mtesseract-lang[39m[0m
 ✔︎ Bottle tesseract-lang (4.1.0)
 [34m==>[0m [1mPouring tesseract-lang--4.1.0.all.bottle.2.tar.gz[0m
 🍺  /opt/homebrew/Cellar/tesseract-lang/4.1.0: 165 files, 685.7MB
-brew install tesseract-lang  5.56s user 3.63s system 69% cpu 13.308 total
-[32mrunner@sat12-bq154-1896b8c6-c071-4a5f-be24-9a4d4209a155-164D655A326F[39m [34m~[39m % tesseract --list-langs | head -5
+brew install tesseract-lang  3.73s user 2.15s system 60% cpu 9.770 total
+[32mrunner@sat12-dp150-74911503-f5e2-4a35-a597-104b9d5eb8c2-1A661B3150B0[39m [34m~[39m % tesseract --list-langs | head -5
 List of available languages in "/opt/homebrew/share/tessdata/" (162):
 afr
 amh
 ara
 asm
-[32mrunner@sat12-bq154-1896b8c6-c071-4a5f-be24-9a4d4209a155-164D655A326F[39m [34m~[39m % tesseract --list-langs | tail -n +2 | wc -l
+[32mrunner@sat12-dp150-74911503-f5e2-4a35-a597-104b9d5eb8c2-1A661B3150B0[39m [34m~[39m % tesseract --list-langs | tail -n +2 | wc -l
      162

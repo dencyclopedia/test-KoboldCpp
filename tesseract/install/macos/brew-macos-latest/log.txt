@@ -1,51 +1,51 @@
-{"os": "macOS 26.7.2 (25G332)", "arch": "arm64",
- "cpu": "Apple M1 (Virtual)", "cores": 3, "runner_image": "macos26 20261123.0526.1",
- "brew": "Homebrew 7.0.15", "date_utc": "2026-11-28T05:16:23Z", "run": "GitHub Actions run 46111320475", "git_sha": "a6fa865540abd61fa98e77ec279920788a6ea746"}
+{"os": "macOS 26.7.3 (25G342)", "arch": "arm64",
+ "cpu": "Apple M1 (Virtual)", "cores": 3, "runner_image": "macos26 20261215.0569.1",
+ "brew": "Homebrew 7.0.21", "date_utc": "2026-12-22T20:34:22Z", "run": "https://github.com/dencyclopedia/test-KoboldCpp/actions/runs/51163155667", "git_sha": "fa549fed96cf195de25fa6e2752b0e233b7534af"}
 which tesseract before: not found
 brew prefix: /opt/homebrew
 brew deps tesseract (recursive) count: 38
-direct dependencies: 10 ['cairo', 'fontconfig', 'glib', 'harfbuzz', 'icu4c@79', 'leptonica', 'libarchive', 'pango', 'freetype', 'gettext'] stable 5.5.4 bottle ['arm64_tahoe']
+direct dependencies: 10 ['cairo', 'fontconfig', 'glib', 'harfbuzz', 'icu4c@79', 'leptonica', 'libarchive', 'pango', 'freetype', 'gettext'] stable 5.5.5 bottle ['arm64_tahoe']
 deps already installed on the runner: 30 (brotli cairo fontconfig freetype gettext giflib glib graphite2 harfbuzz icu4c@79 jpeg-turbo json-c libpng libtiff libunistring libx11 libxau libxcb libxdmcp libxext libxrender little-cms2 lz4 lzo pcre2 pixman webp xorgproto xz zstd )
-brew update seconds: 8
-free_kb_before 100134948
-macos-terminal-01-brew-install-tesseract: finished=yes wall_seconds=42
-  window shot macos-terminal-01-brew-install-tesseract.png (id 33)
+brew update seconds: 6
+free_kb_before 100385800
+macos-terminal-01-brew-install-tesseract: finished=yes wall_seconds=22
+  window shot macos-terminal-01-brew-install-tesseract.png (id 32)
   desktop shot macos-terminal-01-brew-install-tesseract-desktop.png
-free_kb_after 99873836
+free_kb_after 100111356
 installed now: 138 formulae
- 25M	/opt/homebrew/opt/tesseract/
- 25M	/opt/homebrew/Cellar/tesseract
+ 26M	/opt/homebrew/opt/tesseract/
+ 26M	/opt/homebrew/Cellar/tesseract
   0B	/opt/homebrew/share/tessdata
 tessdata dir: total 28680
-drwxr-xr-x   7 runner  admin       224 Nov 26 17:02 .
-drwxr-xr-x   3 runner  admin        96 Nov 26 17:02 ..
-drwxr-xr-x  28 runner  admin       896 Nov 26 17:02 configs
--rw-r--r--   1 runner  admin   4113088 Nov 26 17:02 eng.traineddata
--rw-r--r--   1 runner  admin  10562727 Nov 26 17:02 osd.traineddata
--rw-r--r--   1 runner  admin       572 Nov 26 17:02 pdf.ttf
-drwxr-xr-x   8 runner  admin       256 Nov 26 17:02 tessconfigs
-macos-terminal-02-version: finished=yes wall_seconds=3
-  window shot macos-terminal-02-version.png (id 41)
+drwxr-xr-x   7 runner  admin       224 Dec 19 18:40 .
+drwxr-xr-x   3 runner  admin        96 Dec 19 18:40 ..
+drwxr-xr-x  28 runner  admin       896 Dec 19 18:40 configs
+-rw-r--r--   1 runner  admin   4113088 Dec 19 18:40 eng.traineddata
+-rw-r--r--   1 runner  admin  10562727 Dec 19 18:40 osd.traineddata
+-rw-r--r--   1 runner  admin       572 Dec 19 18:40 pdf.ttf
+drwxr-xr-x   8 runner  admin       256 Dec 19 18:40 tessconfigs
+macos-terminal-02-version: finished=yes wall_seconds=2
+  window shot macos-terminal-02-version.png (id 40)
   desktop shot macos-terminal-02-version-desktop.png
 macos-terminal-03-ocr-receipt: finished=yes wall_seconds=2
-  window shot macos-terminal-03-ocr-receipt.png (id 48)
+  window shot macos-terminal-03-ocr-receipt.png (id 46)
   desktop shot macos-terminal-03-ocr-receipt-desktop.png
 macos-terminal-04-error-missing-language: finished=yes wall_seconds=2
-  window shot macos-terminal-04-error-missing-language.png (id 54)
+  window shot macos-terminal-04-error-missing-language.png (id 51)
   desktop shot macos-terminal-04-error-missing-language-desktop.png
-macos-terminal-05-brew-install-tesseract-lang: finished=yes wall_seconds=15
-  window shot macos-terminal-05-brew-install-tesseract-lang.png (id 60)
+macos-terminal-05-brew-install-tesseract-lang: finished=yes wall_seconds=10
+  window shot macos-terminal-05-brew-install-tesseract-lang.png (id 55)
   desktop shot macos-terminal-05-brew-install-tesseract-lang-desktop.png
 654M	/opt/homebrew/opt/tesseract-lang/
 654M	/opt/homebrew/Cellar/tesseract-lang
 macos-terminal-06-ocr-french-after-lang: finished=yes wall_seconds=2
-  window shot macos-terminal-06-ocr-french-after-lang.png (id 66)
+  window shot macos-terminal-06-ocr-french-after-lang.png (id 59)
   desktop shot macos-terminal-06-ocr-french-after-lang-desktop.png
-free_kb_after_lang 99139116
+free_kb_after_lang 99156908
 
-[notice] A new release of pip is available: 26.2.2 -> 26.3
+[notice] A new release of pip is available: 26.3 -> 26.3.1
 [notice] To update, run: /private/tmp/venv/bin/python3.15 -m pip install --upgrade pip
 macos-terminal-07-error-pytesseract-not-found: finished=yes wall_seconds=2
-  window shot macos-terminal-07-error-pytesseract-not-found.png (id 72)
+  window shot macos-terminal-07-error-pytesseract-not-found.png (id 63)
   desktop shot macos-terminal-07-error-pytesseract-not-found-desktop.png
 done
