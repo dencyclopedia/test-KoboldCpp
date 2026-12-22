@@ -1,660 +1,660 @@
 You are using make version: 4.3
 wget -O data/langdata/radical-stroke.txt 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/radical-stroke.txt'
---2026-11-28 06:12:40--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/radical-stroke.txt
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:05--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/radical-stroke.txt
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/radical-stroke.txt [following]
---2026-11-28 06:12:40--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/radical-stroke.txt
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.110.133, 185.199.108.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
+--2026-12-22 20:33:05--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/radical-stroke.txt
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.110.133, 185.199.108.133, 185.199.109.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.110.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 330874 (323K) [text/plain]
 Saving to: 'data/langdata/radical-stroke.txt'
 
-     0K .......... .......... .......... .......... .......... 15% 9.37M 0s
-    50K .......... .......... .......... .......... .......... 30% 33.2M 0s
-   100K .......... .......... .......... .......... .......... 46% 13.9M 0s
-   150K .......... .......... .......... .......... .......... 61% 44.5M 0s
-   200K .......... .......... .......... .......... .......... 77% 69.1M 0s
-   250K .......... .......... .......... .......... .......... 92% 16.0M 0s
-   300K .......... .......... ...                             100%  201M=0.02s
+     0K .......... .......... .......... .......... .......... 15% 7.66M 0s
+    50K .......... .......... .......... .......... .......... 30% 15.0M 0s
+   100K .......... .......... .......... .......... .......... 46% 25.0M 0s
+   150K .......... .......... .......... .......... .......... 61% 36.4M 0s
+   200K .......... .......... .......... .......... .......... 77% 24.1M 0s
+   250K .......... .......... .......... .......... .......... 92% 47.6M 0s
+   300K .......... .......... ...                             100%  298M=0.02s
 
-2026-11-28 06:12:40 (20.8 MB/s) - 'data/langdata/radical-stroke.txt' saved [330874/330874]
+2026-12-22 20:33:05 (19.7 MB/s) - 'data/langdata/radical-stroke.txt' saved [330874/330874]
 
 wget -O data/langdata/Arabic.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Arabic.unicharset'
---2026-11-28 06:12:40--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Arabic.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:05--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Arabic.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Arabic.unicharset [following]
---2026-11-28 06:12:40--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Arabic.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.111.133, 185.199.110.133, ...
+--2026-12-22 20:33:06--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Arabic.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.109.133, 185.199.111.133, ...
 Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 159162 (155K) [text/plain]
 Saving to: 'data/langdata/Arabic.unicharset'
 
-     0K .......... .......... .......... .......... .......... 32% 9.96M 0s
-    50K .......... .......... .......... .......... .......... 64% 25.3M 0s
-   100K .......... .......... .......... .......... .......... 96% 15.8M 0s
+     0K .......... .......... .......... .......... .......... 32% 7.84M 0s
+    50K .......... .......... .......... .......... .......... 64% 14.4M 0s
+   100K .......... .......... .......... .......... .......... 96% 31.6M 0s
    150K .....                                                 100% 10.1T=0.01s
 
-2026-11-28 06:12:41 (15.3 MB/s) - 'data/langdata/Arabic.unicharset' saved [159162/159162]
+2026-12-22 20:33:06 (13.6 MB/s) - 'data/langdata/Arabic.unicharset' saved [159162/159162]
 
 wget -O data/langdata/Armenian.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Armenian.unicharset'
---2026-11-28 06:12:41--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Armenian.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:06--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Armenian.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Armenian.unicharset [following]
---2026-11-28 06:12:41--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Armenian.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.109.133, 185.199.110.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
+--2026-12-22 20:33:06--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Armenian.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.108.133, 185.199.111.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 68265 (67K) [text/plain]
 Saving to: 'data/langdata/Armenian.unicharset'
 
-     0K .......... .......... .......... .......... .......... 75% 9.62M 0s
-    50K .......... ......                                     100%  174M=0.005s
+     0K .......... .......... .......... .......... .......... 75% 9.81M 0s
+    50K .......... ......                                     100%  348M=0.005s
 
-2026-11-28 06:12:41 (12.6 MB/s) - 'data/langdata/Armenian.unicharset' saved [68265/68265]
+2026-12-22 20:33:06 (13.0 MB/s) - 'data/langdata/Armenian.unicharset' saved [68265/68265]
 
 wget -O data/langdata/Bengali.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Bengali.unicharset'
---2026-11-28 06:12:41--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Bengali.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:06--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Bengali.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Bengali.unicharset [following]
---2026-11-28 06:12:41--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Bengali.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.110.133, 185.199.109.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
+--2026-12-22 20:33:06--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Bengali.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.110.133, 185.199.108.133, 185.199.109.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.110.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 88595 (87K) [text/plain]
 Saving to: 'data/langdata/Bengali.unicharset'
 
-     0K .......... .......... .......... .......... .......... 57% 9.42M 0s
-    50K .......... .......... .......... ......               100% 31.7M=0.006s
+     0K .......... .......... .......... .......... .......... 57% 9.39M 0s
+    50K .......... .......... .......... ......               100% 47.2M=0.006s
 
-2026-11-28 06:12:41 (13.4 MB/s) - 'data/langdata/Bengali.unicharset' saved [88595/88595]
+2026-12-22 20:33:07 (14.2 MB/s) - 'data/langdata/Bengali.unicharset' saved [88595/88595]
 
 wget -O data/langdata/Bopomofo.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Bopomofo.unicharset'
---2026-11-28 06:12:41--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Bopomofo.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:07--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Bopomofo.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Bopomofo.unicharset [following]
---2026-11-28 06:12:41--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Bopomofo.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.108.133, 185.199.110.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
+--2026-12-22 20:33:07--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Bopomofo.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.109.133, 185.199.108.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 74917 (73K) [text/plain]
 Saving to: 'data/langdata/Bopomofo.unicharset'
 
-     0K .......... .......... .......... .......... .......... 68% 9.95M 0s
-    50K .......... .......... ...                             100% 25.6M=0.006s
+     0K .......... .......... .......... .......... .......... 68% 7.63M 0s
+    50K .......... .......... ...                             100%  206M=0.007s
 
-2026-11-28 06:12:41 (12.3 MB/s) - 'data/langdata/Bopomofo.unicharset' saved [74917/74917]
+2026-12-22 20:33:07 (11.0 MB/s) - 'data/langdata/Bopomofo.unicharset' saved [74917/74917]
 
 wget -O data/langdata/Canadian_Aboriginal.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Canadian_Aboriginal.unicharset'
---2026-11-28 06:12:41--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Canadian_Aboriginal.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:07--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Canadian_Aboriginal.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Canadian_Aboriginal.unicharset [following]
---2026-11-28 06:12:42--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Canadian_Aboriginal.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.110.133, 185.199.109.133, 185.199.111.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.110.133|:443... connected.
+--2026-12-22 20:33:07--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Canadian_Aboriginal.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.109.133, 185.199.110.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 72110 (70K) [text/plain]
 Saving to: 'data/langdata/Canadian_Aboriginal.unicharset'
 
-     0K .......... .......... .......... .......... .......... 71% 9.52M 0s
-    50K .......... ..........                                 100%  412M=0.005s
+     0K .......... .......... .......... .......... .......... 71% 8.00M 0s
+    50K .......... ..........                                 100%  212M=0.006s
 
-2026-11-28 06:12:42 (13.3 MB/s) - 'data/langdata/Canadian_Aboriginal.unicharset' saved [72110/72110]
+2026-12-22 20:33:07 (11.1 MB/s) - 'data/langdata/Canadian_Aboriginal.unicharset' saved [72110/72110]
 
 wget -O data/langdata/Cherokee.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Cherokee.unicharset'
---2026-11-28 06:12:42--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Cherokee.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:07--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Cherokee.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Cherokee.unicharset [following]
---2026-11-28 06:12:42--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Cherokee.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.109.133, 185.199.108.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
+--2026-12-22 20:33:08--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Cherokee.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.110.133, 185.199.109.133, 185.199.108.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.110.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 21818 (21K) [text/plain]
 Saving to: 'data/langdata/Cherokee.unicharset'
 
-     0K .......... .......... .                               100% 25.5M=0.001s
+     0K .......... .......... .                               100% 16.4M=0.001s
 
-2026-11-28 06:12:42 (25.5 MB/s) - 'data/langdata/Cherokee.unicharset' saved [21818/21818]
+2026-12-22 20:33:08 (16.4 MB/s) - 'data/langdata/Cherokee.unicharset' saved [21818/21818]
 
 wget -O data/langdata/Cyrillic.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Cyrillic.unicharset'
---2026-11-28 06:12:42--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Cyrillic.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:08--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Cyrillic.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Cyrillic.unicharset [following]
---2026-11-28 06:12:42--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Cyrillic.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.108.133, 185.199.111.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
+--2026-12-22 20:33:08--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Cyrillic.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.110.133, 185.199.109.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 208844 (204K) [text/plain]
 Saving to: 'data/langdata/Cyrillic.unicharset'
 
-     0K .......... .......... .......... .......... .......... 24% 8.42M 0s
-    50K .......... .......... .......... .......... .......... 49% 34.8M 0s
-   100K .......... .......... .......... .......... .......... 73% 13.4M 0s
-   150K .......... .......... .......... .......... .......... 98% 62.1M 0s
-   200K ...                                                   100% 7.36T=0.01s
+     0K .......... .......... .......... .......... .......... 24% 1.65M 0s
+    50K .......... .......... .......... .......... .......... 49% 33.3M 0s
+   100K .......... .......... .......... .......... .......... 73% 13.7M 0s
+   150K .......... .......... .......... .......... .......... 98% 35.1M 0s
+   200K ...                                                   100% 7.36T=0.04s
 
-2026-11-28 06:12:42 (17.1 MB/s) - 'data/langdata/Cyrillic.unicharset' saved [208844/208844]
+2026-12-22 20:33:08 (5.54 MB/s) - 'data/langdata/Cyrillic.unicharset' saved [208844/208844]
 
 wget -O data/langdata/Devanagari.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Devanagari.unicharset'
---2026-11-28 06:12:42--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Devanagari.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:08--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Devanagari.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Devanagari.unicharset [following]
---2026-11-28 06:12:42--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Devanagari.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.108.133, 185.199.111.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
+--2026-12-22 20:33:08--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Devanagari.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.109.133, 185.199.111.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 95752 (94K) [text/plain]
 Saving to: 'data/langdata/Devanagari.unicharset'
 
-     0K .......... .......... .......... .......... .......... 53% 9.23M 0s
-    50K .......... .......... .......... .......... ...       100% 49.1M=0.006s
+     0K .......... .......... .......... .......... .......... 53% 8.77M 0s
+    50K .......... .......... .......... .......... ...       100% 33.1M=0.007s
 
-2026-11-28 06:12:43 (14.8 MB/s) - 'data/langdata/Devanagari.unicharset' saved [95752/95752]
+2026-12-22 20:33:09 (13.3 MB/s) - 'data/langdata/Devanagari.unicharset' saved [95752/95752]
 
 wget -O data/langdata/Ethiopic.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Ethiopic.unicharset'
---2026-11-28 06:12:43--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Ethiopic.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:09--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Ethiopic.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Ethiopic.unicharset [following]
---2026-11-28 06:12:43--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Ethiopic.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.109.133, 185.199.110.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
+--2026-12-22 20:33:09--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Ethiopic.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.110.133, 185.199.111.133, 185.199.108.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.110.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 113238 (111K) [text/plain]
 Saving to: 'data/langdata/Ethiopic.unicharset'
 
-     0K .......... .......... .......... .......... .......... 45% 9.35M 0s
-    50K .......... .......... .......... .......... .......... 90% 37.2M 0s
-   100K ..........                                            100% 19.7T=0.007s
+     0K .......... .......... .......... .......... .......... 45% 9.37M 0s
+    50K .......... .......... .......... .......... .......... 90% 19.0M 0s
+   100K ..........                                            100% 19.7T=0.008s
 
-2026-11-28 06:12:43 (16.5 MB/s) - 'data/langdata/Ethiopic.unicharset' saved [113238/113238]
+2026-12-22 20:33:09 (13.9 MB/s) - 'data/langdata/Ethiopic.unicharset' saved [113238/113238]
 
 wget -O data/langdata/Georgian.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Georgian.unicharset'
---2026-11-28 06:12:43--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Georgian.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:09--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Georgian.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Georgian.unicharset [following]
---2026-11-28 06:12:43--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Georgian.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.110.133, 185.199.109.133, ...
+--2026-12-22 20:33:09--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Georgian.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.108.133, 185.199.109.133, ...
 Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 139690 (136K) [text/plain]
 Saving to: 'data/langdata/Georgian.unicharset'
 
-     0K .......... .......... .......... .......... .......... 36% 9.06M 0s
-    50K .......... .......... .......... .......... .......... 73% 25.9M 0s
-   100K .......... .......... .......... ......               100% 12.4M=0.01s
+     0K .......... .......... .......... .......... .......... 36% 9.25M 0s
+    50K .......... .......... .......... .......... .......... 73% 26.9M 0s
+   100K .......... .......... .......... ......               100% 10.2M=0.01s
 
-2026-11-28 06:12:43 (13.1 MB/s) - 'data/langdata/Georgian.unicharset' saved [139690/139690]
+2026-12-22 20:33:09 (12.6 MB/s) - 'data/langdata/Georgian.unicharset' saved [139690/139690]
 
 wget -O data/langdata/Greek.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Greek.unicharset'
---2026-11-28 06:12:43--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Greek.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:09--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Greek.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Greek.unicharset [following]
---2026-11-28 06:12:43--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Greek.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.108.133, 185.199.109.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
+--2026-12-22 20:33:10--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Greek.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.109.133, 185.199.110.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 216989 (212K) [text/plain]
 Saving to: 'data/langdata/Greek.unicharset'
 
-     0K .......... .......... .......... .......... .......... 23% 9.29M 0s
-    50K .......... .......... .......... .......... .......... 47% 25.3M 0s
-   100K .......... .......... .......... .......... .......... 70% 14.1M 0s
-   150K .......... .......... .......... .......... .......... 94% 39.7M 0s
-   200K .......... .                                          100%  277M=0.01s
+     0K .......... .......... .......... .......... .......... 23% 9.87M 0s
+    50K .......... .......... .......... .......... .......... 47% 22.1M 0s
+   100K .......... .......... .......... .......... .......... 70% 17.2M 0s
+   150K .......... .......... .......... .......... .......... 94% 24.4M 0s
+   200K .......... .                                          100%  235M=0.01s
 
-2026-11-28 06:12:44 (17.3 MB/s) - 'data/langdata/Greek.unicharset' saved [216989/216989]
+2026-12-22 20:33:10 (17.2 MB/s) - 'data/langdata/Greek.unicharset' saved [216989/216989]
 
 wget -O data/langdata/Gujarati.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Gujarati.unicharset'
---2026-11-28 06:12:44--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Gujarati.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:10--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Gujarati.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Gujarati.unicharset [following]
---2026-11-28 06:12:44--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Gujarati.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.111.133, 185.199.109.133, ...
+--2026-12-22 20:33:10--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Gujarati.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.111.133, 185.199.110.133, ...
 Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 39259 (38K) [text/plain]
 Saving to: 'data/langdata/Gujarati.unicharset'
 
-     0K .......... .......... .......... ........             100% 30.5M=0.001s
+     0K .......... .......... .......... ........             100% 26.1M=0.001s
 
-2026-11-28 06:12:44 (30.5 MB/s) - 'data/langdata/Gujarati.unicharset' saved [39259/39259]
+2026-12-22 20:33:10 (26.1 MB/s) - 'data/langdata/Gujarati.unicharset' saved [39259/39259]
 
 wget -O data/langdata/Gurmukhi.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Gurmukhi.unicharset'
---2026-11-28 06:12:44--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Gurmukhi.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:10--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Gurmukhi.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Gurmukhi.unicharset [following]
---2026-11-28 06:12:44--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Gurmukhi.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.108.133, 185.199.110.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
+--2026-12-22 20:33:10--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Gurmukhi.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.111.133, 185.199.110.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 82026 (80K) [text/plain]
 Saving to: 'data/langdata/Gurmukhi.unicharset'
 
-     0K .......... .......... .......... .......... .......... 62% 8.38M 0s
-    50K .......... .......... ..........                      100% 56.0M=0.006s
+     0K .......... .......... .......... .......... .......... 62% 7.57M 0s
+    50K .......... .......... ..........                      100% 33.6M=0.007s
 
-2026-11-28 06:12:44 (12.3 MB/s) - 'data/langdata/Gurmukhi.unicharset' saved [82026/82026]
+2026-12-22 20:33:10 (10.7 MB/s) - 'data/langdata/Gurmukhi.unicharset' saved [82026/82026]
 
 wget -O data/langdata/Hangul.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Hangul.unicharset'
---2026-11-28 06:12:44--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Hangul.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:10--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Hangul.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Hangul.unicharset [following]
---2026-11-28 06:12:44--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Hangul.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.110.133, 185.199.111.133, ...
+--2026-12-22 20:33:11--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Hangul.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.111.133, 185.199.109.133, ...
 Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 939395 (917K) [text/plain]
 Saving to: 'data/langdata/Hangul.unicharset'
 
-     0K .......... .......... .......... .......... ..........  5% 8.65M 0s
-    50K .......... .......... .......... .......... .......... 10% 34.6M 0s
-   100K .......... .......... .......... .......... .......... 16% 13.2M 0s
-   150K .......... .......... .......... .......... .......... 21% 37.0M 0s
-   200K .......... .......... .......... .......... .......... 27%  197M 0s
-   250K .......... .......... .......... .......... .......... 32% 14.5M 0s
-   300K .......... .......... .......... .......... .......... 38%  349M 0s
-   350K .......... .......... .......... .......... .......... 43%  191M 0s
-   400K .......... .......... .......... .......... .......... 49% 45.9M 0s
-   450K .......... .......... .......... .......... .......... 54%  256M 0s
-   500K .......... .......... .......... .......... .......... 59% 98.4M 0s
-   550K .......... .......... .......... .......... .......... 65%  118M 0s
-   600K .......... .......... .......... .......... .......... 70% 18.3M 0s
-   650K .......... .......... .......... .......... .......... 76%  279M 0s
-   700K .......... .......... .......... .......... .......... 81%  278M 0s
-   750K .......... .......... .......... .......... .......... 87%  147M 0s
-   800K .......... .......... .......... .......... .......... 92%  271M 0s
-   850K .......... .......... .......... .......... .......... 98%  168M 0s
-   900K .......... .......                                    100%  374M=0.02s
+     0K .......... .......... .......... .......... ..........  5% 9.96M 0s
+    50K .......... .......... .......... .......... .......... 10% 11.1M 0s
+   100K .......... .......... .......... .......... .......... 16%  111M 0s
+   150K .......... .......... .......... .......... .......... 21% 28.1M 0s
+   200K .......... .......... .......... .......... .......... 27% 18.7M 0s
+   250K .......... .......... .......... .......... .......... 32%  111M 0s
+   300K .......... .......... .......... .......... .......... 38% 55.2M 0s
+   350K .......... .......... .......... .......... .......... 43%  121M 0s
+   400K .......... .......... .......... .......... .......... 49% 99.5M 0s
+   450K .......... .......... .......... .......... .......... 54%  109M 0s
+   500K .......... .......... .......... .......... .......... 59% 21.6M 0s
+   550K .......... .......... .......... .......... .......... 65%  162M 0s
+   600K .......... .......... .......... .......... .......... 70%  127M 0s
+   650K .......... .......... .......... .......... .......... 76% 72.1M 0s
+   700K .......... .......... .......... .......... .......... 81%  295M 0s
+   750K .......... .......... .......... .......... .......... 87%  365M 0s
+   800K .......... .......... .......... .......... .......... 92%  229M 0s
+   850K .......... .......... .......... .......... .......... 98%  182M 0s
+   900K .......... .......                                    100%  411M=0.02s
 
-2026-11-28 06:12:45 (40.5 MB/s) - 'data/langdata/Hangul.unicharset' saved [939395/939395]
+2026-12-22 20:33:11 (42.2 MB/s) - 'data/langdata/Hangul.unicharset' saved [939395/939395]
 
 wget -O data/langdata/Han.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Han.unicharset'
---2026-11-28 06:12:45--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Han.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:11--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Han.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Han.unicharset [following]
---2026-11-28 06:12:45--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Han.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.110.133, 185.199.109.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
+--2026-12-22 20:33:11--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Han.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.110.133, 185.199.111.133, 185.199.109.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.110.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 1814277 (1.7M) [text/plain]
 Saving to: 'data/langdata/Han.unicharset'
 
-     0K .......... .......... .......... .......... ..........  2% 9.01M 0s
-    50K .......... .......... .......... .......... ..........  5% 34.1M 0s
-   100K .......... .......... .......... .......... ..........  8% 12.8M 0s
-   150K .......... .......... .......... .......... .......... 11% 59.8M 0s
-   200K .......... .......... .......... .......... .......... 14% 72.1M 0s
-   250K .......... .......... .......... .......... .......... 16% 18.2M 0s
-   300K .......... .......... .......... .......... .......... 19%  228M 0s
-   350K .......... .......... .......... .......... .......... 22% 62.9M 0s
-   400K .......... .......... .......... .......... .......... 25% 64.4M 0s
-   450K .......... .......... .......... .......... .......... 28% 80.8M 0s
-   500K .......... .......... .......... .......... .......... 31%  233M 0s
-   550K .......... .......... .......... .......... .......... 33% 22.4M 0s
-   600K .......... .......... .......... .......... .......... 36%  116M 0s
-   650K .......... .......... .......... .......... .......... 39%  186M 0s
-   700K .......... .......... .......... .......... .......... 42%  103M 0s
-   750K .......... .......... .......... .......... .......... 45%  344M 0s
-   800K .......... .......... .......... .......... .......... 47%  224M 0s
-   850K .......... .......... .......... .......... .......... 50% 93.6M 0s
-   900K .......... .......... .......... .......... .......... 53%  293M 0s
-   950K .......... .......... .......... .......... .......... 56%  125M 0s
-  1000K .......... .......... .......... .......... .......... 59%  293M 0s
-  1050K .......... .......... .......... .......... .......... 62%  229M 0s
-  1100K .......... .......... .......... .......... .......... 64%  305M 0s
-  1150K .......... .......... .......... .......... .......... 67%  208M 0s
-  1200K .......... .......... .......... .......... .......... 70% 30.3M 0s
-  1250K .......... .......... .......... .......... .......... 73% 92.6M 0s
-  1300K .......... .......... .......... .......... .......... 76%  293M 0s
-  1350K .......... .......... .......... .......... .......... 79%  238M 0s
-  1400K .......... .......... .......... .......... .......... 81%  354M 0s
-  1450K .......... .......... .......... .......... .......... 84%  172M 0s
-  1500K .......... .......... .......... .......... .......... 87%  295M 0s
-  1550K .......... .......... .......... .......... .......... 90%  242M 0s
-  1600K .......... .......... .......... .......... .......... 93%  235M 0s
-  1650K .......... .......... .......... .......... .......... 95%  356M 0s
-  1700K .......... .......... .......... .......... .......... 98%  370M 0s
-  1750K .......... .......... .                               100%  474M=0.03s
+     0K .......... .......... .......... .......... ..........  2% 6.76M 0s
+    50K .......... .......... .......... .......... ..........  5% 15.2M 0s
+   100K .......... .......... .......... .......... ..........  8% 26.3M 0s
+   150K .......... .......... .......... .......... .......... 11% 29.8M 0s
+   200K .......... .......... .......... .......... .......... 14% 26.0M 0s
+   250K .......... .......... .......... .......... .......... 16% 48.6M 0s
+   300K .......... .......... .......... .......... .......... 19% 33.0M 0s
+   350K .......... .......... .......... .......... .......... 22% 54.2M 0s
+   400K .......... .......... .......... .......... .......... 25% 53.1M 0s
+   450K .......... .......... .......... .......... .......... 28%  394M 0s
+   500K .......... .......... .......... .......... .......... 31% 44.9M 0s
+   550K .......... .......... .......... .......... .......... 33% 56.5M 0s
+   600K .......... .......... .......... .......... .......... 36%  202M 0s
+   650K .......... .......... .......... .......... .......... 39% 37.1M 0s
+   700K .......... .......... .......... .......... .......... 42%  432M 0s
+   750K .......... .......... .......... .......... .......... 45% 58.3M 0s
+   800K .......... .......... .......... .......... .......... 47%  198M 0s
+   850K .......... .......... .......... .......... .......... 50% 93.9M 0s
+   900K .......... .......... .......... .......... .......... 53%  389M 0s
+   950K .......... .......... .......... .......... .......... 56%  354M 0s
+  1000K .......... .......... .......... .......... .......... 59%  279M 0s
+  1050K .......... .......... .......... .......... .......... 62% 50.5M 0s
+  1100K .......... .......... .......... .......... .......... 64% 51.7M 0s
+  1150K .......... .......... .......... .......... .......... 67%  290M 0s
+  1200K .......... .......... .......... .......... .......... 70%  424M 0s
+  1250K .......... .......... .......... .......... .......... 73%  345M 0s
+  1300K .......... .......... .......... .......... .......... 76%  232M 0s
+  1350K .......... .......... .......... .......... .......... 79% 84.3M 0s
+  1400K .......... .......... .......... .......... .......... 81%  394M 0s
+  1450K .......... .......... .......... .......... .......... 84%  334M 0s
+  1500K .......... .......... .......... .......... .......... 87% 75.6M 0s
+  1550K .......... .......... .......... .......... .......... 90%  247M 0s
+  1600K .......... .......... .......... .......... .......... 93%  399M 0s
+  1650K .......... .......... .......... .......... .......... 95%  301M 0s
+  1700K .......... .......... .......... .......... .......... 98%  312M 0s
+  1750K .......... .......... .                               100%  529M=0.03s
 
-2026-11-28 06:12:45 (64.6 MB/s) - 'data/langdata/Han.unicharset' saved [1814277/1814277]
+2026-12-22 20:33:11 (56.5 MB/s) - 'data/langdata/Han.unicharset' saved [1814277/1814277]
 
 wget -O data/langdata/Hebrew.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Hebrew.unicharset'
---2026-11-28 06:12:45--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Hebrew.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:11--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Hebrew.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Hebrew.unicharset [following]
---2026-11-28 06:12:45--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Hebrew.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.110.133, 185.199.108.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
+--2026-12-22 20:33:12--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Hebrew.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.108.133, 185.199.110.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 111110 (109K) [text/plain]
 Saving to: 'data/langdata/Hebrew.unicharset'
 
-     0K .......... .......... .......... .......... .......... 46% 9.72M 0s
-    50K .......... .......... .......... .......... .......... 92% 24.1M 0s
+     0K .......... .......... .......... .......... .......... 46% 10.2M 0s
+    50K .......... .......... .......... .......... .......... 92% 23.9M 0s
    100K ........                                              100% 15.8T=0.007s
 
-2026-11-28 06:12:45 (15.0 MB/s) - 'data/langdata/Hebrew.unicharset' saved [111110/111110]
+2026-12-22 20:33:12 (15.5 MB/s) - 'data/langdata/Hebrew.unicharset' saved [111110/111110]
 
 wget -O data/langdata/Hiragana.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Hiragana.unicharset'
---2026-11-28 06:12:45--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Hiragana.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:12--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Hiragana.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Hiragana.unicharset [following]
---2026-11-28 06:12:45--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Hiragana.unicharset
+--2026-12-22 20:33:12--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Hiragana.unicharset
 Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.111.133, 185.199.110.133, ...
 Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 162586 (159K) [text/plain]
 Saving to: 'data/langdata/Hiragana.unicharset'
 
-     0K .......... .......... .......... .......... .......... 31% 9.56M 0s
-    50K .......... .......... .......... .......... .......... 62% 22.5M 0s
-   100K .......... .......... .......... .......... .......... 94% 13.1M 0s
-   150K ........                                              100%  167M=0.01s
+     0K .......... .......... .......... .......... .......... 31% 4.66M 0s
+    50K .......... .......... .......... .......... .......... 62% 10.8M 0s
+   100K .......... .......... .......... .......... .......... 94% 12.3M 0s
+   150K ........                                              100% 16.3T=0.02s
 
-2026-11-28 06:12:46 (14.0 MB/s) - 'data/langdata/Hiragana.unicharset' saved [162586/162586]
+2026-12-22 20:33:12 (8.19 MB/s) - 'data/langdata/Hiragana.unicharset' saved [162586/162586]
 
 wget -O data/langdata/Kannada.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Kannada.unicharset'
---2026-11-28 06:12:46--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Kannada.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:12--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Kannada.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Kannada.unicharset [following]
---2026-11-28 06:12:46--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Kannada.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.109.133, 185.199.110.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
+--2026-12-22 20:33:12--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Kannada.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.110.133, 185.199.108.133, 185.199.111.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.110.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 7552 (7.4K) [text/plain]
 Saving to: 'data/langdata/Kannada.unicharset'
 
-     0K .......                                               100% 77.5M=0s
+     0K .......                                               100% 85.6M=0s
 
-2026-11-28 06:12:46 (77.5 MB/s) - 'data/langdata/Kannada.unicharset' saved [7552/7552]
+2026-12-22 20:33:13 (85.6 MB/s) - 'data/langdata/Kannada.unicharset' saved [7552/7552]
 
 wget -O data/langdata/Katakana.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Katakana.unicharset'
---2026-11-28 06:12:46--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Katakana.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:13--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Katakana.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Katakana.unicharset [following]
---2026-11-28 06:12:46--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Katakana.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.108.133, 185.199.111.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
+--2026-12-22 20:33:13--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Katakana.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.109.133, 185.199.111.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 175755 (172K) [text/plain]
 Saving to: 'data/langdata/Katakana.unicharset'
 
-     0K .......... .......... .......... .......... .......... 29% 10.1M 0s
-    50K .......... .......... .......... .......... .......... 58% 22.1M 0s
-   100K .......... .......... .......... .......... .......... 87% 13.4M 0s
-   150K .......... .......... .                               100%  432M=0.01s
+     0K .......... .......... .......... .......... .......... 29% 9.16M 0s
+    50K .......... .......... .......... .......... .......... 58% 20.1M 0s
+   100K .......... .......... .......... .......... .......... 87% 12.8M 0s
+   150K .......... .......... .                               100% 44.0M=0.01s
 
-2026-11-28 06:12:46 (15.6 MB/s) - 'data/langdata/Katakana.unicharset' saved [175755/175755]
+2026-12-22 20:33:13 (13.9 MB/s) - 'data/langdata/Katakana.unicharset' saved [175755/175755]
 
 wget -O data/langdata/Khmer.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Khmer.unicharset'
---2026-11-28 06:12:46--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Khmer.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:13--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Khmer.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Khmer.unicharset [following]
---2026-11-28 06:12:46--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Khmer.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.110.133, 185.199.108.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
+--2026-12-22 20:33:13--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Khmer.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.109.133, 185.199.110.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 18058 (18K) [text/plain]
 Saving to: 'data/langdata/Khmer.unicharset'
 
-     0K .......... .......                                    100% 6.68M=0.003s
+     0K .......... .......                                    100%  488K=0.04s
 
-2026-11-28 06:12:46 (6.68 MB/s) - 'data/langdata/Khmer.unicharset' saved [18058/18058]
+2026-12-22 20:33:13 (488 KB/s) - 'data/langdata/Khmer.unicharset' saved [18058/18058]
 
 wget -O data/langdata/Lao.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Lao.unicharset'
---2026-11-28 06:12:46--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Lao.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:13--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Lao.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Lao.unicharset [following]
---2026-11-28 06:12:47--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Lao.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.110.133, 185.199.109.133, 185.199.111.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.110.133|:443... connected.
+--2026-12-22 20:33:14--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Lao.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.110.133, 185.199.111.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 97642 (95K) [text/plain]
 Saving to: 'data/langdata/Lao.unicharset'
 
-     0K .......... .......... .......... .......... .......... 52% 9.25M 0s
-    50K .......... .......... .......... .......... .....     100% 55.9M=0.006s
+     0K .......... .......... .......... .......... .......... 52% 9.31M 0s
+    50K .......... .......... .......... .......... .....     100% 55.5M=0.006s
 
-2026-11-28 06:12:47 (15.3 MB/s) - 'data/langdata/Lao.unicharset' saved [97642/97642]
+2026-12-22 20:33:14 (15.4 MB/s) - 'data/langdata/Lao.unicharset' saved [97642/97642]
 
 wget -O data/langdata/Latin.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Latin.unicharset'
---2026-11-28 06:12:47--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Latin.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:14--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Latin.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Latin.unicharset [following]
---2026-11-28 06:12:47--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Latin.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.109.133, 185.199.110.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
+--2026-12-22 20:33:14--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Latin.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.111.133, 185.199.110.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 267393 (261K) [text/plain]
 Saving to: 'data/langdata/Latin.unicharset'
 
-     0K .......... .......... .......... .......... .......... 19% 10.1M 0s
-    50K .......... .......... .......... .......... .......... 38% 28.2M 0s
-   100K .......... .......... .......... .......... .......... 57% 12.2M 0s
-   150K .......... .......... .......... .......... .......... 76% 52.9M 0s
-   200K .......... .......... .......... .......... .......... 95% 82.6M 0s
-   250K .......... .                                          100%  243M=0.01s
+     0K .......... .......... .......... .......... .......... 19% 9.46M 0s
+    50K .......... .......... .......... .......... .......... 38% 29.3M 0s
+   100K .......... .......... .......... .......... .......... 57% 13.7M 0s
+   150K .......... .......... .......... .......... .......... 76% 46.7M 0s
+   200K .......... .......... .......... .......... .......... 95% 63.7M 0s
+   250K .......... .                                          100%  242M=0.01s
 
-2026-11-28 06:12:47 (21.0 MB/s) - 'data/langdata/Latin.unicharset' saved [267393/267393]
+2026-12-22 20:33:14 (20.8 MB/s) - 'data/langdata/Latin.unicharset' saved [267393/267393]
 
 wget -O data/langdata/Malayalam.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Malayalam.unicharset'
---2026-11-28 06:12:47--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Malayalam.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:14--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Malayalam.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Malayalam.unicharset [following]
---2026-11-28 06:12:47--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Malayalam.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.109.133, 185.199.110.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
+--2026-12-22 20:33:14--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Malayalam.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.111.133, 185.199.110.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 83401 (81K) [text/plain]
 Saving to: 'data/langdata/Malayalam.unicharset'
 
-     0K .......... .......... .......... .......... .......... 61% 8.20M 0s
-    50K .......... .......... .......... .                    100%  326M=0.006s
+     0K .......... .......... .......... .......... .......... 61% 8.87M 0s
+    50K .......... .......... .......... .                    100% 33.2M=0.006s
 
-2026-11-28 06:12:47 (13.1 MB/s) - 'data/langdata/Malayalam.unicharset' saved [83401/83401]
+2026-12-22 20:33:14 (12.4 MB/s) - 'data/langdata/Malayalam.unicharset' saved [83401/83401]
 
 wget -O data/langdata/Myanmar.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Myanmar.unicharset'
---2026-11-28 06:12:47--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Myanmar.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:14--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Myanmar.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Myanmar.unicharset [following]
---2026-11-28 06:12:47--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Myanmar.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.110.133, 185.199.111.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
+--2026-12-22 20:33:15--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Myanmar.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.110.133, 185.199.111.133, 185.199.108.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.110.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 15980 (16K) [text/plain]
 Saving to: 'data/langdata/Myanmar.unicharset'
 
-     0K .......... .....                                      100% 21.9M=0.001s
+     0K .......... .....                                      100% 25.1M=0.001s
 
-2026-11-28 06:12:48 (21.9 MB/s) - 'data/langdata/Myanmar.unicharset' saved [15980/15980]
+2026-12-22 20:33:15 (25.1 MB/s) - 'data/langdata/Myanmar.unicharset' saved [15980/15980]
 
 wget -O data/langdata/Ogham.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Ogham.unicharset'
---2026-11-28 06:12:48--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Ogham.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:15--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Ogham.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Ogham.unicharset [following]
---2026-11-28 06:12:48--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Ogham.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.110.133, 185.199.109.133, ...
+--2026-12-22 20:33:15--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Ogham.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.108.133, 185.199.110.133, ...
 Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 16239 (16K) [text/plain]
 Saving to: 'data/langdata/Ogham.unicharset'
 
-     0K .......... .....                                      100% 22.9M=0.001s
+     0K .......... .....                                      100% 74.1M=0s
 
-2026-11-28 06:12:48 (22.9 MB/s) - 'data/langdata/Ogham.unicharset' saved [16239/16239]
+2026-12-22 20:33:15 (74.1 MB/s) - 'data/langdata/Ogham.unicharset' saved [16239/16239]
 
 wget -O data/langdata/Oriya.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Oriya.unicharset'
---2026-11-28 06:12:48--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Oriya.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:15--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Oriya.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Oriya.unicharset [following]
---2026-11-28 06:12:48--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Oriya.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.111.133, 185.199.110.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
+--2026-12-22 20:33:15--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Oriya.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.109.133, 185.199.110.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 6773 (6.6K) [text/plain]
 Saving to: 'data/langdata/Oriya.unicharset'
 
-     0K ......                                                100% 73.6M=0s
+     0K ......                                                100% 86.7M=0s
 
-2026-11-28 06:12:48 (73.6 MB/s) - 'data/langdata/Oriya.unicharset' saved [6773/6773]
+2026-12-22 20:33:16 (86.7 MB/s) - 'data/langdata/Oriya.unicharset' saved [6773/6773]
 
 wget -O data/langdata/Runic.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Runic.unicharset'
---2026-11-28 06:12:48--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Runic.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:16--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Runic.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Runic.unicharset [following]
---2026-11-28 06:12:48--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Runic.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.111.133, 185.199.108.133, ...
+--2026-12-22 20:33:16--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Runic.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.110.133, 185.199.108.133, ...
 Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 65864 (64K) [text/plain]
 Saving to: 'data/langdata/Runic.unicharset'
 
-     0K .......... .......... .......... .......... .......... 77% 8.75M 0s
-    50K .......... ....                                       100%  270M=0.006s
+     0K .......... .......... .......... .......... .......... 77% 7.50M 0s
+    50K .......... ....                                       100%  295M=0.007s
 
-2026-11-28 06:12:48 (11.2 MB/s) - 'data/langdata/Runic.unicharset' saved [65864/65864]
+2026-12-22 20:33:16 (9.58 MB/s) - 'data/langdata/Runic.unicharset' saved [65864/65864]
 
 wget -O data/langdata/Sinhala.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Sinhala.unicharset'
---2026-11-28 06:12:48--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Sinhala.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:16--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Sinhala.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Sinhala.unicharset [following]
---2026-11-28 06:12:49--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Sinhala.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.110.133, 185.199.108.133, ...
+--2026-12-22 20:33:16--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Sinhala.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.110.133, 185.199.111.133, ...
 Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 5843 (5.7K) [text/plain]
 Saving to: 'data/langdata/Sinhala.unicharset'
 
-     0K .....                                                 100% 68.4M=0s
+     0K .....                                                 100% 84.1M=0s
 
-2026-11-28 06:12:49 (68.4 MB/s) - 'data/langdata/Sinhala.unicharset' saved [5843/5843]
+2026-12-22 20:33:16 (84.1 MB/s) - 'data/langdata/Sinhala.unicharset' saved [5843/5843]
 
 wget -O data/langdata/Syriac.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Syriac.unicharset'
---2026-11-28 06:12:49--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Syriac.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:16--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Syriac.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Syriac.unicharset [following]
---2026-11-28 06:12:49--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Syriac.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.109.133, 185.199.111.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
+--2026-12-22 20:33:17--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Syriac.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.110.133, 185.199.108.133, 185.199.111.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.110.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 43526 (43K) [text/plain]
 Saving to: 'data/langdata/Syriac.unicharset'
 
-     0K .......... .......... .......... .......... ..        100% 8.25M=0.005s
+     0K .......... .......... .......... .......... ..        100% 8.30M=0.005s
 
-2026-11-28 06:12:49 (8.25 MB/s) - 'data/langdata/Syriac.unicharset' saved [43526/43526]
+2026-12-22 20:33:17 (8.30 MB/s) - 'data/langdata/Syriac.unicharset' saved [43526/43526]
 
 wget -O data/langdata/Tamil.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Tamil.unicharset'
---2026-11-28 06:12:49--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Tamil.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:17--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Tamil.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Tamil.unicharset [following]
---2026-11-28 06:12:49--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Tamil.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.111.133, 185.199.110.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
+--2026-12-22 20:33:17--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Tamil.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.108.133, 185.199.110.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 85016 (83K) [text/plain]
 Saving to: 'data/langdata/Tamil.unicharset'
 
-     0K .......... .......... .......... .......... .......... 60% 8.40M 0s
-    50K .......... .......... .......... ...                  100%  100M=0.006s
+     0K .......... .......... .......... .......... .......... 60% 6.35M 0s
+    50K .......... .......... .......... ...                  100% 32.0M=0.009s
 
-2026-11-28 06:12:49 (13.2 MB/s) - 'data/langdata/Tamil.unicharset' saved [85016/85016]
+2026-12-22 20:33:17 (9.32 MB/s) - 'data/langdata/Tamil.unicharset' saved [85016/85016]
 
 wget -O data/langdata/Telugu.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Telugu.unicharset'
---2026-11-28 06:12:49--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Telugu.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:17--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Telugu.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Telugu.unicharset [following]
---2026-11-28 06:12:50--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Telugu.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.109.133, 185.199.111.133, 185.199.110.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.109.133|:443... connected.
+--2026-12-22 20:33:17--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Telugu.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.110.133, 185.199.109.133, ...
+Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 10168 (9.9K) [text/plain]
 Saving to: 'data/langdata/Telugu.unicharset'
 
-     0K .........                                             100% 72.0M=0s
+     0K .........                                             100%  105M=0s
 
-2026-11-28 06:12:50 (72.0 MB/s) - 'data/langdata/Telugu.unicharset' saved [10168/10168]
+2026-12-22 20:33:18 (105 MB/s) - 'data/langdata/Telugu.unicharset' saved [10168/10168]
 
 wget -O data/langdata/Thai.unicharset 'https://github.com/tesseract-ocr/langdata_lstm/raw/main/Thai.unicharset'
---2026-11-28 06:12:50--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Thai.unicharset
-Resolving github.com (github.com)... 48.202.91.176
-Connecting to github.com (github.com)|48.202.91.176|:443... connected.
+--2026-12-22 20:33:18--  https://github.com/tesseract-ocr/langdata_lstm/raw/main/Thai.unicharset
+Resolving github.com (github.com)... 48.200.82.112
+Connecting to github.com (github.com)|48.200.82.112|:443... connected.
 HTTP request sent, awaiting response... 302 Found
 Location: https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Thai.unicharset [following]
---2026-11-28 06:12:50--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Thai.unicharset
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.110.133, 185.199.109.133, ...
+--2026-12-22 20:33:18--  https://raw.githubusercontent.com/tesseract-ocr/langdata_lstm/main/Thai.unicharset
+Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.111.133, 185.199.109.133, 185.199.110.133, ...
 Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.111.133|:443... connected.
 HTTP request sent, awaiting response... 200 OK
 Length: 92607 (90K) [text/plain]
 Saving to: 'data/langdata/Thai.unicharset'
 
-     0K .......... .......... .......... .......... .......... 55% 8.42M 0s
-    50K .......... .......... .......... ..........           100% 47.0M=0.007s
+     0K .......... .......... .......... .......... .......... 55% 8.86M 0s
+    50K .......... .......... .......... ..........           100% 31.4M=0.007s
 
-2026-11-28 06:12:50 (13.3 MB/s) - 'data/langdata/Thai.unicharset' saved [92607/92607]
+2026-12-22 20:33:18 (13.0 MB/s) - 'data/langdata/Thai.unicharset' saved [92607/92607]
 
