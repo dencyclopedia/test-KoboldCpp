@@ -1,5 +1,5 @@
-captured 2026-11-28T05:16:54Z on Microsoft Windows Server 2025 Datacenter build 26100
-CPU: AMD EPYC 7763 64-Core Processor                 cores: 4
+captured 2026-12-22T20:28:50Z on Microsoft Windows Server 2025 Datacenter build 26100
+CPU: INTEL(R) XEON(R) PLATINUM 8573C cores: 4
 
 ### before install (new cmd process, PATH re-read from registry Machine+User)
 > where tesseract
@@ -16,12 +16,12 @@ Creating shim...
 Adding ~\scoop\shims to your path.
 Scoop was installed successfully!
 Type 'scoop help' for instructions.
-[exit 0, 21.8 s]
+[exit 0, 25.3 s]
 
 ### scoop version
 PS> scoop --version
-bc3400b33b winflexbison: Update to version 2.5.26
-[exit 0, 0.2 s]
+46b05fe5ac sq: Update to version 0.58.2
+[exit 0, 0.3 s]
 
 ### scoop search
 PS> scoop search tesseract
@@ -29,19 +29,19 @@ PS> scoop search tesseract
 Name                Version        Source Binaries
 ----                -------        ------ --------
 tesseract-languages 4.1.0          main   
-tesseract           5.5.3.20260724 main
-[exit 0, 0.4 s]
+tesseract           5.5.6.20261219 main
+[exit 0, 0.3 s]
 
 ### scoop info
 PS> scoop info tesseract
 
 Name        : tesseract
 Description : Open Source OCR Engine
-Version     : 5.5.3.20260724
+Version     : 5.5.6.20261219
 Source      : main
 Website     : https://tesseract-ocr.github.io
 License     : Apache-2.0
-Updated at  : 7/24/2026 8:47:25 PM
+Updated at  : 12/19/2026 8:23:53 PM
 Updated by  : github-actions[bot]
 Binaries    : ambiguous_words.exe | classifier_tester.exe | cntraining.exe | combine_lang_model.exe | combine_tessdata.exe | dawg2wordlist.exe | lstmeval.exe | lstmtraining.exe | merge_unicharsets.exe | mftraining.exe | set_unicharset_properties.exe | shapeclustering.exe | tesseract.exe | text2image.exe | unicharset_extractor.exe | wordlist2dawg.exe
 Environment : SCROLLVIEW_PATH = $persist_dir\tessdata
@@ -49,7 +49,7 @@ Environment : SCROLLVIEW_PATH = $persist_dir\tessdata
 Suggestions : tesseract-languages
 Notes       : Recognition data files can be installed via "scoop install tesseract-languages"
               or downloaded manually from https://github.com/tesseract-ocr/tessdata_fast
-[exit 0, 2 s]
+[exit 0, 0.6 s]
 
 ### scoop install
 PS> scoop install tesseract
@@ -67,7 +67,7 @@ reg import "C:\Users\runneradmin\scoop\apps\7zip\current\install-context.reg"
 If an error occurs while attempting to delete files during uninstallation, run the following command and then retry:
 Stop-Process -Name 'explorer'
 -----
-Installing 'tesseract' (5.5.3.20260724) [64bit] from 'main' bucket
+Installing 'tesseract' (5.5.6.20261219) [64bit] from 'main' bucket
 Creating shim for 'ambiguous_words'.
 Creating shim for 'classifier_tester'.
 Creating shim for 'cntraining'.
@@ -91,32 +91,32 @@ Notes
 Recognition data files can be installed via "scoop install tesseract-languages"
 or downloaded manually from https://github.com/tesseract-ocr/tessdata_fast
 -----
-[exit 0, 8.1 s]
+[exit 0, 8.2 s]
 
 ### scoop info after
 PS> scoop info tesseract
 
 Name        : tesseract
 Description : Open Source OCR Engine
-Version     : 5.5.3.20260724
+Version     : 5.5.6.20261219
 Source      : main
 Website     : https://tesseract-ocr.github.io
 License     : Apache-2.0
-Updated at  : 7/24/2026 8:47:25 PM
+Updated at  : 12/19/2026 8:23:53 PM
 Updated by  : github-actions[bot]
-Installed   : 5.5.3.20260724
+Installed   : 5.5.6.20261219
 Binaries    : ambiguous_words.exe | classifier_tester.exe | cntraining.exe | combine_lang_model.exe | combine_tessdata.exe | dawg2wordlist.exe | lstmeval.exe | lstmtraining.exe | merge_unicharsets.exe | mftraining.exe | set_unicharset_properties.exe | shapeclustering.exe | tesseract.exe | text2image.exe | unicharset_extractor.exe | wordlist2dawg.exe
 Environment : SCROLLVIEW_PATH = $persist_dir\tessdata
               TESSDATA_PREFIX = $persist_dir\tessdata
 Suggestions : tesseract-languages
 Notes       : Recognition data files can be installed via "scoop install tesseract-languages"
               or downloaded manually from https://github.com/tesseract-ocr/tessdata_fast
-[exit 0, 1.7 s]
+[exit 0, 0.2 s]
 
 ### list-langs right after install
 PS> tesseract --list-langs
 List of available languages in "C:\Users\runneradmin\scoop\persist\tesseract\tessdata/" (0):
-[exit 0, 0.2 s]
+[exit 0, 0.3 s]
 
 ### OCR right after install (no language data yet)
 PS> tesseract samples\receipt.png -
@@ -142,7 +142,7 @@ Updated by   : z-Fng
 Environment  : TESSDATA_PREFIX = <root>
 Notes        : This packages has overwritten the 'TESSDATA_PREFIX' environment variable with "<root>".
                After updating "tesseract" please run "scoop reset tesseract-languages" to update the environment variable!
-[exit 0, 1.2 s]
+[exit 0, 1.5 s]
 
 ### scoop install tesseract-languages
 PS> scoop install tesseract-languages
@@ -154,25 +154,29 @@ This packages has overwritten the 'TESSDATA_PREFIX' environment variable with
 "C:\Users\runneradmin\scoop\apps\tesseract-languages\current".
 After updating "tesseract" please run "scoop reset tesseract-languages" to update the environment variable!
 -----
-[exit 0, 52.8 s]
+[exit 0, 57.6 s]
 
 ### list-langs count after tesseract-languages
 PS> (tesseract --list-langs | Select-Object -Skip 1 | Measure-Object).Count
 162
 [exit 0, 0 s]
-(C:\Users\runneradmin\scoop\apps\tesseract\current is a Junction -> C:\Users\runneradmin\scoop\apps\tesseract\5.5.3.20260724)
+(C:\Users\runneradmin\scoop\apps\tesseract\current is a Junction -> C:\Users\runneradmin\scoop\apps\tesseract\5.5.6.20261219)
 
 ### --version (full path)
 PS> & $exe.FullName --version
-tesseract v5.5.3.20260724
+tesseract v5.5.6.20261219
  leptonica-1.87.0
-  libgif 5.2.2 : libjpeg 8d (libjpeg-turbo 3.1.3) : libpng 1.6.58 : libtiff 4.7.2 : zlib 1.3.1 : libwebp 1.6.0 : libopenjp2 2.5.4
+  libgif 6.1.3 : libjpeg 8d (libjpeg-turbo 3.2.0) : libpng 1.6.59 : libtiff 4.7.2 : zlib 1.3.2 : libwebp 1.6.0 : libopenjp2 2.5.4
+ Found AVX512BW
+ Found AVX512F
+ Found AVX512VL
+ Found AVX512VNNI
  Found AVX2
  Found AVX
  Found FMA
  Found SSE4.1
- Found libarchive 3.8.8 zlib/1.3.2 liblzma/5.8.3 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 expat/expat_2.8.2 cng/1.0 libb2/system
- Found libcurl/8.21.0 Schannel zlib/1.3.2 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.5 libssh2/1.11.1 WinLDAP
+ Found libarchive 3.8.11 zlib/1.4 liblzma/5.8.5 bz2lib/1.0.8 liblz4/1.11.1 libzstd/1.6.0 xmllite/system cng/1.0 libb2/system
+ Found libcurl/8.24.0 Schannel zlib/1.4 brotli/1.2.1 zstd/1.6.0 libidn2/2.3.8 libpsl/0.23.3 libssh2/1.11.1 WinLDAP
 [exit 0, 0 s]
 
 ### --list-langs (full path)
@@ -344,6 +348,7 @@ yor
 
 ### OCR receipt (full path)
 PS> & $exe.FullName samples\receipt.png -
+Estimating resolution as 246
 CORNER MARKET
 12 Harbour Street
 
@@ -359,38 +364,41 @@ TOTAL 20.29
 
 CARD ****4821 APPROVED
 Thank you for shopping!
-Estimating resolution as 246
-[exit 0, 0.3 s]
+[exit 0, 0.2 s]
 PATH entries added by the install: C:\Users\runneradmin\scoop\shims
 
 ### after install (new cmd process, PATH re-read from registry Machine+User)
 > where tesseract
 C:\Users\runneradmin\scoop\shims\tesseract.exe
 > tesseract --version
-tesseract v5.5.3.20260724
+tesseract v5.5.6.20261219
  leptonica-1.87.0
-  libgif 5.2.2 : libjpeg 8d (libjpeg-turbo 3.1.3) : libpng 1.6.58 : libtiff 4.7.2 : zlib 1.3.1 : libwebp 1.6.0 : libopenjp2 2.5.4
+  libgif 6.1.3 : libjpeg 8d (libjpeg-turbo 3.2.0) : libpng 1.6.59 : libtiff 4.7.2 : zlib 1.3.2 : libwebp 1.6.0 : libopenjp2 2.5.4
+ Found AVX512BW
+ Found AVX512F
+ Found AVX512VL
+ Found AVX512VNNI
  Found AVX2
  Found AVX
  Found FMA
  Found SSE4.1
- Found libarchive 3.8.8 zlib/1.3.2 liblzma/5.8.3 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 expat/expat_2.8.2 cng/1.0 libb2/system
- Found libcurl/8.21.0 Schannel zlib/1.3.2 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.5 libssh2/1.11.1 WinLDAP
+ Found libarchive 3.8.11 zlib/1.4 liblzma/5.8.5 bz2lib/1.0.8 liblz4/1.11.1 libzstd/1.6.0 xmllite/system cng/1.0 libb2/system
+ Found libcurl/8.24.0 Schannel zlib/1.4 brotli/1.2.1 zstd/1.6.0 libidn2/2.3.8 libpsl/0.23.3 libssh2/1.11.1 WinLDAP
 {
   "pm": "scoop",
-  "scoop_setup_seconds": 21.8,
-  "install_seconds": 8.1,
+  "scoop_setup_seconds": 25.3,
+  "install_seconds": 8.2,
   "install_exit": 0,
-  "languages_install_seconds": 52.8,
+  "languages_install_seconds": 57.6,
   "languages_bytes": 700369770.0,
   "install_dir": "C:\\Users\\runneradmin\\scoop\\apps\\tesseract\\current",
-  "installed_bytes": 101270026.0,
+  "installed_bytes": 75652207.0,
   "traineddata": [],
-  "free_space_delta_bytes": 1320001536,
+  "free_space_delta_bytes": 1292345344,
   "path_entries_added": [
     "C:\\Users\\runneradmin\\scoop\\shims"
   ],
   "registry_path_has_tesseract_dir": false
 }
-[05:18:37 UTC +    2.0s] console windows-scoop-fresh-console: finished=True launcher=explorer
-[05:18:41 UTC +    6.2s] screenshot windows-scoop-fresh-console-desktop.png, windows-scoop-fresh-console.png
+[20:30:36 UTC +    2.0s] console windows-scoop-fresh-console: finished=True launcher=explorer
+[20:30:41 UTC +    6.2s] screenshot windows-scoop-fresh-console-desktop.png, windows-scoop-fresh-console.png

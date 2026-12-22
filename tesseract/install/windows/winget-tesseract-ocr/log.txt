@@ -1,5 +1,5 @@
-captured 2026-11-28T05:16:47Z on Microsoft Windows Server 2025 Datacenter build 26100
-CPU: AMD EPYC 7763 64-Core Processor                 cores: 4
+captured 2026-12-22T20:29:01Z on Microsoft Windows Server 2025 Datacenter build 26100
+CPU: AMD EPYC 9V45 96-Core Processor                 cores: 4
 
 ### before install (new cmd process, PATH re-read from registry Machine+User)
 > where tesseract
@@ -12,7 +12,7 @@ winget package id: tesseract-ocr.tesseract
 ### winget version
 PS> winget --version
 v1.11.510
-[exit 0, 0.6 s]
+[exit 0, 0.5 s]
 
 ### winget search
 PS> winget search tesseract --accept-source-agreements --disable-interactivity
@@ -20,19 +20,20 @@ PS> winget search tesseract --accept-source-agreements --disable-interactivity
    - 
                                                                                                                         
 
-  ███████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  1024 KB / 3.90 MB
-  ███████████████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  2.00 MB / 3.90 MB
-  ███████████████████████▒▒▒▒▒▒▒  3.00 MB / 3.90 MB
-  ██████████████████████████████  3.90 MB / 3.90 MB
+  ███████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  1024 KB / 4.10 MB
+  ██████████████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  2.00 MB / 4.10 MB
+  █████████████████████▒▒▒▒▒▒▒▒▒  3.00 MB / 4.10 MB
+  █████████████████████████████▒  4.00 MB / 4.10 MB
+  ██████████████████████████████  4.10 MB / 4.10 MB
                                                                                                                         
 
   ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  0%
   ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  0%
   ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  1%
-  ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  2%
-  ███████████████████▒▒▒▒▒▒▒▒▒▒▒  66%
-  ██████████████████████▒▒▒▒▒▒▒▒  76%
-  █████████████████████████▒▒▒▒▒  84%
+  ████████████████████▒▒▒▒▒▒▒▒▒▒  67%
+  ██████████████████████▒▒▒▒▒▒▒▒  75%
+  ███████████████████████▒▒▒▒▒▒▒  77%
+  █████████████████████████▒▒▒▒▒  85%
   ███████████████████████████▒▒▒  93%
   ███████████████████████████▒▒▒  93%
   ██████████████████████████████  100%
@@ -44,14 +45,16 @@ The source requires the current machine's 2-letter geographic region to be sent 
 Name                                   Id                            Version        Match              Source
 --------------------------------------------------------------------------------------------------------------
 Tesseract (Matrix)                     9NZ8V8TCNVJW                  Unknown                           msstore
-Tesseract VR                           9N2Q3RN2DWH7                  Unknown                           msstore
 Tesseract                              Tesseract.Tesseract.Stable    2014.05.12                        winget
-Tesseract-OCR - open source OCR engine tesseract-ocr.tesseract       5.5.3          Moniker: tesseract winget
+Tesseract-OCR - open source OCR engine tesseract-ocr.tesseract       5.5.6          Moniker: tesseract winget
 Tesseract-OCR - open source OCR engine UB-Mannheim.TesseractOCR      5.4.0.20240606 Moniker: tesseract winget
 NormCap                                dynobo.NormCap                0.6.0          Tag: tesseract     winget
 gImageReader                           SandroMani.gImageReader       3.4.5          Tag: tesseract     winget
+CK OCRmyPDF                            epatels.CKOCRmyPDF            1.0.18         Tag: tesseract     winget
+MenuOCR                                Hassaankh10.MenuOCR           1.2.0          Tag: tesseract     winget
 UWP → MM MIDI Adapter                  TesseractCat.UWP-MIDI-Adapter 0.1.0                             winget
-[exit 0, 3.5 s]
+tesseract-crypt                        adyoi.tesseract-crypt         1.0.4                             winget
+[exit 0, 4.3 s]
 
 ### winget show
 PS> winget show --id $id -e --accept-source-agreements --disable-interactivity
@@ -59,7 +62,7 @@ PS> winget show --id $id -e --accept-source-agreements --disable-interactivity
    - 
                                                                                                                         
 Found Tesseract-OCR - open source OCR engine [tesseract-ocr.tesseract]
-Version: 5.5.3
+Version: 5.5.6
 Publisher: Tesseract-OCR community
 Publisher Url: https://github.com/tesseract-ocr
 Publisher Support Url: https://github.com/tesseract-ocr/tesseract/issues
@@ -71,50 +74,85 @@ License Url: https://github.com/tesseract-ocr/tesseract/blob/HEAD/LICENSE
 Copyright: Apache-2.0
 Release Notes:
   What's Changed
-  - Fix typos by @szepeviktor in #4497
-  - Fix missing closing tags in multi-page PAGE XML output by @stweil with @Copilot in #4506
-  - Fix Apple CMAKE_SYSTEM_PROCESSOR not set when crosscompiling by @ppavacic in #4503
-  - Remove outdated docker-compose.yml (Fixes #4492) by @Mohataseem89 in #4509
-  - docs: document memory ownership and lifecycle in C-API by @markbus-ai in #4511
-  - Add Portuguese language support and section descriptions (Windows installer) by @eduardomozart in #4516
-  - Update Slovak language string in tesseract.nsi by @eduardomozart in #4518
-  - fix(nsi): mask LANGID to 16-bit for reliable auto-detection by @eduardomozart in #4513
-  - Add GitHub Copilot instructions by @stweil with @Copilot in #4508
-  - Correct mutex call to prevent multiple instances by @eduardomozart in #4517
-  - Update versions of GitHub actions by @stweil in #4522
-  - Bump microsoft/setup-msbuild from 2 to 3 by @dependabot[bot] in #4533
-  - Use asciidoctor instead of asciidoc-py for manpage generation by @amitdo with @Copilot in #4534
-  - Bump actions/upload-artifact from 4 to 7 by @dependabot[bot] in #4545
-  - autotools: Fix linker warning on macOS by @stweil in #4559
-  - Fix compiler warning on macOS by @stweil in #4558
-  - Cmake cleanup by @zdenop in #4562
-  - Remove SW_BUILD option from CMake and CI by @amitdo with @Copilot in #4566
-  - Modernize code by @stweil in #4561
-  - Remove some files by @stweil in #4569
-  - Modernize more code by @stweil in #4568
-  - Fix compiler warnings (-Wold-style-cast) by @stweil in #4571
-  - Fix some compiler warnings (-Wunused-parameter) by @stweil in #4570
-  - ci: Improve installer for windows by @stweil in #4572
-  - Fix several issues reported by Codacy (including real bugs) by @stweil in #4573
-  - Bump actions/checkout from 6 to 7 by @dependabot[bot] in #4574
-  - Fix crash when LSTM is missing in disabled-legacy build (#4448) by @gaurav0107 in #4563
-  - ci: Remove unused ilammy/setup-nasm by @stweil in #4575
-  - autotools: Simplify Makefile rules by @stweil in #4579
-  - Fix memory-safety issues in .traineddata deserialization by @stweil in #4581
-  - Handle send() failures in SVNetwork::Flush by @Ramya-9353 in #4576
-  - Small code improvements by @stweil in #4585
-  - doc: Add comprehensive PARAMETERS section to the tesseract man page by @stweil with @Copilot in #4526
-  - Fix integer overflow in LSTM Convolve and Reconfig deserialization by @stweil in #4588
+  This release fixes many crashes, memory errors, endless loops and long run times with crafted images, model files or parameter values. Most of them were found by a security scan and by OSS-Fuzz. All users should update.
+  The attached installer for Windows (64 bit) is not signed, so Windows may show a SmartScreen warning when it is started.
+  Other notable changes:
+  - The LSTM code is faster on ARM64 (NEON, SDOT, i8mm) and on x86_64 (SSE4.1, AVX2, AVX512-VNNI), for recognition and for training.
+  - The installer for Windows is built with llvm-mingw and MSYS2, supports /D=directory and /LANGUAGES=list, and writes the registry entries of a per-user installation to HKCU.
+  - The legacy engine no longer limits the seam search of a page by default.
+  - The source code includes a software bill of materials (sbom.spdx.json).
+  In addition, it provides some smaller updates and improvements:
+  - Fix the open CodeQL alerts by @stweil in #4734
+  - Fix compiler warnings and the bugs found with them by @stweil in #4735
+  - Fix three bugs found by OSS-Fuzz with fuzzer-raw-image by @stweil in #4740
+  - Fix signed integer overflow in fix2 by @stweil in #4743
+  - Build the Windows installer with llvm-mingw and MSYS2 by @stweil in #4746
+  - Fix typos in comments by @JayPokale in #4750
+  - Fix typos in variable names by @stweil in #4751
+  - Use "images" instead of "pixels" for variables and comments about Pix images by @stweil in #4765
+  - ci: Optionally sign the Windows binaries and installer with SignPath by @stweil in #4748
+  - Add Linux aarch64 CI for the NEON / SDOT / i8mm code by @zdenop in #4752
+  - Add aarch64 optimizations with NEON, SDOT and i8mm by @wuleiwuleiwulei in #4741
+  - Set the medians of leader partitions by @stweil in #4742
+  - Fix division by zero in TabVector::Evaluate by @stweil in #4753
+  - Fix build with leptonica 1.80 by @vjgroup in #4776
+  - Fix three bugs in TessBaseAPI (Init, AdaptToWordStr, SetImage) by @stweil in #4754
+  - Fix the projection for the detection of leaders by @stweil in #4744
+  - Fix null pointer dereference in ReadNormProtos by @stweil in #4745
+  - Fix PageIterator::GetImage for a rectangle which does not start at 0,0 by @thejesh23 in #4773
+  - Don't encode the line images for the recognition as PNG by @stweil in #4767
+  - Restore the parameters after a retry from a backup in memory by @stweil in #4759
+  - Fix file names for OSD zone files and a read beyond a variable by @stweil in #4756
+  - Fix memory leaks in baseapi_test when a model is missing by @stweil in #4779
+  - Bound three sources of long run times in the legacy engine by @stweil in #4760
+  - Lower the seam search and classification budgets of fuzzer-api by @stweil in #4785
+  - Let curl fail for HTTP errors and retry downloads in the Makefiles by @stweil in #4786
+  - training: reject a network specification with a layer which fails by @stweil in #4755
+  - hocr: use right and bottom coordinates for ocr_page bbox by @lingyicute in #4737
+  - Keep the table of maxima in Maxpool only for training by @stweil in #4761
+  - Make the SSE4.1 kernel for integer matrices faster by @stweil in #4790
+  - CI: Cache the files downloaded for the Windows installer by @stweil in #4793
+  - Build libtiff without JBIG for the installer for Windows by @stweil in #4794
+  - nsis: Write registry entries of a per-user installation to HKCU by @stweil in #4778
+  - nsis: Sort the additional languages of the installer by name by @stweil in #4799
+  - nsis: Support /D=directory and add /LANGUAGES=list for the installer by @stweil in #4797
+  - Fix output of tesserr after a change of debug_file by @stweil in #4796
+  - Fix CJK legacy-engine over-segmentation in Wordrec::ResetNGramSearch by @eskornd in #4784
+  - wordrec: do not limit the seam search of a page by default by @stweil in #4804
+  - api: reload in Init when only the first of the previous languages is requested by @SajjadPSavoji in #4780
+  - Fix linking for Windows ARM64 with MSVC by @PohpeDJH in #4805
+  - Don't run Flawfinder and Opengrep for the unit tests on Codacy by @stweil in #4813
+  - Add each partition only once to the grid of overlapping partitions by @stweil in #4762
+  - Find the row of a connected component with a grid in ShiroRekhaSplitter by @stweil in #4763
+  - Append the data in TFile::FWrite in one step by @stweil in #4768
+  - lstm: update the weights for Adam with AVX2 or NEON by @stweil in #4769
+  - lstm: split the int8 matrix product for x86 with AVX512-VNNI by @stweil in #4770
+  - lstm: faster Convolve and Maxpool for recognition and training by @stweil in #4771
+  - Don't let rejected blobs split the lines for the LSTM recognizer by @stweil in #4772
+  - Make the orientation of a column reliable with automatic columns by @stweil in #4791
+  - Reduce scope of local variables (reported by Codacy) by @stweil in #4817
+  - Keep the font tables of the model when reading adapted templates by @stweil in #4758
+  - Don't take faintly printed text for an image in the layout analysis by @stweil in #4782
+  - nsis: Fix the default language selection of the installer for Windows by @stweil in #4798
+  - Apply the parameter dotproduct before the model is loaded by @stweil in #4792
+  - Keep the boxes of a tab vector sorted by their bottom in ExtendToBox by @stweil in #4764
+  - Reject training checkpoints with wrong array sizes by @stweil in #4815
+  - Reject invalid files with pre-adapted templates by @stweil in #4814
+  - Fix crash in Classify::AmbigClassifier by @stweil in #4819
+  - Keep the detected SIMD code when several models are loaded by @stweil in #4818
+  - cmake: don't use undefined Ninja job pools with one processor by @stweil in #4816
+  - Add software bills of materials (SBOM) for the source code and the installer for Windows by @stweil in #4795
   New Contributors
-  - @szepeviktor made their first contribution in #4497
-  - @ppavacic made their first contribution in #4503
-  - @Mohataseem89 made their first contribution in #4509
-  - @markbus-ai made their first contribution in #4511
-  - @eduardomozart made their first contribution in #4516
-  - @gaurav0107 made their first contribution in #4563
-  - @Ramya-9353 made their first contribution in #4576
-  Full Changelog: https://github.com/tesseract-ocr/tesseract/compare/5.5.2...5.5.3
-Release Notes Url: https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.3
+  - @JayPokale made their first contribution in #4750
+  - @wuleiwuleiwulei made their first contribution in #4741
+  - @vjgroup made their first contribution in #4776
+  - @thejesh23 made their first contribution in #4773
+  - @lingyicute made their first contribution in #4737
+  - @eskornd made their first contribution in #4784
+  - @SajjadPSavoji made their first contribution in #4780
+  - @PohpeDJH made their first contribution in #4805
+  Full Changelog: 5.5.5...5.5.6
+Release Notes Url: https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6
 Tags:
   hacktoberfest
   lstm
@@ -126,11 +164,11 @@ Tags:
 Installer:
   Installer Type: nullsoft
   Installer Locale: en-US
-  Installer Url: https://github.com/tesseract-ocr/tesseract/releases/download/5.5.3/tesseract-ocr-w64-setup-5.5.3.20260724.exe
-  Installer SHA256: bee9e3434bd94fd65387d9be28cd467a41f61b1275383b55b0f59a1331270ae4
-  Release Date: 2026-07-24
+  Installer Url: https://github.com/tesseract-ocr/tesseract/releases/download/5.5.6/tesseract-ocr-w64-setup-5.5.6.20261219.exe
+  Installer SHA256: 094084a2c183be3b2d834ae5e15a942ebb85695ea164b1364e50d650c931d7e8
+  Release Date: 2026-12-19
   Offline Distribution Supported: true
-[exit 0, 1.7 s]
+[exit 0, 0.6 s]
 
 ### winget show versions
 PS> winget show --id $id -e --versions --disable-interactivity
@@ -140,6 +178,7 @@ PS> winget show --id $id -e --versions --disable-interactivity
 Found Tesseract-OCR - open source OCR engine [tesseract-ocr.tesseract]
 Version
 --------------
+5.5.6
 5.5.3
 5.5.0.20241111
 [exit 0, 0.5 s]
@@ -152,19 +191,19 @@ PS> winget install --id $id -e --silent --accept-package-agreements --accept-sou
 
    - 
                                                                                                                         
-Found Tesseract-OCR - open source OCR engine [tesseract-ocr.tesseract] Version 5.5.3
+Found Tesseract-OCR - open source OCR engine [tesseract-ocr.tesseract] Version 5.5.6
 This application is licensed to you by its owner.
 Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
-Downloading https://github.com/tesseract-ocr/tesseract/releases/download/5.5.3/tesseract-ocr-w64-setup-5.5.3.20260724.exe
+Downloading https://github.com/tesseract-ocr/tesseract/releases/download/5.5.6/tesseract-ocr-w64-setup-5.5.6.20261219.exe
 
    - 
    \ 
    | 
    / 
-   - 
                                                                                                                         
 
-  ██████████████████████████████  25.3 MB / 25.3 MB
+  █████████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  6.00 MB / 19.5 MB
+  ██████████████████████████████  19.5 MB / 19.5 MB
 Successfully verified installer hash
 Starting package install...
 
@@ -187,41 +226,35 @@ Starting package install...
    - 
    \ 
    | 
-   / 
-   - 
-   \ 
-   | 
-   / 
-   - 
-   \ 
                                                                                                                         
 Successfully installed
-[exit 0, 9.8 s]
+[exit 0, 7.5 s]
 
 ### winget list
 PS> winget list --id $id -e --disable-interactivity
 
    - 
                                                                                                                         
-
-   - 
-                                                                                                                        
 Name                                   Id                      Version Source
 ------------------------------------------------------------------------------
-Tesseract-OCR - open source OCR engine tesseract-ocr.tesseract 5.5.3   winget
-[exit 0, 0.9 s]
+Tesseract-OCR - open source OCR engine tesseract-ocr.tesseract 5.5.6   winget
+[exit 0, 0.8 s]
 
 ### --version (full path)
 PS> & $exe.FullName --version
-tesseract v5.5.3.20260724
+tesseract v5.5.6.20261219
  leptonica-1.87.0
-  libgif 5.2.2 : libjpeg 8d (libjpeg-turbo 3.1.3) : libpng 1.6.58 : libtiff 4.7.2 : zlib 1.3.1 : libwebp 1.6.0 : libopenjp2 2.5.4
+  libgif 6.1.3 : libjpeg 8d (libjpeg-turbo 3.2.0) : libpng 1.6.59 : libtiff 4.7.2 : zlib 1.3.2 : libwebp 1.6.0 : libopenjp2 2.5.4
+ Found AVX512BW
+ Found AVX512F
+ Found AVX512VL
+ Found AVX512VNNI
  Found AVX2
  Found AVX
  Found FMA
  Found SSE4.1
- Found libarchive 3.8.8 zlib/1.3.2 liblzma/5.8.3 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7 expat/expat_2.8.2 cng/1.0 libb2/system
- Found libcurl/8.21.0 Schannel zlib/1.3.2 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.5 libssh2/1.11.1 WinLDAP
+ Found libarchive 3.8.11 zlib/1.4 liblzma/5.8.5 bz2lib/1.0.8 liblz4/1.11.1 libzstd/1.6.0 xmllite/system cng/1.0 libb2/system
+ Found libcurl/8.24.0 Schannel zlib/1.4 brotli/1.2.1 zstd/1.6.0 libidn2/2.3.8 libpsl/0.23.3 libssh2/1.11.1 WinLDAP
 [exit 0, 0 s]
 
 ### --list-langs (full path)
@@ -233,6 +266,7 @@ osd
 
 ### OCR receipt (full path)
 PS> & $exe.FullName samples\receipt.png -
+Estimating resolution as 246
 CORNER MARKET
 12 Harbour Street
 
@@ -248,8 +282,7 @@ TOTAL 20.29
 
 CARD ****4821 APPROVED
 Thank you for shopping!
-Estimating resolution as 246
-[exit 0, 0.3 s]
+[exit 0, 0.1 s]
 PATH entries added by the install:
 
 ### after install (new cmd process, PATH re-read from registry Machine+User)
@@ -260,17 +293,17 @@ INFO: Could not find files for the given pattern(s).
 operable program or batch file.
 {
   "pm": "winget-tesseract-ocr",
-  "install_seconds": 9.8,
+  "install_seconds": 7.5,
   "install_exit": 0,
   "install_dir": "C:\\Program Files\\Tesseract-OCR",
-  "installed_bytes": 116376959.0,
+  "installed_bytes": 90759068.0,
   "traineddata": [
     "eng.traineddata",
     "osd.traineddata"
   ],
-  "free_space_delta_bytes": 163885056,
+  "free_space_delta_bytes": 79183872,
   "path_entries_added": [],
   "registry_path_has_tesseract_dir": false
 }
-[05:17:19 UTC +    2.0s] console windows-winget-tesseract-ocr-fresh-console: finished=True launcher=explorer
-[05:17:23 UTC +    6.2s] screenshot windows-winget-tesseract-ocr-fresh-console-desktop.png, windows-winget-tesseract-ocr-fresh-console.png
+[20:29:27 UTC +    2.1s] console windows-winget-tesseract-ocr-fresh-console: finished=True launcher=explorer
+[20:29:31 UTC +    6.2s] screenshot windows-winget-tesseract-ocr-fresh-console-desktop.png, windows-winget-tesseract-ocr-fresh-console.png

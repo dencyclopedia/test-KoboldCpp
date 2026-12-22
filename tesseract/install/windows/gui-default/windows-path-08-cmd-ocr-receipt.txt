@@ -1,5 +1,5 @@
-> tesseract "D:\a\test\test\samples\receipt.png" -
+> tesseract "D:\a\test-KoboldCpp\test-KoboldCpp\tesseract\samples\receipt.png" -
 (PATH re-read from registry)
-Error, cannot read input file "D:\a\test\test\samples\receipt.png": Invalid argument
+Error, cannot read input file "D:\a\test-KoboldCpp\test-KoboldCpp\tesseract\samples\receipt.png": Invalid argument
 Error during processing.
 [exit code 1]

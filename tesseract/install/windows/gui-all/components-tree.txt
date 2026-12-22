@@ -45,68 +45,68 @@ Additional script data (download)
 Additional language data (download)
   Math / equation detection module
   Afrikaans
+  Albanian
   Amharic
   Arabic
+  Armenian
   Assamese
   Azerbaijani
   Azerbaijani (Cyrillic)
+  Basque
   Belarusian
   Bengali
-  Tibetan
   Bosnian
   Breton
   Bulgarian
+  Burmese
   Catalan
   Cebuano
-  Czech
+  Central Khmer
+  Cherokee
   Chinese (Simplified)
   Chinese (Simplified vertical)
   Chinese (Traditional)
   Chinese (Traditional vertical)
-  Cherokee
   Corsican
-  Welsh
+  Croatian
+  Czech
   Danish
-  German
-  German Fraktur
   Divehi
+  Dutch; Flemish
   Dzongkha
-  Greek
   English - Middle (1100-1500)
   Esperanto
   Estonian
-  Basque
   Faroese
-  Persian
   Filipino
   Finnish
   French
   French - Middle (ca. 1400-1600)
   Frisian (Western)
   Gaelic (Scots)
-  Irish
   Galician
+  Georgian
+  Georgian (Old)
+  German
+  German Fraktur
+  Greek
   Greek, Ancient (-1453)
   Gujarati
   Haitian
   Hebrew
   Hindi
-  Croatian
   Hungarian
-  Armenian
-  Inuktitut
-  Indonesian
   Icelandic
+  Indonesian
+  Inuktitut
+  Irish
   Italian
   Italian (Old)
-  Javanese
   Japanese
   Japanese (vertical)
+  Javanese
   Kannada
-  Georgian
-  Georgian (Old)
   Kazakh
-  Central Khmer
   Kirghiz
   Korean
   Kurdish (Kurmanji)
@@ -115,20 +115,19 @@ Additional language data (download)
   Latvian
   Lithuanian
   Luxembourgish
-  Malayalam
-  Marathi
   Macedonian
-  Maltese
-  Mongolian
-  Maori
   Malay
-  Burmese
+  Malayalam
+  Maltese
+  Maori
+  Marathi
+  Mongolian
   Nepali
-  Dutch; Flemish
   Norwegian
   Occitan (post 1500)
   Oriya
   Panjabi / Punjabi
+  Persian
   Polish
   Portuguese
   Pushto / Pashto
@@ -136,24 +135,24 @@ Additional language data (download)
   Romanian
   Russian
   Sanskrit
+  Serbian
+  Serbian (Latin)
+  Sindhi
   Sinhala / Sinhalese
   Slovak
   Slovenian
-  Sindhi
   Spanish
   Spanish (Old)
-  Albanian
-  Serbian
-  Serbian (Latin)
   Sundanese
   Swahili
   Swedish
   Syriac
+  Tajik
   Tamil
   Tatar
   Telugu
-  Tajik
   Thai
+  Tibetan
   Tigrinya
   Tonga
   Turkish
@@ -163,5 +162,6 @@ Additional language data (download)
   Uzbek
   Uzbek (Cyrillic)
   Vietnamese
+  Welsh
   Yiddish
   Yoruba

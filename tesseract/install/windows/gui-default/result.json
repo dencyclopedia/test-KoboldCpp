@@ -1,15 +1,15 @@
 {
  "mode": "default",
- "installer": "tesseract-ocr-w64-setup-5.5.3.20260724.exe",
+ "installer": "tesseract-ocr-w64-setup-5.5.6.20261219.exe",
  "language_choices_count": 9,
- "space_required_default": "Space required: 96.9 MB",
+ "space_required_default": "Space required: 72.5 MB",
  "groups": {
   "Additional script data (download)": 37,
   "Additional language data (download)": 122
  },
- "space_required_selected": "Space required: 96.9 MB",
+ "space_required_selected": "Space required: 72.5 MB",
  "installing_seconds": 4.0,
- "wizard_total_seconds_incl_screenshots": 28.1,
+ "wizard_total_seconds_incl_screenshots": 28.5,
  "pages": [
   "Welcome to Tesseract-OCR Setup",
   "License Agreement",
@@ -22,11 +22,11 @@
   "Completing Tesseract-OCR Setup"
  ],
  "install_dir": "C:\\Program Files\\Tesseract-OCR",
- "installed_bytes": 116376959,
- "installed_files": 133,
+ "installed_bytes": 90759068,
+ "installed_files": 132,
  "traineddata_files": [
   "eng.traineddata",
   "osd.traineddata"
  ],
- "tessdata_bytes": 15109185
+ "tessdata_bytes": 15109113
 }

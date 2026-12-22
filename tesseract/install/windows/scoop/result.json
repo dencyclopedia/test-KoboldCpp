@@ -1,14 +1,14 @@
 {
   "pm": "scoop",
-  "scoop_setup_seconds": 21.8,
-  "install_seconds": 8.1,
+  "scoop_setup_seconds": 25.3,
+  "install_seconds": 8.2,
   "install_exit": 0,
-  "languages_install_seconds": 52.8,
+  "languages_install_seconds": 57.6,
   "languages_bytes": 700369770.0,
   "install_dir": "C:\\Users\\runneradmin\\scoop\\apps\\tesseract\\current",
-  "installed_bytes": 101270026.0,
+  "installed_bytes": 75652207.0,
   "traineddata": [],
-  "free_space_delta_bytes": 1320001536,
+  "free_space_delta_bytes": 1292345344,
   "path_entries_added": [
     "C:\\Users\\runneradmin\\scoop\\shims"
   ],
