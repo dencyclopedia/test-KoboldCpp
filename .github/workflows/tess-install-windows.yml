@@ -10,7 +10,7 @@ permissions:
   contents: write
 defaults:
   run:
-    working-directory: tesseract
+    working-directory: C:\ocr
     shell: pwsh
 jobs:
   gui:
@@ -24,6 +24,9 @@ jobs:
       CAP_OUT: ${{ github.workspace }}\tesseract\out\gui-${{ matrix.mode }}
     steps:
       - uses: actions/checkout@v4
+      - name: Copy to a neutral folder (its name shows in the screenshots)
+        working-directory: ${{ github.workspace }}
+        run: New-Item -ItemType Directory C:\ocr | Out-Null; Copy-Item -Recurse tesseract\install, tesseract\samples C:\ocr
       - name: Prepare
         run: |
           New-Item -ItemType Directory -Force $env:CAP_OUT | Out-Null
@@ -78,6 +81,9 @@ jobs:
       CAP_OUT: ${{ github.workspace }}\tesseract\out\${{ matrix.pm }}
     steps:
       - uses: actions/checkout@v4
+      - name: Copy to a neutral folder (its name shows in the screenshots)
+        working-directory: ${{ github.workspace }}
+        run: New-Item -ItemType Directory C:\ocr | Out-Null; Copy-Item -Recurse tesseract\install, tesseract\samples C:\ocr
       - name: Install with ${{ matrix.pm }}
         run: ./install/windows/scripts/pm.ps1 -pm ${{ matrix.pm }} -out $env:CAP_OUT
       - name: Fresh console screenshot
@@ -95,6 +101,9 @@ jobs:
       CAP_OUT: ${{ github.workspace }}\tesseract\out\wsl
     steps:
       - uses: actions/checkout@v4
+      - name: Copy to a neutral folder (its name shows in the screenshots)
+        working-directory: ${{ github.workspace }}
+        run: New-Item -ItemType Directory C:\ocr | Out-Null; Copy-Item -Recurse tesseract\install, tesseract\samples C:\ocr
       - name: WSL2 + apt install tesseract-ocr
         run: ./install/windows/scripts/wsl.ps1 -out $env:CAP_OUT
       - name: Console screenshot
@@ -105,8 +114,25 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: windows-wsl, path: tesseract/out/wsl }
+  upgrade:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    env:
+      CAP_OUT: ${{ github.workspace }}\tesseract\out\upgrade
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy to a neutral folder (its name shows in the screenshots)
+        working-directory: ${{ github.workspace }}
+        run: New-Item -ItemType Directory C:\ocr | Out-Null; Copy-Item -Recurse tesseract\install, tesseract\samples C:\ocr
+      - name: Upgrade 5.5.3 to 5.5.6, signatures and hashes
+        run: |
+          python -m pip install --quiet pillow
+          python install\windows\scripts\upgrade.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'windows-upgrade', path: 'tesseract/out/upgrade' }
   collect:
-    needs: [gui, pm, wsl]
+    needs: [gui, pm, wsl, upgrade]
     if: always()
     runs-on: ubuntu-24.04
     steps:
@@ -122,3 +148,4 @@ jobs:
           git commit -q -m "Windows install captures (run ${{ github.run_id }})" || exit 0
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep $((RANDOM%10+5)); done
         shell: bash
+        working-directory: tesseract

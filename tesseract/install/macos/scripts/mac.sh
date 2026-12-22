@@ -3,7 +3,9 @@
 # INSIDE Terminal.app (opened via .command files) so the screenshots are real; each also
 # tees its output to a .log next to the screenshot.  usage: mac.sh <outdir>
 set -u
-OUT=$(cd "$1" && pwd); REPO=$(pwd)
+OUT=$(cd "$1" && pwd)
+# the Terminal windows work in a neutral folder, so its short name shows in the prompt
+mkdir -p ~/ocr && cp -R samples ~/ocr/; REPO=~/ocr; cd "$REPO"
 LOG=$OUT/log.txt
 log() { echo "$*" | tee -a "$LOG"; }
 cat > "$OUT/meta.json" <<J
