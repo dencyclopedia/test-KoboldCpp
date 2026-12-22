@@ -5,6 +5,7 @@ Then Whisper tiny.en transcribes each voice's long sentence back, a crude check 
 Usage: tts_race.py <binary> <models dir> <outdir>"""
 import hashlib, io, json, os, re, signal, statistics, subprocess, sys, time, urllib.request, urllib.error, uuid, wave
 BIN, M, OUT = (os.path.abspath(a) for a in sys.argv[1:4])
+ONLY = sys.argv[4:]  # optional model names
 os.makedirs(OUT, exist_ok=True)
 WIN = os.name == 'nt'
 PORT = 5711
@@ -16,14 +17,18 @@ TEXT = {'short': 'Hello there.', 'medium': 'The quick brown fox jumps over the l
 def req(path, data, ctype='application/json'):
     t = time.time()
     try:
-        with urllib.request.urlopen(urllib.request.Request(U + path, data=data, headers={'Content-Type': ctype}), timeout=100) as f:
+        with urllib.request.urlopen(urllib.request.Request(U + path, data=data, headers={'Content-Type': ctype}), timeout=400) as f:
             return f.status, f.read(), time.time() - t
     except urllib.error.HTTPError as e:
         return e.code, e.read(), time.time() - t
+    except Exception as e:  # noqa  (a timeout must not leave the server running for the next case)
+        return type(e).__name__, b'', time.time() - t
 
 
 res = {}
 for name, model in (('tiny-voca', 'tiny-voca-f32.gguf'), ('kokoro', 'Kokoro_no_espeak_Q4.gguf')):
+    if ONLY and name not in ONLY:
+        continue
     log = f'{OUT}/{name}.log'
     t0 = time.time()
     p = subprocess.Popen([BIN, '--nomodel', '--ttsmodel', f'{M}/{model}', '--transcribemodel', f'{M}/ggml-tiny.en.bin', '--threads', '4', '--ttsthreads', '4',
@@ -71,6 +76,11 @@ for name, model in (('tiny-voca', 'tiny-voca-f32.gguf'), ('kokoro', 'Kokoro_no_e
         except (ProcessLookupError, PermissionError):
             pass
     p.wait()
+    try:
+        urllib.request.urlopen(U + '/api/extra/version', timeout=2)
+        sys.exit('port still answers after stopping the server: results would mix')
+    except OSError:
+        pass
     time.sleep(1)
     json.dump(res, open(f'{OUT}/result.json', 'w'), indent=1)
 print(json.dumps(res, indent=1))

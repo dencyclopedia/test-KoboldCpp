@@ -162,7 +162,7 @@ def shards():
 
 def download():
     size = os.path.getsize(Q4)
-    served = {'slow': True}
+    served = {'slow': True, 'bytes': 0}
 
     class H(BaseHTTPRequestHandler):
         def do_GET(self):
@@ -173,6 +173,7 @@ def download():
                 with open(Q4, 'rb') as f:
                     while (b := f.read(4 << 20)):
                         self.wfile.write(b)
+                        served['bytes'] += len(b)
                         if served['slow']:
                             time.sleep(0.1)
             except (BrokenPipeError, ConnectionResetError):
@@ -187,9 +188,14 @@ def download():
     os.makedirs(d)
     ls = lambda: {f: os.path.getsize(f'{d}/{f}') for f in sorted(os.listdir(d))}
     a = ['--model', f'http://127.0.0.1:{PORT+500}/model.gguf', '--downloaddir', d, '--contextsize', '512']
-    p, log = launch('download-1', a, 5)
+    log1 = open(os.path.join(OUT, f'{LABEL}-download-1.log'), 'wb')
+    p = subprocess.Popen([BIN, *a, '--threads', '2', '--port', str(PORT), '--skiplauncher'], stdout=log1, stderr=subprocess.STDOUT, **({} if WIN else {'start_new_session': True}))
+    t0 = time.time()
+    while served['bytes'] < 130e6 and time.time() - t0 < 60:  # cut it by bytes sent, so a slow start cannot let it finish
+        time.sleep(0.05)
+    sent = served['bytes']
     stop(p, getattr(signal, 'SIGKILL', None))
-    res['download_after_kill'] = {'full_size': size, 'files': ls()}
+    res['download_after_kill'] = {'full_size': size, 'sent_when_killed': sent, 'files': ls()}
     served['slow'] = False
     p, log = launch('download-2', a, 40)
     s = call('GET', '/api/extra/version')[0] if p.poll() is None else None
