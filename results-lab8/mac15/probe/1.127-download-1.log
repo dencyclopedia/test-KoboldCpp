@@ -1,0 +1,8 @@
+***
+Welcome to KoboldCpp - Version 1.127
+Loading Chat Completions Adapter: /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI000011e0CPtFHF/kcpp_adapters/AutoGuess.json
+Chat Completions Adapter Loaded
+Downloading http://127.0.0.1:6150/model.gguf
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  2  468M    2 13.0M    0     0  26.9M      0  0:00:17 --:--:--  0:00:17 26.9M  7  468M    7 33.0M    0     0  23.8M      0  0:00:19  0:00:01  0:00:18 23.8M 13  468M   13 61.0M    0     0  25.5M      0  0:00:18  0:00:02  0:00:16 25.5M 19  468M   19 93.0M    0     0  27.3M      0  0:00:17  0:00:03  0:00:14 27.3M 25  468M   25  121M    0     0  26.8M      0  0:00:17  0:00:04  0:00:13 26.8M

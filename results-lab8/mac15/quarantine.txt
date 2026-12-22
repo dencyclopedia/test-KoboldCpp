@@ -1,0 +1,8 @@
+== attribute
+com.apple.quarantine: 0083;5f3b0000;Safari;
+== spctl
+q: rejected
+spctl exit 3
+== run
+1.127
+run exit 0

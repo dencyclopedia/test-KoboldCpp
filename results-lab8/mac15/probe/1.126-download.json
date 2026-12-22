@@ -1,0 +1,21 @@
+{
+ "download_after_kill": {
+  "full_size": 491400032,
+  "sent_when_killed": 130023424,
+  "files": {
+   "model.gguf": 130023424
+  }
+ },
+ "download_second_start": {
+  "files": {
+   "model.gguf": 130023424
+  },
+  "exit": 3,
+  "ready": false,
+  "log": [
+   "/Users/runner/work/test-KoboldCpp/test-KoboldCpp/results-lab8/mac15/probe/tmp-dl-1.126/model.gguf already exists, using existing file.",
+   "llama_model_load: error loading model: tensor 'output.weight' data is not within the file bounds, model is corrupted or incomplete",
+   "gpttype_load_model: error: failed to load model '/Users/runner/work/test-KoboldCpp/test-KoboldCpp/results-lab8/mac15/probe/tmp-dl-1.126/model.gguf'"
+  ]
+ }
+}

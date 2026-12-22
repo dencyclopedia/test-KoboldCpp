@@ -1,0 +1,2 @@
+aria2c before: /opt/homebrew/bin/aria2c
+aria2c after: ; curl: /usr/bin/curl; wget: /opt/homebrew/bin/wget

@@ -1,0 +1,19 @@
+{
+ "download_after_kill": {
+  "full_size": 491400032,
+  "sent_when_killed": 130023424,
+  "files": {
+   "model.gguf.tmp": 130023424
+  }
+ },
+ "download_second_start": {
+  "files": {
+   "model.gguf": 491400032
+  },
+  "exit": null,
+  "ready": true,
+  "log": [
+   "Downloading http://127.0.0.1:6150/model.gguf"
+  ]
+ }
+}
