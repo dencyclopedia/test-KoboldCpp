@@ -1,0 +1,86 @@
+# lab6: KoboldCpp 1.127 against 1.126.2 on Windows and macOS (CPU and Apple's virtual GPU; no real graphics card).
+name: lab6
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+env:
+  REL: https://github.com/LostRuins/koboldcpp/releases/download
+  PYTHONUTF8: "1"
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-2025, id: w25, main: koboldcpp-nocuda.exe, extra: "koboldcpp.exe koboldcpp-oldpc.exe" }
+          - { os: windows-2022, id: w22, main: koboldcpp-nocuda.exe, extra: "" }
+          - { os: macos-15, id: mac15, main: koboldcpp-mac-arm64, extra: "" }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 50
+    defaults: { run: { shell: bash } }
+    env: { OUT: "results/${{ matrix.id }}", MAIN: "${{ matrix.main }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: download
+        run: |
+          pip install psutil; python scripts/get_models.py models; mkdir -p "$OUT" b127 b126
+          for n in $MAIN ${{ matrix.extra }}; do curl -sSfLo "b127/$n" "$REL/v1.127/$n"; done
+          curl -sSfLo "b126/$MAIN" "$REL/v1.126.2/$MAIN"; chmod +x b127/* b126/*
+          (sha256sum b127/* b126/* 2>/dev/null || shasum -a 256 b127/* b126/*) | tee "$OUT/sha256.txt"
+      - name: base and failure cases, both versions
+        continue-on-error: true
+        run: |
+          for v in 126 127; do python scripts/kcpp_lab.py --bin "b$v/$MAIN" --models models --run . --out "$OUT/lab" --machine "$v" --groups base,api,fail --only base-q4_k_m,base-q8_0,api-all,api-password,fail || true; done
+      - name: main and old-PC files (Windows only)
+        if: matrix.extra != ''
+        continue-on-error: true
+        run: |
+          for n in ${{ matrix.extra }}; do python scripts/kcpp_lab.py --bin "b127/$n" --models models --run . --out "$OUT/lab" --machine "127-${n%.exe}" --groups base --only base-q4_k_m || true; done
+      - name: Kokoro start matrix
+        continue-on-error: true
+        run: |
+          a=("1.127=b127/$MAIN" "1.126.2=b126/$MAIN"); for n in ${{ matrix.extra }}; do a+=("1.127-${n%.exe}=b127/$n"); done
+          python scripts/kokoro_matrix.py models "$OUT/kokoro" "${a[@]}"
+      - name: voice speed (tiny-voca on 1.127, Kokoro on 1.126.2)
+        continue-on-error: true
+        run: |
+          python scripts/tts_race.py "b127/$MAIN" models "$OUT/tts-127" || true
+          python scripts/tts_race.py "b126/$MAIN" models "$OUT/tts-126" || true
+      - name: subtitles, Ollama, thinking, split files, interrupted download, flags
+        continue-on-error: true
+        run: |
+          for part in whisper chat think shards download args; do for v in 126 127; do
+            python scripts/v1127_probe.py "b$v/$MAIN" models "$OUT/probe" "1.$v" $part 5650 || echo "FAILED $part $v" | tee -a "$OUT/probe/failed.txt"; done; done
+      - name: paired prompt speed
+        continue-on-error: true
+        run: python scripts/ab_pairs.py models/qwen2.5-0.5b-instruct-q4_k_m.gguf "$OUT/ab-pairs-q4_k_m.json" "1.126.2=b126/$MAIN" "1.127=b127/$MAIN" 10
+      - name: launcher tabs (Windows)
+        if: matrix.id == 'w25'
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          pip install pyautogui pygetwindow pillow
+          try { Set-DisplayResolution -Width 1920 -Height 1080 -Force } catch { "resolution: $_" }
+          python scripts/win_launcher_tabs.py "$PWD/b127/koboldcpp-nocuda.exe" "$env:OUT/gui"
+      - name: Defender scan (Windows)
+        if: runner.os == 'Windows'
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          Get-MpComputerStatus | Select-Object AMServiceEnabled,AntivirusEnabled,RealTimeProtectionEnabled,AntivirusSignatureVersion,AMProductVersion | ConvertTo-Json | Out-File -Encoding utf8 "$env:OUT/defender-status.json"
+          Update-MpSignature -ErrorAction SilentlyContinue
+          & "$env:ProgramFiles\Windows Defender\MpCmdRun.exe" -Scan -ScanType 3 -File "$PWD\b127" -DisableRemediation 2>&1 | Out-File -Encoding utf8 "$env:OUT/defender-scan.txt"; "exit $LASTEXITCODE" | Out-File -Append -Encoding utf8 "$env:OUT/defender-scan.txt"
+      - name: quarantined file and CPU-only run (macOS)
+        if: runner.os == 'macOS'
+        continue-on-error: true
+        run: |
+          python scripts/kcpp_lab.py --bin "b127/$MAIN" --models models --run . --out "$OUT/lab" --machine 127-usecpu --groups base --only base-q4_k_m --extra=--usecpu || true
+          { sysctl -n machdep.cpu.brand_string; sw_vers; codesign -dv "b127/$MAIN" 2>&1 | head -8; cp "b127/$MAIN" q; xattr -w com.apple.quarantine "0083;5f3b0000;Safari;" q; spctl --assess --type execute --verbose=4 q 2>&1; ./q --version 2>&1 | head -5; echo "run exit ${PIPESTATUS[0]}"; } > "$OUT/quarantine.txt" 2>&1; cat "$OUT/quarantine.txt"
+      - name: save
+        if: always()
+        run: |
+          find results -name "*.gguf" -delete; find results -size +5M -delete
+          git config user.name "kcpp-lab"; git config user.email "lab@users.noreply.github.com"
+          git add results && git commit -qm "lab6 results ${{ matrix.id }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i*5)); done
