@@ -8,4 +8,4 @@ authenticode: NotSigned signer:  timestamp:
 file version: 2026-12-19-18-57-06 product: Tesseract-OCR 5.5.6.20261219 company: Open Source Community
 manifest: requestedExecutionLevel level="highestAvailable" uiAccess="false"/>
 where tesseract before: INFO: Could not find files for the given pattern(s).
-authenticode status message: The file D:\a\test-KoboldCpp\test-KoboldCpp\tesseract\setup.exe is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https://go.microsoft.com/fwlink/?LinkID=135170
+authenticode status message: The file C:\ocr\setup.exe is not digitally signed. You cannot run this script on the current system. For more information about running scripts and setting execution policy, see about_Execution_Policies at https://go.microsoft.com/fwlink/?LinkID=135170

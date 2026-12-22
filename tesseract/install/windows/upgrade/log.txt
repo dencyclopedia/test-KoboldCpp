@@ -1,0 +1,187 @@
+
+### install 5.5.3
+PS> winget install --id tesseract-ocr.tesseract --version 5.5.3 -e --silent --accept-package-agreements --accept-source-agreements --disable-interactivity
+
+   - 
+                                                                                                                        
+
+  ███████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  1024 KB / 4.10 MB
+  ██████████████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  2.00 MB / 4.10 MB
+  █████████████████████▒▒▒▒▒▒▒▒▒  3.00 MB / 4.10 MB
+  █████████████████████████████▒  4.00 MB / 4.10 MB
+  ██████████████████████████████  4.10 MB / 4.10 MB
+                                                                                                                        
+
+  ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  0%
+  ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  0%
+  ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  1%
+  ████████████████████▒▒▒▒▒▒▒▒▒▒  67%
+  ██████████████████████▒▒▒▒▒▒▒▒  75%
+  ███████████████████████▒▒▒▒▒▒▒  77%
+  █████████████████████████▒▒▒▒▒  85%
+  ███████████████████████████▒▒▒  93%
+  ███████████████████████████▒▒▒  93%
+  ██████████████████████████████  100%
+                                                                                                                        
+The `msstore` source requires that you view the following agreements before using.
+Terms of Transaction: https://aka.ms/microsoft-store-terms-of-transaction
+The source requires the current machine's 2-letter geographic region to be sent to the backend service to function properly (ex. "US").
+
+
+   - 
+                                                                                                                        
+Found Tesseract-OCR - open source OCR engine [tesseract-ocr.tesseract] Version 5.5.3
+This application is licensed to you by its owner.
+Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Downloading https://github.com/tesseract-ocr/tesseract/releases/download/5.5.3/tesseract-ocr-w64-setup-5.5.3.20260724.exe
+
+   - 
+   \ 
+   | 
+   / 
+                                                                                                                        
+
+  █▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  1024 KB / 25.3 MB
+  ██████████████████████████████  25.3 MB / 25.3 MB
+Successfully verified installer hash
+Starting package install...
+
+   - 
+   \ 
+   | 
+   / 
+   - 
+   \ 
+   | 
+   / 
+   - 
+   \ 
+   | 
+   / 
+   - 
+   \ 
+   | 
+   / 
+   - 
+   \ 
+   | 
+   / 
+   - 
+   \ 
+   | 
+   / 
+   - 
+   \ 
+   | 
+   / 
+   - 
+                                                                                                                        
+Successfully installed
+[exit 0, 13.0 s]
+
+### add to user Path
+PS> [Environment]::SetEnvironmentVariable('Path', [Environment]::GetEnvironmentVariable('Path','User') + ';C:\Program Files\Tesseract-OCR', 'User')
+[exit 0, 2.8 s]
+
+### version
+PS> & 'C:\Program Files\Tesseract-OCR\tesseract.exe' --version 2>&1 | Select-Object -First 2
+tesseract v5.5.3.20260724
+ leptonica-1.87.0
+[exit 0, 0.6 s]
+
+### winget upgrade list
+PS> winget upgrade --accept-source-agreements --disable-interactivity | Select-String -Pattern "Name|esseract"
+
+[7mName[0m                                             Id                                 Version       Available      Source
+T[7messeract[0m-OCR - open source OCR engine           tesseract-ocr.tesseract            5.5.3         5.5.6          winget
+
+[exit 0, 1.4 s]
+[20:35:03 UTC +   26.2s] console windows-upgrade-winget-553-to-556: finished=True launcher=explorer
+[20:35:07 UTC +   30.4s] screenshot windows-upgrade-winget-553-to-556-desktop.png, windows-upgrade-winget-553-to-556.png
+
+### version
+PS> & 'C:\Program Files\Tesseract-OCR\tesseract.exe' --version 2>&1 | Select-Object -First 2
+tesseract v5.5.6.20261219
+ leptonica-1.87.0
+[exit 0, 0.2 s]
+
+### signature 5.5.3
+PS> Get-AuthenticodeSignature .\tesseract-ocr-w64-setup-5.5.3.20260724.exe | Format-List Status,StatusMessage,SignerCertificate
+Get-AuthenticodeSignature : The 'Get-AuthenticodeSignature' command was found in the module 
+'Microsoft.PowerShell.Security', but the module could not be loaded. For more information, run 'Import-Module 
+Microsoft.PowerShell.Security'.
+At line:1 char:1
++ Get-AuthenticodeSignature .\tesseract-ocr-w64-setup-5.5.3.20260724.ex ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Get-AuthenticodeSignature:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CouldNotAutoloadMatchingModule
+ 
+[exit 1, 0.7 s]
+
+### signature 5.5.6
+PS> Get-AuthenticodeSignature .\tesseract-ocr-w64-setup-5.5.6.20261219.exe | Format-List Status,StatusMessage,SignerCertificate
+Get-AuthenticodeSignature : The 'Get-AuthenticodeSignature' command was found in the module 
+'Microsoft.PowerShell.Security', but the module could not be loaded. For more information, run 'Import-Module 
+Microsoft.PowerShell.Security'.
+At line:1 char:1
++ Get-AuthenticodeSignature .\tesseract-ocr-w64-setup-5.5.6.20261219.ex ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Get-AuthenticodeSignature:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CouldNotAutoloadMatchingModule
+ 
+[exit 1, 0.3 s]
+[20:35:15 UTC +   37.9s] ps console windows-installer-hash-and-signature: finished=True
+[20:35:19 UTC +   42.1s] screenshot windows-installer-hash-and-signature-desktop.png, windows-installer-hash-and-signature.png
+[20:35:20 UTC +   43.1s] {
+ "install_553_exit": 0,
+ "install_553_seconds": 13.0,
+ "before": {
+  "version": [
+   "tesseract v5.5.3.20260724",
+   " leptonica-1.87.0"
+  ],
+  "traineddata": [
+   "deu.traineddata",
+   "eng.traineddata",
+   "osd.traineddata"
+  ],
+  "bytes": [
+   117902399,
+   135
+  ],
+  "path_has_tesseract": {
+   "machine": false,
+   "user": true
+  },
+  "marker_kept": true
+ },
+ "after": {
+  "version": [
+   "tesseract v5.5.6.20261219",
+   " leptonica-1.87.0"
+  ],
+  "traineddata": [
+   "eng.traineddata",
+   "osd.traineddata"
+  ],
+  "bytes": [
+   90759068,
+   132
+  ],
+  "path_has_tesseract": {
+   "machine": false,
+   "user": true
+  },
+  "marker_kept": false
+ },
+ "tesseract-ocr-w64-setup-5.5.3.20260724.exe": {
+  "sha256": "bee9e3434bd94fd65387d9be28cd467a41f61b1275383b55b0f59a1331270ae4",
+  "bytes": 26573224,
+  "signature": ""
+ },
+ "tesseract-ocr-w64-setup-5.5.6.20261219.exe": {
+  "sha256": "094084a2c183be3b2d834ae5e15a942ebb85695ea164b1364e50d650c931d7e8",
+  "bytes": 20531742,
+  "signature": ""
+ }
+}

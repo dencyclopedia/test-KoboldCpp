@@ -1,5 +1,5 @@
-captured 2026-12-22T20:28:47Z on Microsoft Windows Server 2025 Datacenter build 26100
-CPU: INTEL(R) XEON(R) PLATINUM 8573C cores: 4
+captured 2026-12-22T20:34:28Z on Microsoft Windows Server 2025 Datacenter build 26100
+CPU: AMD EPYC 7763 64-Core Processor                 cores: 4
 
 ### before install (new cmd process, PATH re-read from registry Machine+User)
 > where tesseract
@@ -11,7 +11,7 @@ operable program or batch file.
 ### choco version
 PS> choco --version
 2.8.0
-[exit 0, 3.4 s]
+[exit 0, 3 s]
 
 ### choco search
 PS> choco search tesseract --limit-output
@@ -23,7 +23,7 @@ localpdf-studio|0.18.0
 tesseract|5.5.3.20260724
 tesseract-crypt|1.0.4
 tesseract-ocr|5.3.3.20240207
-[exit 0, 2.8 s]
+[exit 0, 1.8 s]
 
 ### choco info
 PS> choco info tesseract
@@ -68,7 +68,11 @@ tesseract 5.5.3.20260724 [Approved]
  Release Notes: https://github.com/UB-Mannheim/tesseract/wiki
 
 1 packages found.
-[exit 0, 1.3 s]
+
+Did you know Pro / Business automatically syncs with Programs and
+ Features? Learn more about Package Synchronizer at
+ https://chocolatey.org/compare
+[exit 0, 1.4 s]
 
 ### choco install
 PS> choco install tesseract -y --no-progress
@@ -91,14 +95,14 @@ Environment Vars (like PATH) have changed. Close/reopen your shell to
 
 Chocolatey installed 1/1 packages. 
  See the log for details (C:\ProgramData\chocolatey\logs\chocolatey.log).
-[exit 0, 18.9 s]
+[exit 0, 16.1 s]
 
 ### choco list
 PS> choco list tesseract
 Chocolatey v2.8.0
 tesseract 5.5.3.20260724
 1 packages installed.
-[exit 0, 1.5 s]
+[exit 0, 1.4 s]
 
 ### choco shims
 PS> Get-ChildItem C:\ProgramData\chocolatey\bin -Filter '*tess*' | Select Name,Length
@@ -110,9 +114,6 @@ PS> & $exe.FullName --version
 tesseract v5.5.3.20260724
  leptonica-1.87.0
   libgif 5.2.2 : libjpeg 8d (libjpeg-turbo 3.1.3) : libpng 1.6.58 : libtiff 4.7.2 : zlib 1.3.1 : libwebp 1.6.0 : libopenjp2 2.5.4
- Found AVX512BW
- Found AVX512F
- Found AVX512VNNI
  Found AVX2
  Found AVX
  Found FMA
@@ -146,7 +147,7 @@ TOTAL 20.29
 CARD ****4821 APPROVED
 Thank you for shopping!
 Estimating resolution as 246
-[exit 0, 0.4 s]
+[exit 0, 0.3 s]
 PATH entries added by the install: C:\Program Files\Tesseract-OCR
 
 ### after install (new cmd process, PATH re-read from registry Machine+User)
@@ -156,9 +157,6 @@ C:\Program Files\Tesseract-OCR\tesseract.exe
 tesseract v5.5.3.20260724
  leptonica-1.87.0
   libgif 5.2.2 : libjpeg 8d (libjpeg-turbo 3.1.3) : libpng 1.6.58 : libtiff 4.7.2 : zlib 1.3.1 : libwebp 1.6.0 : libopenjp2 2.5.4
- Found AVX512BW
- Found AVX512F
- Found AVX512VNNI
  Found AVX2
  Found AVX
  Found FMA
@@ -167,7 +165,7 @@ tesseract v5.5.3.20260724
  Found libcurl/8.21.0 Schannel zlib/1.3.2 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.5 libssh2/1.11.1 WinLDAP
 {
   "pm": "choco",
-  "install_seconds": 18.9,
+  "install_seconds": 16.1,
   "install_exit": 0,
   "install_dir": "C:\\Program Files\\Tesseract-OCR",
   "installed_bytes": 116376959.0,
@@ -175,11 +173,11 @@ tesseract v5.5.3.20260724
     "eng.traineddata",
     "osd.traineddata"
   ],
-  "free_space_delta_bytes": 259256320,
+  "free_space_delta_bytes": 212647936,
   "path_entries_added": [
     "C:\\Program Files\\Tesseract-OCR"
   ],
   "registry_path_has_tesseract_dir": true
 }
-[20:29:29 UTC +    2.0s] console windows-choco-fresh-console: finished=True launcher=explorer
-[20:29:33 UTC +    6.2s] screenshot windows-choco-fresh-console-desktop.png, windows-choco-fresh-console.png
+[20:35:04 UTC +    2.0s] console windows-choco-fresh-console: finished=True launcher=explorer
+[20:35:08 UTC +    6.2s] screenshot windows-choco-fresh-console-desktop.png, windows-choco-fresh-console.png

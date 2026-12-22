@@ -1,5 +1,5 @@
-captured 2026-12-22T20:28:28Z on Microsoft Windows Server 2025 Datacenter build 26100
-CPU: Intel(R) Xeon(R) 6973P-C cores: 4
+captured 2026-12-22T20:34:27Z on Microsoft Windows Server 2025 Datacenter build 26100
+CPU: INTEL(R) XEON(R) PLATINUM 8573C cores: 4
 
 ### before install (new cmd process, PATH re-read from registry Machine+User)
 > where tesseract
@@ -31,7 +31,6 @@ PS> winget search tesseract --accept-source-agreements --disable-interactivity
   ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  0%
   ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  1%
   ████████████████████▒▒▒▒▒▒▒▒▒▒  67%
-  ██████████████████████▒▒▒▒▒▒▒▒  75%
   ███████████████████████▒▒▒▒▒▒▒  77%
   █████████████████████████▒▒▒▒▒  85%
   ███████████████████████████▒▒▒  93%
@@ -54,7 +53,7 @@ CK OCRmyPDF                            epatels.CKOCRmyPDF            1.0.18     
 MenuOCR                                Hassaankh10.MenuOCR           1.2.0          Tag: tesseract     winget
 UWP → MM MIDI Adapter                  TesseractCat.UWP-MIDI-Adapter 0.1.0                             winget
 tesseract-crypt                        adyoi.tesseract-crypt         1.0.4                             winget
-[exit 0, 2.1 s]
+[exit 0, 3.7 s]
 
 ### winget show
 PS> winget show --id $id -e --accept-source-agreements --disable-interactivity
@@ -87,7 +86,7 @@ Installer:
   Installer SHA256: c885fff6998e0608ba4bb8ab51436e1c6775c2bafc2559a19b423e18678b60c9
   Release Date: 2024-06-18
   Offline Distribution Supported: true
-[exit 0, 1.1 s]
+[exit 0, 0.6 s]
 
 ### winget show versions
 PS> winget show --id $id -e --versions --disable-interactivity
@@ -124,11 +123,9 @@ Downloading https://github.com/UB-Mannheim/tesseract/releases/download/v5.4.0.20
    \ 
    | 
    / 
-   - 
-   \ 
                                                                                                                         
 
-  █████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  9.00 MB / 47.8 MB
+  █▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  2.00 MB / 47.8 MB
   ██████████████████████████████  47.8 MB / 47.8 MB
 Successfully verified installer hash
 Starting package install...
@@ -161,9 +158,13 @@ Starting package install...
    \ 
    | 
    / 
+   - 
+   \ 
+   | 
+   / 
                                                                                                                         
 Successfully installed
-[exit 0, 10.7 s]
+[exit 0, 11.7 s]
 
 ### winget list
 PS> winget list --id $id -e --disable-interactivity
@@ -191,7 +192,7 @@ tesseract v5.4.0.20240606
  Found FMA
  Found SSE4.1
  Found libarchive 3.7.4 zlib/1.3.1 liblzma/5.6.1 bz2lib/1.0.8 liblz4/1.9.4 libzstd/1.5.6
-[exit 0, 1.9 s]
+[exit 0, 1 s]
 
 ### --list-langs (full path)
 PS> & $exe.FullName --list-langs
@@ -218,7 +219,7 @@ TOTAL 20.29
 CARD ****4821 APPROVED
 Thank you for shopping!
 Estimating resolution as 246
-[exit 0, 0.2 s]
+[exit 0, 0.3 s]
 PATH entries added by the install:
 
 ### after install (new cmd process, PATH re-read from registry Machine+User)
@@ -231,7 +232,7 @@ operable program or batch file.
 ### wsl --status
 PS> wsl.exe --status
 Default Version: 2
-[exit 0, 0.1 s]
+[exit 0, 0.7 s]
 
 ### wsl --list --verbose
 PS> wsl.exe --list --verbose
@@ -244,7 +245,7 @@ You can resolve this by installing a distribution with the instructions below:
 Use 'wsl.exe --list --online' to list available distributions
 
 and 'wsl.exe --install <Distro>' to install.
-[exit -1, 0 s]
+[exit -1, 0.1 s]
 ### wsl --install -d Ubuntu-24.04 --no-launch
 Downloading: Ubuntu 24.04 LTS
 
@@ -255,10 +256,10 @@ Distribution successfully installed. It can be launched via 'wsl.exe -d Ubuntu-2
 ### wsl -d Ubuntu-24.04 -u root -- uname -a
 PS> wsl.exe -d Ubuntu-24.04 -u root -- uname -a
 Linux runnervm8z2it 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
-[exit 0, 6.8 s]
+[exit 0, 7.5 s]
 {
   "pm": "winget",
-  "install_seconds": 10.7,
+  "install_seconds": 11.7,
   "install_exit": 0,
   "install_dir": "C:\\Program Files\\Tesseract-OCR",
   "installed_bytes": 249434472.0,
@@ -266,9 +267,9 @@ Linux runnervm8z2it 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue
     "eng.traineddata",
     "osd.traineddata"
   ],
-  "free_space_delta_bytes": 267137024,
+  "free_space_delta_bytes": 282267648,
   "path_entries_added": [],
   "registry_path_has_tesseract_dir": false
 }
-[20:29:36 UTC +    2.0s] console windows-winget-fresh-console: finished=True launcher=explorer
-[20:29:40 UTC +    6.2s] screenshot windows-winget-fresh-console-desktop.png, windows-winget-fresh-console.png
+[20:35:42 UTC +    2.0s] console windows-winget-fresh-console: finished=True launcher=explorer
+[20:35:46 UTC +    6.2s] screenshot windows-winget-fresh-console-desktop.png, windows-winget-fresh-console.png

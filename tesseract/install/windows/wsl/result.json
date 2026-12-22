@@ -1,6 +1,6 @@
 {
-  "distro_install_seconds": 35.5,
-  "apt_update_seconds": 9.9,
-  "apt_install_seconds": 7.7,
-  "ocr_seconds": 0.6
+  "distro_install_seconds": 32.1,
+  "apt_update_seconds": 9.2,
+  "apt_install_seconds": 6.3,
+  "ocr_seconds": 0.4
 }

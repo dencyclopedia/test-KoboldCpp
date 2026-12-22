@@ -1,42 +1,42 @@
-[20:28:13 UTC +    1.7s] installer started C:\Users\RUNNER~1\AppData\Local\Temp\tesseract-ocr-w64-setup-5.5.6.20261219.exe
-[20:28:20 UTC +    8.7s] screenshot windows-installer-01-language-desktop.png, windows-installer-01-language.png
-[20:28:20 UTC +    8.7s] language combobox items: 9
-[20:28:22 UTC +   10.0s] page: 'Welcome to Tesseract-OCR Setup' | button1='&Next >' enabled=True | window title='Tesseract-OCR 5.5.6.20261219'
-[20:28:22 UTC +   10.7s] screenshot windows-installer-02-welcome-to-tesseract-ocr-setup-desktop.png, windows-installer-02-welcome-to-tesseract-ocr-setup.png
-[20:28:24 UTC +   12.0s] page: 'License Agreement' | button1='I &Agree' enabled=True | window title='Tesseract-OCR 5.5.6.20261219 '
-[20:28:24 UTC +   12.7s] screenshot windows-installer-03-license-agreement-desktop.png, windows-installer-03-license-agreement.png
-[20:28:26 UTC +   14.0s] page: 'Choose Users' | button1='&Next >' enabled=True | window title='Tesseract-OCR 5.5.6.20261219 '
-[20:28:26 UTC +   14.7s] screenshot windows-installer-04-choose-users-desktop.png, windows-installer-04-choose-users.png
-[20:28:28 UTC +   16.0s] page: 'Choose Components' | button1='&Next >' enabled=True | window title='Tesseract-OCR 5.5.6.20261219 '
-[20:28:28 UTC +   16.0s] space text (default selection): Space required: 72.5 MB
-[20:28:28 UTC +   16.7s] screenshot windows-installer-05-components-desktop.png, windows-installer-05-components.png
-[20:28:28 UTC +   16.8s] component tree items: 167
-[20:28:29 UTC +   17.5s] expanded 'Additional script data (download)': 37 children
-[20:28:30 UTC +   18.2s] screenshot windows-installer-06-components-additional-script-data-desktop.png, windows-installer-06-components-additional-script-data.png
-[20:28:31 UTC +   19.2s] space key on 'Additional script data (download)': state image 1 -> 2
-[20:28:31 UTC +   19.2s] ticked 'Additional script data (download)': space 'Space required: 72.5 MB' -> 'Space required: 393.8 MB'
-[20:28:31 UTC +   19.8s] screenshot windows-installer-07-components-additional-script-data-ticked-desktop.png, windows-installer-07-components-additional-script-data-ticked.png
-[20:28:32 UTC +   20.4s] expanded 'Additional language data (download)': 122 children
-[20:28:33 UTC +   21.1s] screenshot windows-installer-08-components-additional-language-data-desktop.png, windows-installer-08-components-additional-language-data.png
-[20:28:33 UTC +   21.9s] space key on 'Additional language data (download)': state image 1 -> 2
-[20:28:33 UTC +   21.9s] ticked 'Additional language data (download)': space 'Space required: 393.8 MB' -> 'Space required: 704.3 MB'
-[20:28:34 UTC +   22.6s] screenshot windows-installer-09-components-additional-language-data-ticked-desktop.png, windows-installer-09-components-additional-language-data-ticked.png
-[20:28:34 UTC +   22.6s] space text (final selection): Space required: 704.3 MB
-[20:28:35 UTC +   23.3s] screenshot windows-installer-10-components-all-ticked-desktop.png, windows-installer-10-components-all-ticked.png
-[20:28:36 UTC +   24.6s] page: 'Choose Install Location' | button1='&Next >' enabled=True | window title='Tesseract-OCR 5.5.6.20261219 '
-[20:28:37 UTC +   25.3s] screenshot windows-installer-11-choose-install-location-desktop.png, windows-installer-11-choose-install-location.png
-[20:28:38 UTC +   26.6s] page: 'Choose Start Menu Folder' | button1='&Install' enabled=True | window title='Tesseract-OCR 5.5.6.20261219 '
-[20:28:39 UTC +   27.3s] screenshot windows-installer-12-choose-start-menu-folder-desktop.png, windows-installer-12-choose-start-menu-folder.png
-[20:28:40 UTC +   28.6s] page: 'Installing' | button1='&Next >' enabled=False | window title='Tesseract-OCR 5.5.6.20261219 '
-[20:28:41 UTC +   29.3s] screenshot windows-installer-13-installing-desktop.png, windows-installer-13-installing.png
-[20:28:52 UTC +   40.0s] screenshot windows-installer-14-installing-progress-desktop.png, windows-installer-14-installing-progress.png
-[20:29:02 UTC +   50.0s] installing finished after 22.7 s since Install click
-[20:29:03 UTC +   51.2s] page: 'Installation Complete' | button1='&Next >' enabled=True | window title='Tesseract-OCR 5.5.6.20261219 '
-[20:29:03 UTC +   51.9s] screenshot windows-installer-15-installation-complete-desktop.png, windows-installer-15-installation-complete.png
-[20:29:05 UTC +   53.2s] page: 'Completing Tesseract-OCR Setup' | button1='&Finish' enabled=True | window title='Tesseract-OCR 5.5.6.20261219 '
-[20:29:06 UTC +   53.9s] screenshot windows-installer-16-completing-tesseract-ocr-setup-desktop.png, windows-installer-16-completing-tesseract-ocr-setup.png
-[20:29:06 UTC +   53.9s] finish page option: View Tesseract on GitHub checked= 0
-[20:29:06 UTC +   54.1s] {
+[20:34:45 UTC +    1.8s] installer started C:\Users\RUNNER~1\AppData\Local\Temp\tesseract-ocr-w64-setup-5.5.6.20261219.exe
+[20:34:49 UTC +    6.0s] screenshot windows-installer-01-language-desktop.png, windows-installer-01-language.png
+[20:34:49 UTC +    6.0s] language combobox items: 9
+[20:34:50 UTC +    7.3s] page: 'Welcome to Tesseract-OCR Setup' | button1='&Next >' enabled=True | window title='Tesseract-OCR 5.5.6.20261219'
+[20:34:51 UTC +    8.0s] screenshot windows-installer-02-welcome-to-tesseract-ocr-setup-desktop.png, windows-installer-02-welcome-to-tesseract-ocr-setup.png
+[20:34:52 UTC +    9.3s] page: 'License Agreement' | button1='I &Agree' enabled=True | window title='Tesseract-OCR 5.5.6.20261219 '
+[20:34:53 UTC +   10.0s] screenshot windows-installer-03-license-agreement-desktop.png, windows-installer-03-license-agreement.png
+[20:34:54 UTC +   11.3s] page: 'Choose Users' | button1='&Next >' enabled=True | window title='Tesseract-OCR 5.5.6.20261219 '
+[20:34:55 UTC +   12.0s] screenshot windows-installer-04-choose-users-desktop.png, windows-installer-04-choose-users.png
+[20:34:56 UTC +   13.3s] page: 'Choose Components' | button1='&Next >' enabled=True | window title='Tesseract-OCR 5.5.6.20261219 '
+[20:34:56 UTC +   13.3s] space text (default selection): Space required: 72.5 MB
+[20:34:57 UTC +   14.0s] screenshot windows-installer-05-components-desktop.png, windows-installer-05-components.png
+[20:34:57 UTC +   14.1s] component tree items: 167
+[20:34:58 UTC +   14.8s] expanded 'Additional script data (download)': 37 children
+[20:34:58 UTC +   15.5s] screenshot windows-installer-06-components-additional-script-data-desktop.png, windows-installer-06-components-additional-script-data.png
+[20:34:59 UTC +   16.4s] space key on 'Additional script data (download)': state image 1 -> 2
+[20:34:59 UTC +   16.4s] ticked 'Additional script data (download)': space 'Space required: 72.5 MB' -> 'Space required: 393.8 MB'
+[20:35:00 UTC +   17.1s] screenshot windows-installer-07-components-additional-script-data-ticked-desktop.png, windows-installer-07-components-additional-script-data-ticked.png
+[20:35:01 UTC +   17.7s] expanded 'Additional language data (download)': 122 children
+[20:35:01 UTC +   18.4s] screenshot windows-installer-08-components-additional-language-data-desktop.png, windows-installer-08-components-additional-language-data.png
+[20:35:02 UTC +   19.2s] space key on 'Additional language data (download)': state image 1 -> 2
+[20:35:02 UTC +   19.2s] ticked 'Additional language data (download)': space 'Space required: 393.8 MB' -> 'Space required: 704.3 MB'
+[20:35:03 UTC +   19.9s] screenshot windows-installer-09-components-additional-language-data-ticked-desktop.png, windows-installer-09-components-additional-language-data-ticked.png
+[20:35:03 UTC +   19.9s] space text (final selection): Space required: 704.3 MB
+[20:35:04 UTC +   20.6s] screenshot windows-installer-10-components-all-ticked-desktop.png, windows-installer-10-components-all-ticked.png
+[20:35:05 UTC +   21.9s] page: 'Choose Install Location' | button1='&Next >' enabled=True | window title='Tesseract-OCR 5.5.6.20261219 '
+[20:35:06 UTC +   22.6s] screenshot windows-installer-11-choose-install-location-desktop.png, windows-installer-11-choose-install-location.png
+[20:35:07 UTC +   23.9s] page: 'Choose Start Menu Folder' | button1='&Install' enabled=True | window title='Tesseract-OCR 5.5.6.20261219 '
+[20:35:08 UTC +   24.6s] screenshot windows-installer-12-choose-start-menu-folder-desktop.png, windows-installer-12-choose-start-menu-folder.png
+[20:35:09 UTC +   25.9s] page: 'Installing' | button1='&Next >' enabled=False | window title='Tesseract-OCR 5.5.6.20261219 '
+[20:35:10 UTC +   26.6s] screenshot windows-installer-13-installing-desktop.png, windows-installer-13-installing.png
+[20:35:20 UTC +   37.3s] screenshot windows-installer-14-installing-progress-desktop.png, windows-installer-14-installing-progress.png
+[20:35:50 UTC +   67.3s] installing finished after 42.7 s since Install click
+[20:35:52 UTC +   68.5s] page: 'Installation Complete' | button1='&Next >' enabled=True | window title='Tesseract-OCR 5.5.6.20261219 '
+[20:35:52 UTC +   69.2s] screenshot windows-installer-15-installation-complete-desktop.png, windows-installer-15-installation-complete.png
+[20:35:54 UTC +   70.5s] page: 'Completing Tesseract-OCR Setup' | button1='&Finish' enabled=True | window title='Tesseract-OCR 5.5.6.20261219 '
+[20:35:54 UTC +   71.2s] screenshot windows-installer-16-completing-tesseract-ocr-setup-desktop.png, windows-installer-16-completing-tesseract-ocr-setup.png
+[20:35:54 UTC +   71.2s] finish page option: View Tesseract on GitHub checked= 0
+[20:35:54 UTC +   71.4s] {
  "mode": "all",
  "installer": "tesseract-ocr-w64-setup-5.5.6.20261219.exe",
  "language_choices_count": 9,
@@ -46,8 +46,8 @@
   "Additional language data (download)": 122
  },
  "space_required_selected": "Space required: 704.3 MB",
- "installing_seconds": 22.7,
- "wizard_total_seconds_incl_screenshots": 52.4,
+ "installing_seconds": 42.7,
+ "wizard_total_seconds_incl_screenshots": 69.6,
  "pages": [
   "Welcome to Tesseract-OCR Setup",
   "License Agreement",
@@ -64,5 +64,5 @@
  "installed_files": 291,
  "tessdata_bytes": 699672756
 }
-[20:29:06 UTC +   54.1s] traineddata count: 124
-[20:29:07 UTC +    0.7s] screenshot windows-final-desktop.png
+[20:35:54 UTC +   71.4s] traineddata count: 124
+[20:35:55 UTC +    0.7s] screenshot windows-final-desktop.png

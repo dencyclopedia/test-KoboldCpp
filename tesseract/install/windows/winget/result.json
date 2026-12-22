@@ -1,6 +1,6 @@
 {
   "pm": "winget",
-  "install_seconds": 10.7,
+  "install_seconds": 11.7,
   "install_exit": 0,
   "install_dir": "C:\\Program Files\\Tesseract-OCR",
   "installed_bytes": 249434472.0,
@@ -8,7 +8,7 @@
     "eng.traineddata",
     "osd.traineddata"
   ],
-  "free_space_delta_bytes": 267137024,
+  "free_space_delta_bytes": 282267648,
   "path_entries_added": [],
   "registry_path_has_tesseract_dir": false
 }

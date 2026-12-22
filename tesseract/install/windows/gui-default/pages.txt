@@ -252,7 +252,7 @@ Click Next to continue.
   [Static id=1038] Choose the folder in which to install Tesseract-OCR.
   [Edit id=1019] C:\Program Files\Tesseract-OCR
   [Button id=1001] B&rowse...
-  [Static id=1024] Space available: 24.8 GB
+  [Static id=1024] Space available: 27.6 GB
   [Static id=1023] Space required: 72.5 MB
   [Static id=1006] Setup will install Tesseract-OCR in the following folder. To install in a different folder, click Browse and select another folder. Click Next to continue.
   [Button id=1020] Destination Folder
