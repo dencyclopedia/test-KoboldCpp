@@ -1,0 +1,98 @@
+{
+ "found": true,
+ "title": "KoboldCpp v1.127",
+ "left": 156,
+ "top": 156,
+ "width": 606,
+ "height": 629,
+ "shots": [
+  {
+   "tab": "quick",
+   "click": [
+    206,
+    201
+   ],
+   "file": "gha-w25-launcher-quick-01.png"
+  },
+  {
+   "tab": "hardware",
+   "click": [
+    206,
+    229
+   ],
+   "file": "gha-w25-launcher-hardware-01.png"
+  },
+  {
+   "tab": "context",
+   "click": [
+    206,
+    257
+   ],
+   "file": "gha-w25-launcher-context-01.png"
+  },
+  {
+   "tab": "files",
+   "click": [
+    206,
+    285
+   ],
+   "file": "gha-w25-launcher-files-01.png"
+  },
+  {
+   "tab": "network",
+   "click": [
+    206,
+    313
+   ],
+   "file": "gha-w25-launcher-network-01.png"
+  },
+  {
+   "tab": "horde",
+   "click": [
+    206,
+    341
+   ],
+   "file": "gha-w25-launcher-horde-01.png"
+  },
+  {
+   "tab": "imagegen",
+   "click": [
+    206,
+    369
+   ],
+   "file": "gha-w25-launcher-imagegen-01.png"
+  },
+  {
+   "tab": "audio",
+   "click": [
+    206,
+    397
+   ],
+   "file": "gha-w25-launcher-audio-01.png"
+  },
+  {
+   "tab": "agent",
+   "click": [
+    206,
+    425
+   ],
+   "file": "gha-w25-launcher-agent-01.png"
+  },
+  {
+   "tab": "admin",
+   "click": [
+    206,
+    453
+   ],
+   "file": "gha-w25-launcher-admin-01.png"
+  },
+  {
+   "tab": "extra",
+   "click": [
+    206,
+    481
+   ],
+   "file": "gha-w25-launcher-extra-01.png"
+  }
+ ]
+}

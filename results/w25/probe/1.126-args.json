@@ -1,0 +1,31 @@
+{
+ "defaultgenamt_100000": {
+  "exit": 2,
+  "log": [
+   "[--defaultgenamt DEFAULTGENAMT]",
+   "koboldcpp-nocuda.exe: error: argument --defaultgenamt: must be within [64, 32768]"
+  ]
+ },
+ "mcp_no_password": {
+  "exit": null,
+  "log": [
+   "MCP start loading json file at 'D:\\a\\test-KoboldCpp\\test-KoboldCpp\\results\\w25\\probe\\mcp-local.json'...",
+   "Connecting to MCP Server demo...",
+   "[MCP Server Error!]",
+   "MCP Setup Error: MCP server closed stdout",
+   "Completed load of MCP json file at 'D:\\a\\test-KoboldCpp\\test-KoboldCpp\\results\\w25\\probe\\mcp-local.json'.",
+   "Active Modules: MCPBridge"
+  ]
+ },
+ "mcp_password": {
+  "exit": null,
+  "log": [
+   "MCP start loading json file at 'D:\\a\\test-KoboldCpp\\test-KoboldCpp\\results\\w25\\probe\\mcp-local.json'...",
+   "Connecting to MCP Server demo...",
+   "[MCP Server Error!]",
+   "MCP Setup Error: MCP server closed stdout",
+   "Completed load of MCP json file at 'D:\\a\\test-KoboldCpp\\test-KoboldCpp\\results\\w25\\probe\\mcp-local.json'.",
+   "Active Modules: ApiKeyPassword MCPBridge"
+  ]
+ }
+}

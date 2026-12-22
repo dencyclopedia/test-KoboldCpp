@@ -1,0 +1,71 @@
+{
+ "tiny-voca": {
+  "file_mb": 22.5,
+  "ready_s": 8.9,
+  "started": false,
+  "exit": 3,
+  "speech": {},
+  "log": "oboldCpp\\\\test-KoboldCpp\\\\models/tiny-voca-f32.gguf', ttsthreads=4, ttswavtokenizer='', ubatchsize=-1, unpack='', usecpu=False, usecuda=None, usedirectio=False, usemlock=False, usemmap=False, usemtp=False, useswa=False, usevulkan=None, version=False, visionmaxres=1024, visionmaxtokens=-1, visionmintokens=-1, websearch=False, whispermodel=None)\n==========\nLoad Audio Transcription Model OK: True\nLoad TTS Model OK: False\n\nCould not load TTS model!\n\nLoading Whisper Model: D:\\a\\test-KoboldCpp\\test-KoboldCpp\\models\\ggml-tiny.en.bin\nWhisper Load Complete.\n\nUnsupported Audio.cpp TTS family: tiny_voca\n"
+ },
+ "kokoro": {
+  "file_mb": 188.9,
+  "ready_s": 6.6,
+  "started": true,
+  "exit": null,
+  "speech": {
+   "short": {
+    "status": 200,
+    "chars": 12,
+    "seconds": [
+     1.76,
+     1.78,
+     1.91
+    ],
+    "audio_s": 1.48,
+    "rate": 24000,
+    "real_time_factor": 1.21,
+    "sha256": "a43e721964d1504866a406cfd703d277eca7150e30975b96a2f4c109e3c43aaf"
+   },
+   "medium": {
+    "status": 200,
+    "chars": 70,
+    "seconds": [
+     5.41,
+     5.46,
+     5.53
+    ],
+    "audio_s": 4.83,
+    "rate": 24000,
+    "real_time_factor": 1.132,
+    "sha256": "f38d7af03f9f03614d5719be9e38ddea05759ae2308b230f58daccdb3a5f46a4"
+   },
+   "long": {
+    "status": 200,
+    "chars": 195,
+    "seconds": [
+     12.18,
+     12.17,
+     12.4
+    ],
+    "audio_s": 11.03,
+    "rate": 24000,
+    "real_time_factor": 1.104,
+    "sha256": "78e2bb023ca9cd9773454ab41ed36dbd471183f24696fe4878e13edacc0ec98a",
+    "transcribed_back": " Cobbled runs language models on your own computer. It can also make pictures, write down speech and read text aloud, and none of it needs an internet connection once the files are on your disk."
+   }
+  },
+  "voices": {
+   "status": "ok",
+   "voices": [
+    "kobo",
+    "cheery",
+    "sleepy",
+    "shouty",
+    "chatty",
+    "random",
+    "instruct"
+   ]
+  },
+  "peak_rss_mb": 0
+ }
+}

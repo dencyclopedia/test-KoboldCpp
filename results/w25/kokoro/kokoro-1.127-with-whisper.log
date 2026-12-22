@@ -1,0 +1,10 @@
+
+Loading Whisper Model: D:\a\test-KoboldCpp\test-KoboldCpp\models\ggml-tiny.en.bin
+Whisper Load Complete.
+
+Loading TTS.CPP Model: D:\a\test-KoboldCpp\test-KoboldCpp\models\Kokoro_no_espeak_Q4.gguf, Arch: kokoro 
+
+Reading Kokoro IPA from C:\Users\runneradmin\AppData\Local\Temp\_MEI23522/embd_res/kokoro_ipa.embd
+Populated Kokoro IPA: 65123 entries
+TTS Memory Requested: 575360, with buffer 166279232 + 13000
+ggml/src/ggml-backend.cpp:2525: GGML_ASSERT(sched->context_buffer != NULL) failed

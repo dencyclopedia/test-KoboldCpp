@@ -1,0 +1,4 @@
+9171e56a8df658df5cb77fe49a9df3a9d400cd6ff79cea001cea1145d67d7ca8 *b127/koboldcpp-nocuda.exe
+cce11faced031d8b3ae17924fd1ecc1f0d47f4bbec784886fc9a16c6b91c2007 *b127/koboldcpp-oldpc.exe
+c401dfbc9b304e7485a36dc69fd857751276ba9957bfaddecb3e1509cd63b64d *b127/koboldcpp.exe
+6943814a54ffdbf7b28d9097882cce866bbca237c35598ba91881932bf2234ac *b126/koboldcpp-nocuda.exe

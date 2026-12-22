@@ -1,0 +1,71 @@
+{
+ "tiny-voca": {
+  "file_mb": 22.5,
+  "ready_s": 6.0,
+  "started": true,
+  "exit": null,
+  "speech": {
+   "short": {
+    "status": 200,
+    "chars": 12,
+    "seconds": [
+     0.05,
+     0.07,
+     0.08
+    ],
+    "audio_s": 0.94,
+    "rate": 24000,
+    "real_time_factor": 0.078,
+    "sha256": "46b9aee0ebf0d2dbefdd9f50960d18bb26abbbdb5a3fac10b010def053a3fb97"
+   },
+   "medium": {
+    "status": 200,
+    "chars": 70,
+    "seconds": [
+     0.19,
+     0.16,
+     0.16
+    ],
+    "audio_s": 3.72,
+    "rate": 24000,
+    "real_time_factor": 0.043,
+    "sha256": "071329633c982cb1cb83017ea66bfde4f4d88393d0b0725f346726590ff6f57f"
+   },
+   "long": {
+    "status": 200,
+    "chars": 195,
+    "seconds": [
+     0.39,
+     0.39,
+     0.37
+    ],
+    "audio_s": 10.15,
+    "rate": 24000,
+    "real_time_factor": 0.038,
+    "sha256": "2b53d5531ee907ca47f26db7d7d795b81dfff3cbf5845041837a5681e16e52f1",
+    "transcribed_back": " Cobalt CPP runs language models on your own computer. It can also make pictures right down speech and read text aloud, and none of it needs an internet connection once the files are on your disk."
+   }
+  },
+  "voices": {
+   "status": "ok",
+   "voices": [
+    "kobo",
+    "cheery",
+    "sleepy",
+    "shouty",
+    "chatty",
+    "random",
+    "instruct"
+   ]
+  },
+  "peak_rss_mb": 0
+ },
+ "kokoro": {
+  "file_mb": 188.9,
+  "ready_s": 6.6,
+  "started": false,
+  "exit": 3,
+  "speech": {},
+  "log": "\nLoading Whisper Model: D:\\a\\test-KoboldCpp\\test-KoboldCpp\\models\\ggml-tiny.en.bin\nWhisper Load Complete.\n\nLoading TTS.CPP Model: D:\\a\\test-KoboldCpp\\test-KoboldCpp\\models\\Kokoro_no_espeak_Q4.gguf, Arch: kokoro \n\nReading Kokoro IPA from C:\\Users\\runneradmin\\AppData\\Local\\Temp\\_MEI49402/embd_res/kokoro_ipa.embd\nPopulated Kokoro IPA: 65123 entries\nTTS Memory Requested: 575360, with buffer 166279232 + 13000\nggml/src/ggml-backend.cpp:2525: GGML_ASSERT(sched->context_buffer != NULL) failed\n"
+ }
+}

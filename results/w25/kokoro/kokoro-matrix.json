@@ -1,0 +1,158 @@
+[
+ {
+  "binary": "1.127",
+  "case": "alone-1",
+  "ready": false,
+  "seconds": 9.3,
+  "speech": null,
+  "exit": 3,
+  "assert": true
+ },
+ {
+  "binary": "1.127",
+  "case": "alone-2",
+  "ready": false,
+  "seconds": 9.2,
+  "speech": null,
+  "exit": 3,
+  "assert": true
+ },
+ {
+  "binary": "1.127",
+  "case": "alone-3",
+  "ready": false,
+  "seconds": 6.9,
+  "speech": null,
+  "exit": 3,
+  "assert": true
+ },
+ {
+  "binary": "1.127",
+  "case": "with-whisper",
+  "ready": false,
+  "seconds": 13.8,
+  "speech": null,
+  "exit": 3,
+  "assert": true
+ },
+ {
+  "binary": "1.126.2",
+  "case": "alone-1",
+  "ready": true,
+  "seconds": 15.4,
+  "speech": [
+   200,
+   70844
+  ],
+  "exit": null,
+  "assert": false
+ },
+ {
+  "binary": "1.126.2",
+  "case": "alone-2",
+  "ready": true,
+  "seconds": 14.3,
+  "speech": [
+   200,
+   70844
+  ],
+  "exit": null,
+  "assert": false
+ },
+ {
+  "binary": "1.126.2",
+  "case": "alone-3",
+  "ready": true,
+  "seconds": 6.9,
+  "speech": [
+   200,
+   70844
+  ],
+  "exit": null,
+  "assert": false
+ },
+ {
+  "binary": "1.126.2",
+  "case": "with-whisper",
+  "ready": true,
+  "seconds": 6.9,
+  "speech": [
+   200,
+   70844
+  ],
+  "exit": null,
+  "assert": false
+ },
+ {
+  "binary": "1.127-koboldcpp",
+  "case": "alone-1",
+  "ready": false,
+  "seconds": 13.8,
+  "speech": null,
+  "exit": 3,
+  "assert": true
+ },
+ {
+  "binary": "1.127-koboldcpp",
+  "case": "alone-2",
+  "ready": false,
+  "seconds": 13.8,
+  "speech": null,
+  "exit": 3,
+  "assert": true
+ },
+ {
+  "binary": "1.127-koboldcpp",
+  "case": "alone-3",
+  "ready": false,
+  "seconds": 11.5,
+  "speech": null,
+  "exit": 3,
+  "assert": true
+ },
+ {
+  "binary": "1.127-koboldcpp",
+  "case": "with-whisper",
+  "ready": false,
+  "seconds": 11.5,
+  "speech": null,
+  "exit": 3,
+  "assert": true
+ },
+ {
+  "binary": "1.127-koboldcpp-oldpc",
+  "case": "alone-1",
+  "ready": false,
+  "seconds": 11.5,
+  "speech": null,
+  "exit": 3,
+  "assert": true
+ },
+ {
+  "binary": "1.127-koboldcpp-oldpc",
+  "case": "alone-2",
+  "ready": false,
+  "seconds": 11.5,
+  "speech": null,
+  "exit": 3,
+  "assert": true
+ },
+ {
+  "binary": "1.127-koboldcpp-oldpc",
+  "case": "alone-3",
+  "ready": false,
+  "seconds": 11.5,
+  "speech": null,
+  "exit": 3,
+  "assert": true
+ },
+ {
+  "binary": "1.127-koboldcpp-oldpc",
+  "case": "with-whisper",
+  "ready": false,
+  "seconds": 11.5,
+  "speech": null,
+  "exit": 3,
+  "assert": true
+ }
+]

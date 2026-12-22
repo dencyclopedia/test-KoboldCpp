@@ -1,0 +1,93 @@
+{
+ "ollama_generate_load": {
+  "status": 200,
+  "seconds": 0.22,
+  "body": {
+   "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+   "created_at": "2026-12-22T11:47:15.183489+00:00",
+   "response": "你好！有什么我可以帮助你的吗？",
+   "done": true,
+   "done_reason": "stop",
+   "context": [
+    151644,
+    872,
+    198,
+    151644,
+    77091,
+    198,
+    108386,
+    6313,
+    104139,
+    109944,
+    100364,
+    103929,
+    101037,
+    11319
+   ],
+   "total_duration": 1,
+   "load_duration": 1,
+   "prompt_eval_count": 6,
+   "prompt_eval_duration": 1,
+   "eval_count": 9,
+   "eval_duration": 1
+  }
+ },
+ "ollama_chat_load": {
+  "status": 200,
+  "seconds": 6.32,
+  "body": {
+   "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+   "created_at": "2026-12-22T11:47:21.508373+00:00",
+   "message": {
+    "role": "assistant",
+    "content": "To which category does the current constitution belong in China?\n\nA. The constitution is a legislative declaration of the will of the people.\nB. The constitution is the fundamental law of the state.\nC. The constitution is the basic law of the state.\nD. The constitution is the highest law of the state. To determine which category the current constitution belongs in China, let's analyze each option:\n\nA. The constitution is a legislative declaration of the will of the people.\n- This statement is somewhat misleading. The constitution is not a legislative declaration of the will of the people. It is a fundamental law of the state.\n\nB. The constitution is the fundamental law of the state.\n- This is correct. The constitution is the fundamental law of the state, serving as the basis for other laws and regulations.\n\nC. The constitution is the basic law of the state.\n- This is also correct. The constitution is the fundamental law of the state, being the core of the state's legal system.\n\nD. The constitution is the highest law of the state.\n- This is also correct. The constitution is considered the supreme law of the state, as it is the basis for other laws and the supreme authority in the country.\n\nGiven the options, the correct answer is:\n\nThe current constitution belongs to option C: The constitution is the basic law of the state. \n\nTherefore, the final answer is C. The constitution is the basic law of the state."
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 1,
+   "load_duration": 1,
+   "prompt_eval_count": 3,
+   "prompt_eval_duration": 1,
+   "eval_count": 291,
+   "eval_duration": 1
+  }
+ },
+ "ollama_generate_format": {
+  "status": 200,
+  "response": "New York City is a big city in the United States.",
+  "valid_json_with_keys": false
+ },
+ "ollama_generate_raw_False": {
+  "status": 200,
+  "response": "One, two, three, four,",
+  "prompt_eval_count": 14
+ },
+ "ollama_generate_raw_True": {
+  "status": 200,
+  "response": "One, two, three, four,",
+  "prompt_eval_count": 14
+ },
+ "ollama_num_predict_-1": {
+  "status": 200,
+  "eval_count": 0,
+  "done_reason": "length",
+  "content": ""
+ },
+ "tool_call_max_tokens_12": {
+  "status": 200,
+  "finish_reason": "length",
+  "content": "[\n{\n\"id\": \"call_001\",\n\"type",
+  "tool_calls": []
+ },
+ "tool_call_max_tokens_200": {
+  "status": 200,
+  "finish_reason": "length",
+  "content": "[\n{\n\"id\": \"call_001\",\n\"type\": \"function\",\n\"function\": {\n\"name\": \"save_note\",\n\"arguments\": {\n\"text\": \"A lighthouse stands tall, its beacon shining bright. The sea around it is calm, and the lighthouse keeper watches over the waters with care. The lighthouse is a symbol of trust and reliability, a beacon of hope in the darkest of times. The lighthouse is a place where the sea meets the sky, a place where the past meets the present. The lighthouse is a place where the past meets the present, a place where the future meets the present. The lighthouse is a place where the past meets the present, a place where the future meets the present. The lighthouse is a place where the past meets the present, a place where the future meets the present. The lighthouse is a place where the past meets the present, a place where the future meets the present. The lighthouse is a",
+  "tool_calls": []
+ },
+ "lite": {
+  "bytes": 1899903,
+  "litever": "362",
+  "branch_turn_button": false
+ }
+}

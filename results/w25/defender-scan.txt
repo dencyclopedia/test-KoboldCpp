@@ -1,0 +1,4 @@
+Scan starting...
+Scan finished.
+Scanning D:\a\test-KoboldCpp\test-KoboldCpp\b127 found no threats.
+exit 0

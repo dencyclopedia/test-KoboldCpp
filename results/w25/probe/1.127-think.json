@@ -1,0 +1,89 @@
+{
+ "anthropic_default": {
+  "status": 200,
+  "seconds": 10.25,
+  "output_tokens": 483,
+  "stop_reason": "end_turn",
+  "blocks": [
+   {
+    "type": "thinking",
+    "chars": 1211,
+    "end": "Both methods give me 42. So I'm confident the answer is 42.\n"
+   },
+   {
+    "type": "text",
+    "chars": 104,
+    "end": "umbers 17 and 25.\n\n17 + 25 = 42\n\nThe answer is $\\boxed{42}$."
+   }
+  ]
+ },
+ "anthropic_enabled_budget_30": {
+  "status": 200,
+  "seconds": 0.97,
+  "output_tokens": 57,
+  "stop_reason": "end_turn",
+  "blocks": [
+   {
+    "type": "thinking",
+    "chars": 143,
+    "end": "nswer. Hmm\n(Reasoning budget exceeded)\nTime to respond now.\n"
+   },
+   {
+    "type": "text",
+    "chars": 15,
+    "end": "\n\n17 + 25 = 42."
+   }
+  ]
+ },
+ "anthropic_disabled": {
+  "status": 200,
+  "seconds": 0.47,
+  "output_tokens": 26,
+  "stop_reason": "end_turn",
+  "blocks": [
+   {
+    "type": "thinking",
+    "chars": 50,
+    "end": "\n(Reasoning budget exceeded)\nTime to respond now.\n"
+   },
+   {
+    "type": "text",
+    "chars": 14,
+    "end": "\n\n17 + 25 = 42"
+   }
+  ]
+ },
+ "responses_default": {
+  "status": 200,
+  "seconds": 9.65,
+  "output_tokens": 483,
+  "types": [
+   "message"
+  ]
+ },
+ "responses_effort_none": {
+  "status": 200,
+  "seconds": 0.46,
+  "output_tokens": 26,
+  "types": [
+   "message"
+  ]
+ },
+ "responses_effort_low": {
+  "status": 200,
+  "seconds": 2.99,
+  "output_tokens": 176,
+  "types": [
+   "message"
+  ]
+ },
+ "assistant_prefill": {
+  "status": 200,
+  "message": {
+   "role": "assistant",
+   "content": "\n\nThe answer is 42.",
+   "tool_calls": [],
+   "reasoning_content": " 42.\n"
+  }
+ }
+}
