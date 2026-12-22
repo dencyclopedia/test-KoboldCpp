@@ -82,3 +82,4 @@ jobs:
           git add bench/engines/results/timing
           git commit -q -m "bench/engines: timing + footprint from run ${{ github.run_id }}" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i*7)); done
+# re-run: images added (2)
