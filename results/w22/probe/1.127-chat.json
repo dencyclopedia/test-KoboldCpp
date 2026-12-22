@@ -1,0 +1,65 @@
+{
+ "ollama_generate_load": {
+  "status": 200,
+  "seconds": 0.02,
+  "body": {
+   "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+   "created_at": "2026-12-22T11:44:28.358414+00:00",
+   "done": true,
+   "done_reason": "load",
+   "response": ""
+  }
+ },
+ "ollama_chat_load": {
+  "status": 200,
+  "seconds": 0.06,
+  "body": {
+   "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+   "created_at": "2026-12-22T11:44:28.420908+00:00",
+   "done": true,
+   "done_reason": "load",
+   "message": {
+    "role": "assistant",
+    "content": ""
+   }
+  }
+ },
+ "ollama_generate_format": {
+  "status": 200,
+  "response": "{\"city\": \"Tokyo\", \"country\": \"Japan\"}",
+  "valid_json_with_keys": true
+ },
+ "ollama_generate_raw_False": {
+  "status": 200,
+  "response": "One, two, three, four,",
+  "prompt_eval_count": 14
+ },
+ "ollama_generate_raw_True": {
+  "status": 200,
+  "response": " five, six, seven, eight, nine, ten,",
+  "prompt_eval_count": 8
+ },
+ "ollama_num_predict_-1": {
+  "status": 200,
+  "eval_count": 16,
+  "done_reason": "stop",
+  "content": "Rain falls from the sky, creating a gentle, refreshing shower of water."
+ },
+ "tool_call_max_tokens_12": {
+  "status": 200,
+  "finish_reason": "length",
+  "content": "[\n{\n\"id\": \"call_001\",\n\"type",
+  "tool_calls": []
+ },
+ "tool_call_max_tokens_200": {
+  "status": 200,
+  "finish_reason": "length",
+  "content": "[\n{\n\"id\": \"call_001\",\n\"type\": \"function\",\n\"function\": {\n\"name\": \"save_note\",\n\"arguments\": {\n\"text\": \"A lighthouse stands tall, its beacon shining bright. The sea around it is calm, and the lighthouse keeper watches over the waters with care. The lighthouse is a symbol of trust and reliability, a beacon of hope in the darkest of times. The lighthouse is a place where the sea meets the sky, a place where the past meets the present. The lighthouse is a place where the past meets the present, a place where the future meets the present. The lighthouse is a place where the past meets the present, a place where the future meets the present. The lighthouse is a place where the past meets the present, a place where the future meets the present. The lighthouse is a place where the past meets the present, a place where the future meets the present. The lighthouse is a",
+  "tool_calls": []
+ },
+ "lite": {
+  "bytes": 1901121,
+  "litever": "362",
+  "branch_turn_button": true
+ }
+}

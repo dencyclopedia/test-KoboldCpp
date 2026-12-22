@@ -1,0 +1,53 @@
+{
+ "case": "fail-ctx-too-big",
+ "machine": "126",
+ "run": ".",
+ "args": [
+  "--model",
+  "models\\qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "--contextsize",
+  "9999999"
+ ],
+ "started": "2026-12-22T11:35:41+0000",
+ "start": {
+  "ready": false,
+  "exit_code": 2,
+  "seconds": 5.04
+ },
+ "peak_rss_mb": 26.4,
+ "log_lines": [
+  "...]] [--threads [threads]] [--port [portnumber]]",
+  "[--blasthreads [threads]]",
+  "[--sdllm [filename]] [--sdthreads [threads]]",
+  "[--ttsmaxlen TTSMAXLEN] [--ttsthreads [threads]]",
+  "koboldcpp-nocuda.exe: error: argument --contextsize/--ctx-size/-c: must be within [256, 524288]"
+ ],
+ "log_tail": [
+  "                            [--transcribemodel [filename]]",
+  "                            [--transcribealigner [filename]]",
+  "                            [--ttsmodel [filename]]",
+  "                            [--ttswavtokenizer [filename]] [--ttsgpu]",
+  "                            [--ttsmaxlen TTSMAXLEN] [--ttsthreads [threads]]",
+  "                            [--ttsdir [directory]] [--musicllm [filename]]",
+  "                            [--musicembeddings [filename]]",
+  "                            [--musicdiffusion [filename]]",
+  "                            [--musicvae [filename]] [--musiclowvram]",
+  "                            [--embeddingsmodel [filename]]",
+  "                            [--embeddingsmaxctx [amount]] [--embeddingsgpu]",
+  "                            [--rpcmode [disabled/connect/host]]",
+  "                            [--rpcport [portnumber]] [--rpchost [IP address]]",
+  "                            [--rpcdevice <dev1,dev2,..>]",
+  "                            [--rpccache <directory>]",
+  "                            [--rpctargets [remotehost1:port1,remotehost2:port2]]",
+  "                            [--admin] [--adminpassword [password]]",
+  "                            [--admindir [directory]]",
+  "                            [--adminunloadtimeout ADMINUNLOADTIMEOUT]",
+  "                            [--routermode] [--reqtimeout [seconds]]",
+  "                            [--autoswapmode]",
+  "                            [--autoswapthreshold AUTOSWAPTHRESHOLD]",
+  "                            [--baseconfig BASECONFIG]",
+  "                            [model_param] [port_param]",
+  "koboldcpp-nocuda.exe: error: argument --contextsize/--ctx-size/-c: must be within [256, 524288]"
+ ],
+ "finished": "2026-12-22T11:35:46+0000"
+}

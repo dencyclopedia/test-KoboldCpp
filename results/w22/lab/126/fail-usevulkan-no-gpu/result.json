@@ -1,0 +1,57 @@
+{
+ "case": "fail-usevulkan-no-gpu",
+ "machine": "126",
+ "run": ".",
+ "args": [
+  "--model",
+  "models\\qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "--contextsize",
+  "4096",
+  "--usevulkan"
+ ],
+ "started": "2026-12-22T11:35:57+0000",
+ "start": {
+  "ready": false,
+  "exit_code": 1,
+  "seconds": 5.04
+ },
+ "peak_rss_mb": 33.7,
+ "log_lines": [
+  "FileNotFoundError: Could not find module 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\_MEI20922\\koboldcpp_vulkan.dll' (or one of its dependencies). Try using the full path with constructor syntax.",
+  "pyimod03_ctypes.PyInstallerImportError: Failed to load dynlib/dll 'C:\\\\Users\\\\runneradmin\\\\AppData\\\\Local\\\\Temp\\\\_MEI20922\\\\koboldcpp_vulkan.dll'. Most likely this dynlib/dll was not found when the application was frozen.",
+  "[2456] Failed to execute script 'koboldcpp' due to unhandled exception!",
+  "Unable to detect VRAM.",
+  "Unable to detect VRAM, but autofit may still be used if applicable.",
+  "Unable to determine GPU Memory",
+  "Detected Available RAM: 13658 MB",
+  "Initializing dynamic library: koboldcpp_vulkan.dll"
+ ],
+ "log_tail": [
+  "FileNotFoundError: Could not find module 'C:\\Users\\runneradmin\\AppData\\Local\\Temp\\_MEI20922\\koboldcpp_vulkan.dll' (or one of its dependencies). Try using the full path with constructor syntax.",
+  "The above exception was the direct cause of the following exception:",
+  "Traceback (most recent call last):",
+  "  File \"koboldcpp.py\", line 16211, in <module>",
+  "    main(launch_args=launch_args,default_args=parser.parse_args([]))",
+  "  File \"koboldcpp.py\", line 14546, in main",
+  "    kcpp_main_process(args,global_memory,using_gui_launcher)",
+  "  File \"koboldcpp.py\", line 15265, in kcpp_main_process",
+  "    init_library() # Note: if blas does not exist and is enabled, program will crash.",
+  "  File \"koboldcpp.py\", line 1059, in init_library",
+  "    backend_variant_handle = ctypes.CDLL(backend_path)",
+  "  File \"PyInstaller\\loader\\pyimod03_ctypes.py\", line 55, in __init__",
+  "pyimod03_ctypes.PyInstallerImportError: Failed to load dynlib/dll 'C:\\\\Users\\\\runneradmin\\\\AppData\\\\Local\\\\Temp\\\\_MEI20922\\\\koboldcpp_vulkan.dll'. Most likely this dynlib/dll was not found when the application was frozen.",
+  "[2456] Failed to execute script 'koboldcpp' due to unhandled exception!",
+  "***",
+  "Welcome to KoboldCpp - Version 1.126.2",
+  "Loading Chat Completions Adapter: C:\\Users\\runneradmin\\AppData\\Local\\Temp\\_MEI20922\\kcpp_adapters\\AutoGuess.json",
+  "Chat Completions Adapter Loaded",
+  "Unable to detect VRAM.",
+  "Unable to detect VRAM, but autofit may still be used if applicable.",
+  "GPU layers is default: Will enable AutoFit for increased estimation accuracy.",
+  "System: Windows 10.0.20348 AMD64 AMD64 Family 25 Model 1 Stepping 1, AuthenticAMD",
+  "Unable to determine GPU Memory",
+  "Detected Available RAM: 13658 MB",
+  "Initializing dynamic library: koboldcpp_vulkan.dll"
+ ],
+ "finished": "2026-12-22T11:36:02+0000"
+}

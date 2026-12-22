@@ -1,0 +1,18 @@
+{
+ "download_after_kill": {
+  "full_size": 491400032,
+  "files": {
+   "model.gguf": 491400032
+  }
+ },
+ "download_second_start": {
+  "files": {
+   "model.gguf": 491400032
+  },
+  "exit": null,
+  "ready": true,
+  "log": [
+   "D:\\a\\test-KoboldCpp\\test-KoboldCpp\\results\\w22\\probe\\tmp-dl-1.126\\model.gguf already exists, using existing file."
+  ]
+ }
+}

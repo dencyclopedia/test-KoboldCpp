@@ -1,0 +1,26 @@
+{
+ "transcribe_json": {
+  "status": 200,
+  "seconds": 1.13,
+  "content_type": "application/json",
+  "body": "{\"text\": \" And so my fellow Americans ask not what your country can do for you, ask what you can do for your country.\"}"
+ },
+ "transcribe_srt": {
+  "status": 200,
+  "seconds": 1.16,
+  "content_type": "application/x-subrip; charset=utf-8",
+  "body": "1\n00:00:00,000 --> 00:00:08,000\nAnd so my fellow Americans ask not what your country can do for you\n\n2\n00:00:08,000 --> 00:00:11,000\nask what you can do for your country.\n"
+ },
+ "transcribe_verbose_json": {
+  "status": 200,
+  "seconds": 1.16,
+  "content_type": "application/json",
+  "body": "{\"text\": \" And so my fellow Americans ask not what your country can do for you ask what you can do for your country.\", \"segments\": [{\"start\": 0, \"end\": 8, \"text\": \" And so my fellow Americans ask not what your country can do for you\"}, {\"start\": 8, \"end\": 11, \"text\": \" ask what you can do for your country.\"}]}"
+ },
+ "transcribe_include_srt": {
+  "status": 200,
+  "seconds": 1.17,
+  "content_type": "application/json",
+  "body": "{\"text\": \" And so my fellow Americans ask not what your country can do for you ask what you can do for your country.\", \"segments\": [{\"start\": 0, \"end\": 8, \"text\": \" And so my fellow Americans ask not what your country can do for you\"}, {\"start\": 8, \"end\": 11, \"text\": \" ask what you can do for your country.\"}], \"srt\": \"1\\n00:00:00,000 --> 00:00:08,000\\nAnd so my fellow Americans ask not what your country can do for you\\n\\n2\\n00:00:08,000 --> 00:00:11,000\\nask what you can do for your country.\\n\"}"
+ }
+}

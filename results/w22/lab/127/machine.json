@@ -1,0 +1,11 @@
+{
+ "machine": "127",
+ "os": "Windows-2022Server-10.0.20348-SP0",
+ "python": "3.12.10",
+ "cpu_count": 4,
+ "processor": "AMD64 Family 25 Model 1 Stepping 1, AuthenticAMD",
+ "machine_arch": "AMD64",
+ "binary": "koboldcpp-nocuda.exe",
+ "binary_bytes": 91170762,
+ "ram_mb": 16379
+}

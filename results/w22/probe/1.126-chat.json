@@ -1,0 +1,129 @@
+{
+ "ollama_generate_load": {
+  "status": 200,
+  "seconds": 1.03,
+  "body": {
+   "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+   "created_at": "2026-12-22T11:44:07.325783+00:00",
+   "response": "当然，我可以帮助你回答问题或提供信息。请告诉我你需要什么帮助，或者你最近遇到什么问题。无论是学术问题、生活问题还是工作问题，我都乐意为你提供帮助。请随时提问！",
+   "done": true,
+   "done_reason": "stop",
+   "context": [
+    151644,
+    872,
+    198,
+    151644,
+    77091,
+    198,
+    103942,
+    3837,
+    109944,
+    100364,
+    56568,
+    102104,
+    86119,
+    57191,
+    99553,
+    27369,
+    1773,
+    14880,
+    106525,
+    112735,
+    99245,
+    100364,
+    3837,
+    100631,
+    56568,
+    104044,
+    104011,
+    99245,
+    86119,
+    1773,
+    102215,
+    104380,
+    86119,
+    5373,
+    99424,
+    86119,
+    99998,
+    99257,
+    86119,
+    3837,
+    107108,
+    115590,
+    106184,
+    99553,
+    100364,
+    1773,
+    14880,
+    102422,
+    107666,
+    6313
+   ],
+   "total_duration": 1,
+   "load_duration": 1,
+   "prompt_eval_count": 6,
+   "prompt_eval_duration": 1,
+   "eval_count": 45,
+   "eval_duration": 1
+  }
+ },
+ "ollama_chat_load": {
+  "status": 200,
+  "seconds": 0.8,
+  "body": {
+   "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+   "created_at": "2026-12-22T11:44:08.125599+00:00",
+   "message": {
+    "role": "assistant",
+    "content": "当然可以。请告诉我您需要了解的内容，我将尽力为您解答。请问您有什么问题或者需要了解什么方面的知识？请具体说明一下。"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 1,
+   "load_duration": 1,
+   "prompt_eval_count": 3,
+   "prompt_eval_duration": 1,
+   "eval_count": 33,
+   "eval_duration": 1
+  }
+ },
+ "ollama_generate_format": {
+  "status": 200,
+  "response": "New York City is a big city in the United States.",
+  "valid_json_with_keys": false
+ },
+ "ollama_generate_raw_False": {
+  "status": 200,
+  "response": "One, two, three, four,",
+  "prompt_eval_count": 14
+ },
+ "ollama_generate_raw_True": {
+  "status": 200,
+  "response": "One, two, three, four,",
+  "prompt_eval_count": 14
+ },
+ "ollama_num_predict_-1": {
+  "status": 200,
+  "eval_count": 0,
+  "done_reason": "length",
+  "content": ""
+ },
+ "tool_call_max_tokens_12": {
+  "status": 200,
+  "finish_reason": "length",
+  "content": "[\n{\n\"id\": \"call_001\",\n\"type",
+  "tool_calls": []
+ },
+ "tool_call_max_tokens_200": {
+  "status": 200,
+  "finish_reason": "length",
+  "content": "[\n{\n\"id\": \"call_001\",\n\"type\": \"function\",\n\"function\": {\n\"name\": \"save_note\",\n\"arguments\": {\n\"text\": \"A lighthouse stands tall, its beacon shining bright. The sea around it is calm, and the lighthouse keeper watches over the waters with care. The lighthouse is a symbol of trust and reliability, a beacon of hope in the darkest of times. The lighthouse is a place where the sea meets the sky, a place where the past meets the present. The lighthouse is a place where the past meets the present, a place where the future meets the present. The lighthouse is a place where the past meets the present, a place where the future meets the present. The lighthouse is a place where the past meets the present, a place where the future meets the present. The lighthouse is a place where the past meets the present, a place where the future meets the present. The lighthouse is a",
+  "tool_calls": []
+ },
+ "lite": {
+  "bytes": 1899903,
+  "litever": "362",
+  "branch_turn_button": false
+ }
+}
