@@ -1,5 +1,5 @@
 name: tess-install-macports
-# MacPorts is not preinstalled on GitHub's macOS runners: install the official .pkg, then port install tesseract. (rev 2)
+# MacPorts is not preinstalled on GitHub's macOS runners: install the official .pkg, then port install tesseract. (rev 3)
 on:
   push:
     branches: [tesseract-556]
