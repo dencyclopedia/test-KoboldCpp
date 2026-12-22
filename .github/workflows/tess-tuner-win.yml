@@ -1,4 +1,4 @@
-name: tess-tuner-win
+name: tess-tuner-win # rev 2
 on:
   push:
     branches: [tesseract-556]

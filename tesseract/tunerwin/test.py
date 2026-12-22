@@ -46,7 +46,7 @@ def par(i):
     r['made'] = [x.get('made'), y.get('made')]; r['cmds_same'] = x.get('commands') == y.get('commands'); return r
 with ThreadPoolExecutor(2) as ex2: R['parity'] = list(ex2.map(par, range(len(todo))))
 if shutil.which('pwsh'):
-    rc, o, s = run(['pwsh', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', K + r'\files\tuner.ps1', 'tune', imgs[0], '-o', W + r'\ps7', '--no-open']); R['pwsh7'] = [rc, s, same(W + r'\ps7', W + r'\ps0'), o[-600:]]
+    rc, o, s = run(['pwsh', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', K + r'\files\tuner.ps1', 'tune', imgs[0], '-o', W + r'\ps7', '--no-open']); R['pwsh7'] = [rc, s, same(W + r'\ps7', W + r'\ps0'), o[-600:]]; f = [x for x in todo if '100%' in x][0]; rc, o, s = run(['pwsh', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', K + r'\files\tuner.ps1', 'tune', f, '-o', W + r'\ps7b', '--no-open']); R['pwsh7_odd'] = [rc, s, same(W + r'\ps7b', W + f'\\ps{todo.index(f)}'), o[-600:]]; log('pwsh7', R['pwsh7'][:3], R['pwsh7_odd'][:3])
 
 # 3. start files, the way Explorer starts them: cmd.exe /c ""script" args", a path without spaces is NOT quoted
 def cmdfile(kit, name, arg='', inp='\n\n\n', extra=''):
@@ -74,7 +74,7 @@ log('parity same', sum(r['same'] is True for r in R['parity']), 'of', len(R['par
 for r in R['start']: log(r['kit'], r['img'], r['rc'], r['made'], r['same_as_direct'])
 
 # 6. screenshots of real windows: double-click via Explorer
-def windows(): return {h: t for h, t in top_windows()}
+def windows(): return {w[0]: w[1] for w in top_windows() if w[1]}
 def show(name, cmdline, wait, keep=False):
     minimize_all(); b = windows(); subprocess.Popen(cmdline, creationflags=subprocess.CREATE_NEW_CONSOLE); time.sleep(wait)
     new = [(h, t) for h, t in windows().items() if h not in b]; log(name, 'new windows', new)
