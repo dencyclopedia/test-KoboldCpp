@@ -1,6 +1,6 @@
 ***
 Welcome to KoboldCpp - Version 1.127
-Loading Chat Completions Adapter: C:\Users\runneradmin\AppData\Local\Temp\_MEI91682\kcpp_adapters\AutoGuess.json
+Loading Chat Completions Adapter: C:\Users\runneradmin\AppData\Local\Temp\_MEI76882\kcpp_adapters\AutoGuess.json
 Chat Completions Adapter Loaded
 No GPU or CPU backend was selected. Trying to assign one for you automatically...
 Unable to detect VRAM.
@@ -8,9 +8,9 @@ Auto Selected Default Backend (flag=0)
 
 Unable to detect VRAM.
 No GPU backend found, or could not automatically determine GPU layers. You may prefer to set layers manually.
-System: Windows 10.0.26100 AMD64 AMD64 Family 26 Model 2 Stepping 1, AuthenticAMD
+System: Windows 10.0.26100 AMD64 Intel64 Family 6 Model 106 Stepping 6, GenuineIntel
 Unable to determine GPU Memory
-Detected Available RAM: 13482 MB
+Detected Available RAM: 13257 MB
 Initializing dynamic library: koboldcpp_default.dll
 Loaded shared common library: koboldcpp_common.dll
 ==========
@@ -140,7 +140,7 @@ resolve_fused_ops: fused DeepSeek V4 HC comb enabled
 resolve_fused_ops: fused DeepSeek V4 HC post enabled
 sched_reserve:        CPU compute buffer size =   323.58 MiB
 sched_reserve: graph: nodes = 825, splits = 1, input objects = 4, input tensors = 9
-sched_reserve: reserve took 2.22 ms, sched copies = 1
+sched_reserve: reserve took 3.52 ms, sched copies = 1
 attach_threadpool: call
 Load Text Model OK: True
 Chat completion heuristic: ChatML (Qwen 2.5 based)
@@ -178,4 +178,4 @@ Threadpool set to 2 threads and 2 blasthreads...
 This architecture has explicitly disabled the BOS token - if you need it, you must add it manually.
 Starting model warm up, please wait a moment...
 
-[12:51:41] CtxLimit:38/16384, Init:0.00s, Processed:17 in 0.14s (122.30T/s), Generated:21/2048 in 0.33s (63.06T/s), Total:0.47s
+[14:00:08] CtxLimit:43/16384, Init:0.03s, Processed:17 in 0.22s (77.63T/s), Generated:26/2048 in 0.82s (31.78T/s), Total:1.07s

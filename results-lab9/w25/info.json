@@ -2,7 +2,7 @@
  "lite_server": true,
  "browser": "159.0.4402.55",
  "lite-desktop": true,
- "lite_text": "New Session\nScenarios\nSave / Load\nSettings\nKoboldCpp 1.127\nWrite two short sentences about a lighthouse.\nA lighthouse is a structure that illuminates the sea and helps ships navigate safely through dangerous waters.\nContext Undo Redo Retry Branch Add File\nAllow Editing\n\nGroup\n68/86004\nGenerate\nMore\nLast request served by Custom Endpoint using koboldcpp/qwen2.5-0.5b-instruct-q4_k_m in 0.7 seconds. \u00b7 Context: 38 / 16k (0%)",
+ "lite_text": "New Session\nScenarios\nSave / Load\nSettings\nKoboldCpp 1.127\nWrite two short sentences about a lighthouse.\nA lighthouse is a structure used to light up the sea and protect ships from dangers such as pirates or other maritime threats.\nContext Undo Redo Retry Branch Add File\nAllow Editing\n\nGroup\n68/86004\nGenerate\nMore\nLast request served by Custom Endpoint using koboldcpp/qwen2.5-0.5b-instruct-q4_k_m in 1.2 seconds. \u00b7 Context: 43 / 16k (0%)",
  "kokoro-1.127_server_answers": false,
  "kokoro-1.127": true,
  "kokoro-1.126.2_server_answers": true,
