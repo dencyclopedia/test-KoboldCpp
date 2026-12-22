@@ -1,0 +1,14 @@
+{
+ "lite_server": true,
+ "browser": "159.0.8154.59",
+ "lite_error": "pbg flex\"></div> from <div id=\"welcomecontainer\" class=\"popupcontainer flex\">\u2026</div> subtree intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div class=\"popupbg flex\"></div> from <div id=\"welcomecontainer\" class=\"popupcontainer flex\">\u2026</div> subtree intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    57 \u00d7 waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div class=\"popupbg flex\"></div> from <div id=\"welcomecontainer\" class=\"popupcontainer flex\">\u2026</div> subtree intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n\n",
+ "launcher_running": true,
+ "launcher_exit": 0,
+ "launcher": true,
+ "kokoro-1.127_server_answers": true,
+ "kokoro-1.127_exit": 0,
+ "kokoro-1.127": true,
+ "kokoro-1.126.2_server_answers": true,
+ "kokoro-1.126.2_exit": 0,
+ "kokoro-1.126.2": true
+}
