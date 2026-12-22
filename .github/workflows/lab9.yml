@@ -1,0 +1,36 @@
+# lab9: desktop screenshots of 1.127 on Windows and macOS (scripts/os_shots.py).
+name: lab9
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+env: { REL: "https://github.com/LostRuins/koboldcpp/releases/download", PYTHONUTF8: "1" }
+jobs:
+  shots:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-2025, id: w25, main: koboldcpp-nocuda.exe }
+          - { os: macos-15, id: mac15, main: koboldcpp-mac-arm64 }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    defaults: { run: { shell: bash } }
+    env: { OUT: "results-lab9/${{ matrix.id }}", MAIN: "${{ matrix.main }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          pip install -q playwright pyautogui pygetwindow pillow; mkdir -p models b127 b126 "$OUT"
+          curl -sSfLo models/qwen2.5-0.5b-instruct-q4_k_m.gguf https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/main/qwen2.5-0.5b-instruct-q4_k_m.gguf
+          curl -sSfLo models/Kokoro_no_espeak_Q4.gguf https://huggingface.co/koboldcpp/tts/resolve/main/Kokoro_no_espeak_Q4.gguf
+          curl -sSfLo "b127/$MAIN" "$REL/v1.127/$MAIN"; curl -sSfLo "b126/$MAIN" "$REL/v1.126.2/$MAIN"; chmod +x b127/* b126/*
+      - if: runner.os == 'Windows'
+        shell: pwsh
+        run: try { Set-DisplayResolution -Width 1920 -Height 1080 -Force } catch { "resolution: $_" }
+      - run: python scripts/os_shots.py "b127/$MAIN" "b126/$MAIN" models "$OUT"
+      - if: always()
+        run: |
+          rm -rf "$OUT"/work-*
+          git config user.name "kcpp-lab"; git config user.email "lab@users.noreply.github.com"
+          git add results-lab9 && git commit -qm "lab9 results ${{ matrix.id }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i*5)); done
