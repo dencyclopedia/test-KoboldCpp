@@ -1,10 +1,8 @@
 item,bytes,note
-tesseract-5.5.5-install,278269845,/opt/tess555 built from source (bin+lib+include)
+tesseract-5.5.6-install,289228626,/opt/tess556 built from source (bin+lib+include)
 tesseract-model-eng-tessdata_fast,4113088,eng.traineddata
 tesseract-model-eng-tessdata,23466654,eng.traineddata
 tesseract-model-eng-tessdata_best,15400601,eng.traineddata
-easyocr-default-pip-download,3151446060,all wheels 'pip download easyocr' fetches (CUDA torch on Linux)
-easyocr-cpu-site-packages,1405008107,site-packages growth: torch+torchvision CPU wheels then easyocr
+easyocr-default-pip-download,3293632219,all wheels 'pip download easyocr' fetches (CUDA torch on Linux)
+easyocr-cpu-site-packages,1457377005,site-packages growth: torch+torchvision CPU wheels then easyocr
 easyocr-models-en,98296327,~/.EasyOCR/model after Reader(['en']) (detector + english recogniser)
-paddleocr-site-packages,1331604525,site-packages growth: paddlepaddle (CPU) + paddleocr
-paddleocr-models-en,139163791,~/.paddlex/official_models after PaddleOCR(lang='en') default det+rec
