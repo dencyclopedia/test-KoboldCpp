@@ -26,7 +26,8 @@ jobs:
           curl -sSfLo "b127/$MAIN" "$REL/v1.127/$MAIN"; curl -sSfLo "b126/$MAIN" "$REL/v1.126.2/$MAIN"; chmod +x b127/* b126/*
       - if: runner.os == 'Windows'
         shell: pwsh
-        run: try { Set-DisplayResolution -Width 1920 -Height 1080 -Force } catch { "resolution: $_" }
+        run: |
+          try { Set-DisplayResolution -Width 1920 -Height 1080 -Force } catch { "resolution: $_" }
       - run: python scripts/os_shots.py "b127/$MAIN" "b126/$MAIN" models "$OUT"
       - if: always()
         run: |

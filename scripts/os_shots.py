@@ -49,7 +49,7 @@ def console(name, binary, version, port):
         subprocess.Popen(['cmd', '/c', 'start', '', 'conhost.exe', 'cmd', '/c', bat])
     else:
         sh = os.path.join(OUT, f'run-{version}.command')
-        open(sh, 'w').write(f'#!/bin/bash\ncd "{d}"\nclear\nPS4="$ "; set -x\n./{cmd}\n{{ set +x; }} 2>/dev/null; echo "exit code: $?"\n')
+        open(sh, 'w').write(f'#!/bin/bash\ncd "{d}"\nclear\nPS4="$ "; set -x\n./{cmd}\n{{ r=$?; set +x; }} 2>/dev/null; echo "exit code: $r"\n')
         os.chmod(sh, 0o755)
         subprocess.Popen(['open', '-a', 'Terminal', sh])
     info[name + '_server_answers'] = up(port, 45)
