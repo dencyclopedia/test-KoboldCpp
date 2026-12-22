@@ -51,3 +51,4 @@ jobs:
           git add bench/accuracy/results/timing
           git commit -q -m "bench/accuracy: timing results from run ${{ github.run_id }}" || exit 0
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i*7)); done
+# re-run: images added
