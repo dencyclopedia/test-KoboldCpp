@@ -1,0 +1,65 @@
+***
+Welcome to KoboldCpp - Version 1.127
+Loading Chat Completions Adapter: /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI0000b00aHfna94/kcpp_adapters/AutoGuess.json
+Chat Completions Adapter Loaded
+Downloading http://127.0.0.1:6150/model.gguf
+
+12/22 12:09:42 [[1;31mERROR[0m] CUID#8 - Download aborted. URI=http://127.0.0.1:6150/model.gguf
+Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf
+  -> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 246415360-277872639/491400032, Response: 0-491400031/491400032
+
+12/22 12:09:42 [[1;31mERROR[0m] CUID#9 - Download aborted. URI=http://127.0.0.1:6150/model.gguf
+Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf
+  -> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 123731968-155189247/491400032, Response: 0-491400031/491400032
+
+12/22 12:09:42 [[1;31mERROR[0m] CUID#10 - Download aborted. URI=http://127.0.0.1:6150/model.gguf
+Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf
+  -> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 369098752-400556031/491400032, Response: 0-491400031/491400032
+
+12/22 12:09:42 [[1;31mERROR[0m] CUID#11 - Download aborted. URI=http://127.0.0.1:6150/model.gguf
+Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf
+  -> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 61865984-93323263/491400032, Response: 0-491400031/491400032
+
+12/22 12:09:42 [[1;31mERROR[0m] CUID#12 - Download aborted. URI=http://127.0.0.1:6150/model.gguf
+Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf
+  -> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 185597952-216006655/491400032, Response: 0-491400031/491400032
+
+12/22 12:09:42 [[1;31mERROR[0m] CUID#14 - Download aborted. URI=http://127.0.0.1:6150/model.gguf
+Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf
+  -> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 430964736-461373439/491400032, Response: 0-491400031/491400032
+
+12/22 12:09:42 [[1;31mERROR[0m] CUID#22 - Download aborted. URI=http://127.0.0.1:6150/model.gguf
+Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf
+  -> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 461373440-491400031/491400032, Response: 0-491400031/491400032
+
+12/22 12:09:42 [[1;31mERROR[0m] CUID#21 - Download aborted. URI=http://127.0.0.1:6150/model.gguf
+Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf
+  -> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 400556032-461373439/491400032, Response: 0-491400031/491400032
+
+12/22 12:09:42 [[1;31mERROR[0m] CUID#20 - Download aborted. URI=http://127.0.0.1:6150/model.gguf
+Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf
+  -> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 338690048-400556031/491400032, Response: 0-491400031/491400032
+
+12/22 12:09:42 [[1;31mERROR[0m] CUID#19 - Download aborted. URI=http://127.0.0.1:6150/model.gguf
+Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf
+  -> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 277872640-308281343/491400032, Response: 0-491400031/491400032
+
+12/22 12:09:42 [[1;31mERROR[0m] CUID#18 - Download aborted. URI=http://127.0.0.1:6150/model.gguf
+Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf
+  -> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 216006656-277872639/491400032, Response: 0-491400031/491400032
+
+12/22 12:09:42 [[1;31mERROR[0m] CUID#17 - Download aborted. URI=http://127.0.0.1:6150/model.gguf
+Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf
+  -> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 155189248-308281343/491400032, Response: 0-491400031/491400032
+
+12/22 12:09:42 [[1;31mERROR[0m] CUID#16 - Download aborted. URI=http://127.0.0.1:6150/model.gguf
+Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf
+  -> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 93323264-155189247/491400032, Response: 0-491400031/491400032
+
+12/22 12:09:42 [[1;31mERROR[0m] CUID#15 - Download aborted. URI=http://127.0.0.1:6150/model.gguf
+Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf
+  -> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 31457280-93323263/491400032, Response: 0-491400031/491400032
+
+12/22 12:09:42 [[1;31mERROR[0m] CUID#13 - Download aborted. URI=http://127.0.0.1:6150/model.gguf
+Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf
+  -> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 308281344-491400031/491400032, Response: 0-491400031/491400032

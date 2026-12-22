@@ -1,0 +1,43 @@
+{
+ "case": "fail-not-gguf",
+ "machine": "126",
+ "run": ".",
+ "args": [
+  "--model",
+  "results/mac15/lab/126/_files/not-a-model.gguf"
+ ],
+ "started": "2026-12-22T11:37:46+0000",
+ "start": {
+  "ready": false,
+  "exit_code": 3,
+  "seconds": 5.91
+ },
+ "peak_rss_mb": 47.5,
+ "log_lines": [
+  "Unable to determine GPU Memory",
+  "Unable to determine available RAM",
+  "Initializing dynamic library: koboldcpp_default.so",
+  "Namespace(usecuda=None, usevulkan=None, usecpu=False, model=['results/mac15/lab/126/_files/not-a-model.gguf'], model_param='results/mac15/lab/126/_files/not-a-model.gguf', config=None, contextsize=16384, gpulayers=200, host='', launch=False, tensor_split=None, threads=1, port=49364, port_param=49364, version=False, agent=False, agentload='', analyze='', autofit=False, autofitpadding=1024, batchsize=512, ubatchsize=-1, benchmark=None, blasthreads=0, chatcompletionsadapter='AutoGuess', cli=False, debugmode=0, defaultgenamt=2048, device='', downloaddir='', draftamount=4, draftgpulayers=999, draftgpusplit=None, draftmodel='', enableguidance=False, exportconfig='', exporttemplate='', failsafe=False, foreground=False, gendefaults='', gendefaultsoverwrite=False, genlimit=0, highpriority=False, ignoremissing=False, jinja=False, jinja_kwargs='', jinjatemplate='', jinjathink='default', lora=None, loramult=1.0, lowvram=False, no_op_offload=False, maingpu=-1, maxrequestsize=32, mcpfile='', mmproj='', mmprojcpu=False, lazy_mode='auto', moe_cache_mib=0, moecpu=0, ffncpu=0, moeexperts=-1, multiplayer=False, nocertify=False, nofastforward=False, noflashattention=False, noavx2=False, nobostoken=False, nommq=False, nomodel=False, noshift=False, noswa=False, onready='', allow_config_onready=False, overridekv='', overridenativecontext=0, overridetensors='', parallelrequests=1, paralleltotalcontext=0, password=None, preloadstory='', prompt='', quantkv='f16', queuelimit=10, quiet=False, ratelimit=0, reasoningeffort='default', remotetunnel=False, ropeconfig=[0.0, 10000.0], savedatafile='', singleinstance=False, smartcache=0, smartcontext=False, splitmode='layer', ssl=None, swapadding=0, unpack='', usemtp=False, usemlock=False, usemmap=False, usedirectio=False, visionmaxres=1024, visionmaxtokens=-1, visionmintokens=-1, websearch=False, showgui=False, skiplauncher=True, hordemodelname='', hordeworkername='', hordekey='', hordemaxctx=0, hordegenlen=0, beavernetkey='', sdaudiovae='', sdclamped=0, sdclampedsoft=0, sdclip1='', sdclip2='', sdclipdevice=-2, sdconvdirect='off', sdflashattention=False, sdlora=[], sdloramult=[1.0], sdmaingpu=None, sdmodel='', sdoffloadcpu=False, sdphotomaker='', sdquant=0, sdllm='', sdthreads=0, sdtiledvae=512, sdupscaler='', sdvae='', sdvaeauto=False, sdvaedevice=-1, sdvramlimit=0, transcribemodel='', transcribealigner='', ttsmodel='', ttswavtokenizer='', ttsgpu=False, ttsmaxlen=8192, ttsthreads=0, ttsdir='', musicllm='', musicembeddings='', musicdiffusion='', musicvae='', musiclowvram=False, embeddingsmodel='', embeddingsmaxctx=4096, embeddingsgpu=False, rpcmode='disabled', rpcport=5551, rpchost='0.0.0.0', rpcdevice='', rpccache='', rpctargets='', admin=False, adminpassword=None, admindir='', adminunloadtimeout=0, routermode=False, reqtimeout=600, autoswapmode=False, autoswapthreshold=256, baseconfig='', hordeconfig=None, sdconfig=None, whispermodel=None, noblas=False, nommap=False, nopipelineparallel=False, pipelineparallel=False, sdnotile=False, sdt5xxl=None, sdvaecpu=False, sdclipgpu=False, forceversion=False, sdgendefaults=False, flashattention=False, useswa=False, multiuser=None, testmemory=False, run_bundled_agent=False, agent_base_url=None, agent_api_key=None, agent_disable_view_image=False, proxy_port=None)",
+  "load_model: error: invalid or unsupported model file '/Users/runner/work/test-KoboldCpp/test-KoboldCpp/results/mac15/lab/126/_files/not-a-model.gguf'",
+  "Load Text Model OK: False"
+ ],
+ "log_tail": [
+  "***",
+  "Welcome to KoboldCpp - Version 1.126.2",
+  "Loading Chat Completions Adapter: /private/var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/_MEI00001224T4jK5V/kcpp_adapters/AutoGuess.json",
+  "Chat Completions Adapter Loaded",
+  "MacOS detected: Auto GPU layers set to maximum",
+  "System: Darwin Darwin Kernel Version 24.6.0: Sun Oct 11 23:44:11 PDT 2026; root:xnu-11417.140.69.713.47~2/RELEASE_ARM64_VMAPPLE arm64 arm",
+  "Unable to determine GPU Memory",
+  "Unable to determine available RAM",
+  "Initializing dynamic library: koboldcpp_default.so",
+  "==========",
+  "Namespace(usecuda=None, usevulkan=None, usecpu=False, model=['results/mac15/lab/126/_files/not-a-model.gguf'], model_param='results/mac15/lab/126/_files/not-a-model.gguf', config=None, contextsize=16384, gpulayers=200, host='', launch=False, tensor_split=None, threads=1, port=49364, port_param=49364, version=False, agent=False, agentload='', analyze='', autofit=False, autofitpadding=1024, batchsize=512, ubatchsize=-1, benchmark=None, blasthreads=0, chatcompletionsadapter='AutoGuess', cli=False, debugmode=0, defaultgenamt=2048, device='', downloaddir='', draftamount=4, draftgpulayers=999, draftgpusplit=None, draftmodel='', enableguidance=False, exportconfig='', exporttemplate='', failsafe=False, foreground=False, gendefaults='', gendefaultsoverwrite=False, genlimit=0, highpriority=False, ignoremissing=False, jinja=False, jinja_kwargs='', jinjatemplate='', jinjathink='default', lora=None, loramult=1.0, lowvram=False, no_op_offload=False, maingpu=-1, maxrequestsize=32, mcpfile='', mmproj='', mmprojcpu=False, lazy_mode='auto', moe_cache_mib=0, moecpu=0, ffncpu=0, moeexperts=-1, multiplayer=False, nocertify=False, nofastforward=False, noflashattention=False, noavx2=False, nobostoken=False, nommq=False, nomodel=False, noshift=False, noswa=False, onready='', allow_config_onready=False, overridekv='', overridenativecontext=0, overridetensors='', parallelrequests=1, paralleltotalcontext=0, password=None, preloadstory='', prompt='', quantkv='f16', queuelimit=10, quiet=False, ratelimit=0, reasoningeffort='default', remotetunnel=False, ropeconfig=[0.0, 10000.0], savedatafile='', singleinstance=False, smartcache=0, smartcontext=False, splitmode='layer', ssl=None, swapadding=0, unpack='', usemtp=False, usemlock=False, usemmap=False, usedirectio=False, visionmaxres=1024, visionmaxtokens=-1, visionmintokens=-1, websearch=False, showgui=False, skiplauncher=True, hordemodelname='', hordeworkername='', hordekey='', hordemaxctx=0, hordegenlen=0, beavernetkey='', sdaudiovae='', sdclamped=0, sdclampedsoft=0, sdclip1='', sdclip2='', sdclipdevice=-2, sdconvdirect='off', sdflashattention=False, sdlora=[], sdloramult=[1.0], sdmaingpu=None, sdmodel='', sdoffloadcpu=False, sdphotomaker='', sdquant=0, sdllm='', sdthreads=0, sdtiledvae=512, sdupscaler='', sdvae='', sdvaeauto=False, sdvaedevice=-1, sdvramlimit=0, transcribemodel='', transcribealigner='', ttsmodel='', ttswavtokenizer='', ttsgpu=False, ttsmaxlen=8192, ttsthreads=0, ttsdir='', musicllm='', musicembeddings='', musicdiffusion='', musicvae='', musiclowvram=False, embeddingsmodel='', embeddingsmaxctx=4096, embeddingsgpu=False, rpcmode='disabled', rpcport=5551, rpchost='0.0.0.0', rpcdevice='', rpccache='', rpctargets='', admin=False, adminpassword=None, admindir='', adminunloadtimeout=0, routermode=False, reqtimeout=600, autoswapmode=False, autoswapthreshold=256, baseconfig='', hordeconfig=None, sdconfig=None, whispermodel=None, noblas=False, nommap=False, nopipelineparallel=False, pipelineparallel=False, sdnotile=False, sdt5xxl=None, sdvaecpu=False, sdclipgpu=False, forceversion=False, sdgendefaults=False, flashattention=False, useswa=False, multiuser=None, testmemory=False, run_bundled_agent=False, agent_base_url=None, agent_api_key=None, agent_disable_view_image=False, proxy_port=None)",
+  "==========",
+  "Loading Text Model: /Users/runner/work/test-KoboldCpp/test-KoboldCpp/results/mac15/lab/126/_files/not-a-model.gguf",
+  "load_model: error: invalid or unsupported model file '/Users/runner/work/test-KoboldCpp/test-KoboldCpp/results/mac15/lab/126/_files/not-a-model.gguf'",
+  "Load Text Model OK: False",
+  "Could not load text model: /Users/runner/work/test-KoboldCpp/test-KoboldCpp/results/mac15/lab/126/_files/not-a-model.gguf"
+ ],
+ "finished": "2026-12-22T11:37:52+0000"
+}

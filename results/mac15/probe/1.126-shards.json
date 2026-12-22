@@ -1,0 +1,43 @@
+{
+ "shards_together": {
+  "exit": null,
+  "status": 200,
+  "text": [
+   {
+    "text": ", there was a little girl named Lily. She loved",
+    "tool_calls": [],
+    "finish_reason": "length",
+    "logprobs": null,
+    "prompt_tokens": 5,
+    "completion_tokens": 12
+   }
+  ],
+  "log": [
+   "llama_model_loader: additional 2 GGUFs metadata loaded.",
+   "sched_reserve: graph: nodes = 195, splits = 65, input objects = 4, input tensors = 9"
+  ]
+ },
+ "shards_apart_no_flag": {
+  "exit": 3,
+  "status": null,
+  "text": null,
+  "log": [
+   "Loading Text Model: /Users/runner/work/test-KoboldCpp/test-KoboldCpp/results/mac15/probe/tmp-shards-1.126/disk1/stories15M-q8_0-00001-of-00003.gguf",
+   "gguf_init_from_file: failed to open GGUF file '/Users/runner/work/test-KoboldCpp/test-KoboldCpp/results/mac15/probe/tmp-shards-1.126/disk1/stories15M-q8_0-00002-of-00003.gguf' (No such file or directory)",
+   "llama_model_load: error loading model: llama_model_loader: failed to load GGUF split from /Users/runner/work/test-KoboldCpp/test-KoboldCpp/results/mac15/probe/tmp-shards-1.126/disk1/stories15M-q8_0-00002-of-00003.gguf",
+   "gpttype_load_model: error: failed to load model '/Users/runner/work/test-KoboldCpp/test-KoboldCpp/results/mac15/probe/tmp-shards-1.126/disk1/stories15M-q8_0-00001-of-00003.gguf'",
+   "Could not load text model: /Users/runner/work/test-KoboldCpp/test-KoboldCpp/results/mac15/probe/tmp-shards-1.126/disk1/stories15M-q8_0-00001-of-00003.gguf"
+  ]
+ },
+ "shards_apart_with_ple": {
+  "exit": 2,
+  "status": null,
+  "text": null,
+  "log": [
+   "[--launch] [--tensor_split [Ratios] [[Ratios] ...]]",
+   "[--draftgpusplit [Ratios] [[Ratios] ...]]",
+   "[--splitmode [split mode]]",
+   "koboldcpp-mac-arm64: error: argument model_param: not allowed with argument --model/-m"
+  ]
+ }
+}

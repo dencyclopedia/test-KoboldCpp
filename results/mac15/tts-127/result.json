@@ -1,0 +1,63 @@
+{
+ "tiny-voca": {
+  "file_mb": 22.5,
+  "ready_s": 3.7,
+  "started": true,
+  "exit": null,
+  "speech": {
+   "short": {
+    "status": 200,
+    "chars": 12,
+    "seconds": [
+     2.38,
+     1.24,
+     1.21
+    ],
+    "audio_s": 0.94,
+    "rate": 24000,
+    "real_time_factor": 1.317,
+    "sha256": "aa5e60bdceb9e826ede1bc7a8f9f58aac7254c257f5ef1804dad54b057d9f929"
+   },
+   "medium": {
+    "status": 200,
+    "chars": 70,
+    "seconds": [
+     1.24,
+     1.26,
+     1.21
+    ],
+    "audio_s": 3.72,
+    "rate": 24000,
+    "real_time_factor": 0.332,
+    "sha256": "d42a2470a4b3e19c48cc5d884a744f7002a1f5464cb05950250dec0781f3c9ed"
+   },
+   "long": {
+    "status": 200,
+    "chars": 195,
+    "seconds": [
+     2.81,
+     3.33,
+     2.7
+    ],
+    "audio_s": 10.15,
+    "rate": 24000,
+    "real_time_factor": 0.277,
+    "sha256": "d3089bdbe8a89ac39fb7e1e9b3f15d03e5b40905ac2380a15fabeda0eb616183",
+    "transcribed_back": " Cobalt CPP runs language models on your own computer. It can also make pictures right down speech and read text aloud, and none of it needs an internet connection once the files are on your disk."
+   }
+  },
+  "voices": {
+   "status": "ok",
+   "voices": [
+    "kobo",
+    "cheery",
+    "sleepy",
+    "shouty",
+    "chatty",
+    "random",
+    "instruct"
+   ]
+  },
+  "peak_rss_mb": 0
+ }
+}

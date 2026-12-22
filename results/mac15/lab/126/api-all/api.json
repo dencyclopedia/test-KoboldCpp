@@ -1,0 +1,476 @@
+[
+ {
+  "method": "GET",
+  "path": "/api/v1/model",
+  "status": 200,
+  "ms": 1,
+  "response": {
+   "result": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m"
+  }
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/info/version",
+  "status": 200,
+  "ms": 0,
+  "response": {
+   "result": "1.2.5"
+  }
+ },
+ {
+  "method": "GET",
+  "path": "/api/extra/version",
+  "status": 200,
+  "ms": 1,
+  "response": {
+   "result": "KoboldCpp",
+   "version": "1.126.2",
+   "protected": false,
+   "llm": true,
+   "txt2img": false,
+   "vision": false,
+   "audio": false,
+   "transcribe": false,
+   "multiplayer": false,
+   "websearch": false,
+   "tts": false,
+   "embeddings": false,
+   "music": false,
+   "musicllm": false,
+   "musicfamily": "none",
+   "savedata": false,
+   "admin": 0,
+   "router": false,
+   "guidance": false,
+   "jinja": false,
+   "mcp": false,
+   "parallelrequests": 1,
+   "defaults_modified": false
+  }
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/config/max_context_length",
+  "status": 200,
+  "ms": 0,
+  "response": {
+   "value": 4096
+  }
+ },
+ {
+  "method": "GET",
+  "path": "/api/v1/config/max_length",
+  "status": 200,
+  "ms": 0,
+  "response": {
+   "value": 2048
+  }
+ },
+ {
+  "method": "POST",
+  "path": "/api/v1/generate",
+  "status": 200,
+  "ms": 2679,
+  "response": {
+   "results": [
+    {
+     "text": " Red, Blue, Green. Now, imagine you have a magical box that can change the colors of any object inside it",
+     "tool_calls": [],
+     "finish_reason": "length",
+     "logprobs": null,
+     "prompt_tokens": 4,
+     "completion_tokens": 24
+    }
+   ]
+  }
+ },
+ {
+  "method": "POST",
+  "path": "/api/extra/tokencount",
+  "status": 200,
+  "ms": 1,
+  "response": {
+   "value": 39,
+   "ids": [
+    151643,
+    38214,
+    374,
+    264,
+    2805,
+    3364,
+    911,
+    264,
+    326,
+    57909,
+    53416,
+    879,
+    13719,
+    264,
+    14888,
+    5662,
+    389,
+    279,
+    11321,
+    13,
+    9645,
+    279,
+    1790,
+    14311,
+    382,
+    785,
+    13458,
+    1030,
+    5823,
+    553,
+    6556,
+    13,
+    85504,
+    14858,
+    1495,
+    311,
+    279,
+    30184,
+    323
+   ],
+   "prompt": "Below is a short story about a lighthouse keeper who finds a strange machine on the beach. Write the next paragraph.\n\nThe storm had passed by morning. Mara walked down to the shore and"
+  }
+ },
+ {
+  "method": "POST",
+  "path": "/api/extra/tokenize",
+  "status": 200,
+  "ms": 1,
+  "response": {
+   "value": 3,
+   "ids": [
+    151643,
+    9707,
+    1879
+   ],
+   "prompt": "Hello world"
+  }
+ },
+ {
+  "method": "GET",
+  "path": "/api/extra/perf",
+  "status": 200,
+  "ms": 1,
+  "response": {
+   "last_process": 36.0,
+   "last_eval": 105.375,
+   "last_token_count": 24,
+   "last_input_count": 4,
+   "last_process_time": 0.14400000000000002,
+   "last_eval_time": 2.529,
+   "last_process_speed": 27.777777777777775,
+   "last_eval_speed": 9.489916963226571,
+   "last_seed": 939435,
+   "last_draft_success": 0,
+   "last_draft_failed": 0,
+   "total_gens": 1,
+   "stop_reason": 0,
+   "total_img_gens": 0,
+   "total_tts_gens": 0,
+   "total_transcribe_gens": 0,
+   "queue": 0,
+   "idle": 0,
+   "hordeexitcounter": -1,
+   "uptime": 6.065315008163452,
+   "idletime": 2.680684804916382,
+   "quiet": false
+  }
+ },
+ {
+  "method": "GET",
+  "path": "/v1/models",
+  "status": 200,
+  "ms": 1,
+  "response": {
+   "object": "list",
+   "data": [
+    {
+     "id": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+     "object": "model",
+     "created": 1797939438,
+     "owned_by": "koboldcpp",
+     "status": {
+      "value": "loaded"
+     },
+     "permission": [],
+     "root": "koboldcpp"
+    }
+   ]
+  }
+ },
+ {
+  "method": "POST",
+  "path": "/v1/completions",
+  "status": 200,
+  "ms": 3429,
+  "response": {
+   "id": "cmpl-A1417834",
+   "object": "text_completion",
+   "created": 1797939441,
+   "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+   "usage": {
+    "prompt_tokens": 4,
+    "completion_tokens": 24,
+    "total_tokens": 28
+   },
+   "choices": [
+    {
+     "text": " Red, Blue, Green. Now, imagine you have a magical box that can change the colors of any object inside it",
+     "index": 0,
+     "finish_reason": "length",
+     "logprobs": null
+    }
+   ]
+  }
+ },
+ {
+  "method": "POST",
+  "path": "/v1/chat/completions",
+  "status": 200,
+  "ms": 605,
+  "response": {
+   "id": "chatcmpl-A1544081",
+   "object": "chat.completion",
+   "created": 1797939442,
+   "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+   "usage": {
+    "prompt_tokens": 14,
+    "completion_tokens": 2,
+    "total_tokens": 16
+   },
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "OK",
+      "tool_calls": []
+     },
+     "finish_reason": "stop",
+     "logprobs": null
+    }
+   ]
+  }
+ },
+ {
+  "method": "POST",
+  "path": "/v1/chat/completions",
+  "status": 200,
+  "ms": 1010,
+  "response": {
+   "id": "chatcmpl-A4374610",
+   "object": "chat.completion",
+   "created": 1797939443,
+   "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+   "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 2,
+    "total_tokens": 31
+   },
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "4",
+      "tool_calls": []
+     },
+     "finish_reason": "stop",
+     "logprobs": null
+    }
+   ]
+  }
+ },
+ {
+  "method": "POST",
+  "path": "/v1/embeddings",
+  "status": 200,
+  "ms": 165,
+  "response": {
+   "object": "list",
+   "data": [
+    {
+     "object": "embedding",
+     "index": 0,
+     "embedding": []
+    }
+   ],
+   "model": "inactive",
+   "usage": {
+    "prompt_tokens": 0,
+    "total_tokens": 0
+   }
+  }
+ },
+ {
+  "method": "GET",
+  "path": "/api/tags",
+  "status": 200,
+  "ms": 1,
+  "response": {
+   "models": [
+    {
+     "name": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+     "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m:latest",
+     "modified_at": "2024-07-19T15:26:55.6122841+08:00",
+     "expires_at": "2055-06-04T19:06:25.5433636+08:00",
+     "size": 394998579,
+     "size_vram": 394998579,
+     "digest": "b5dc5e784f2a3ee1582373093acf69a2f4e2ac1710b253a001712b86a61f88bb",
+     "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "koboldcpp",
+      "families": [
+       "koboldcpp"
+      ],
+      "parameter_size": "128M",
+      "quantization_level": "Q4_0"
+     }
+    },
+    {
+     "name": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+     "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+     "modified_at": "2025-01-01T01:00:00.0000000+00:00",
+     "expires_at": "2069-01-01T01:00:00.0000000+00:00",
+     "size": 394998579,
+     "size_vram": 394998579,
+     "digest": "b5dc5e784f2a3ee1582373093acf69a2f4e2ac1710b253a001712b86a61f88bb",
+     "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "koboldcpp",
+      "families": [
+       "koboldcpp"
+      ],
+      "parameter_size": "128M",
+      "quantization_level": "Q4_0"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "method": "POST",
+  "path": "/api/generate",
+  "status": 200,
+  "ms": 833,
+  "response": {
+   "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+   "created_at": "2026-12-22T11:37:24.334088+00:00",
+   "response": "OK",
+   "done": true,
+   "done_reason": "stop",
+   "context": [
+    151644,
+    872,
+    198,
+    45764,
+    10402,
+    13,
+    151644,
+    77091,
+    198,
+    3925
+   ],
+   "total_duration": 1,
+   "load_duration": 1,
+   "prompt_eval_count": 9,
+   "prompt_eval_duration": 1,
+   "eval_count": 2,
+   "eval_duration": 1
+  }
+ },
+ {
+  "method": "POST",
+  "path": "/api/chat",
+  "status": 200,
+  "ms": 518,
+  "response": {
+   "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+   "created_at": "2026-12-22T11:37:24.852526+00:00",
+   "message": {
+    "role": "assistant",
+    "content": "OK"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 1,
+   "load_duration": 1,
+   "prompt_eval_count": 11,
+   "prompt_eval_duration": 1,
+   "eval_count": 2,
+   "eval_duration": 1
+  }
+ },
+ {
+  "method": "GET",
+  "path": "/sdapi/v1/sd-models",
+  "status": 200,
+  "ms": 1,
+  "response": []
+ },
+ {
+  "method": "GET",
+  "path": "/api/extra/true_max_context_length",
+  "status": 200,
+  "ms": 1,
+  "response": {
+   "value": 4096
+  }
+ },
+ {
+  "method": "GET",
+  "path": "/api/",
+  "status": 200,
+  "ms": 6,
+  "response": "1777543 chars"
+ },
+ {
+  "method": "GET",
+  "path": "/swagger.json",
+  "status": 404,
+  "ms": 1,
+  "response": "194 chars"
+ },
+ {
+  "method": "GET",
+  "path": "/",
+  "status": 200,
+  "ms": 3,
+  "response": "1859669 chars"
+ },
+ {
+  "method": "GET",
+  "path": "/does-not-exist",
+  "status": 404,
+  "ms": 1,
+  "response": "Error: KoboldCpp HTTP Server is running, but this endpoint does not exist. Please check the URL and METHOD.<br><a href=\"/api\">[Read API documentation here]</a><br><br>Current path: /does-not-exist"
+ },
+ {
+  "method": "POST",
+  "path": "/api/extra/generate/stream (stream)",
+  "status": 200,
+  "ms": 2629,
+  "response": {
+   "sse_events": 17,
+   "first": "data: {\"token\": \" three\", \"finish_reason\": null}",
+   "last": "data: {\"token\": \"\", \"finish_reason\": \"length\"}"
+  }
+ },
+ {
+  "method": "POST",
+  "path": "/v1/chat/completions (stream)",
+  "status": 200,
+  "ms": 3709,
+  "response": {
+   "sse_events": 17,
+   "first": "data: {\"id\": \"chatcmpl-A5051524\", \"object\": \"chat.completion.chunk\", \"created\": 1797939447, \"model\": \"koboldcpp/qwen2.5-0.5b-instruct-q4_k_m\", \"choices\": [{\"ind",
+   "last": "data: [DONE]"
+  }
+ }
+]

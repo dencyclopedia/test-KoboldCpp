@@ -1,0 +1,89 @@
+{
+ "anthropic_default": {
+  "status": 200,
+  "seconds": 39.97,
+  "output_tokens": 344,
+  "stop_reason": "end_turn",
+  "blocks": [
+   {
+    "type": "thinking",
+    "chars": 894,
+    "end": "'t think I made any mistakes here. The answer should be 42.\n"
+   },
+   {
+    "type": "text",
+    "chars": 15,
+    "end": "\n\n17 + 25 = 42."
+   }
+  ]
+ },
+ "anthropic_enabled_budget_30": {
+  "status": 200,
+  "seconds": 7.27,
+  "output_tokens": 56,
+  "stop_reason": "end_turn",
+  "blocks": [
+   {
+    "type": "thinking",
+    "chars": 143,
+    "end": "nswer. Hmm\n(Reasoning budget exceeded)\nTime to respond now.\n"
+   },
+   {
+    "type": "text",
+    "chars": 14,
+    "end": "\n\n17 + 25 = 42"
+   }
+  ]
+ },
+ "anthropic_disabled": {
+  "status": 200,
+  "seconds": 3.59,
+  "output_tokens": 26,
+  "stop_reason": "end_turn",
+  "blocks": [
+   {
+    "type": "thinking",
+    "chars": 50,
+    "end": "\n(Reasoning budget exceeded)\nTime to respond now.\n"
+   },
+   {
+    "type": "text",
+    "chars": 14,
+    "end": "\n\n17 + 25 = 42"
+   }
+  ]
+ },
+ "responses_default": {
+  "status": 200,
+  "seconds": 47.65,
+  "output_tokens": 344,
+  "types": [
+   "message"
+  ]
+ },
+ "responses_effort_none": {
+  "status": 200,
+  "seconds": 3.94,
+  "output_tokens": 26,
+  "types": [
+   "message"
+  ]
+ },
+ "responses_effort_low": {
+  "status": 200,
+  "seconds": 23.68,
+  "output_tokens": 176,
+  "types": [
+   "message"
+  ]
+ },
+ "assistant_prefill": {
+  "status": 200,
+  "message": {
+   "role": "assistant",
+   "content": "\n\nThe answer is 42.",
+   "tool_calls": [],
+   "reasoning_content": " 42.\n"
+  }
+ }
+}

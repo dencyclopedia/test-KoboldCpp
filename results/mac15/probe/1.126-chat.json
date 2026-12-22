@@ -1,0 +1,92 @@
+{
+ "ollama_generate_load": {
+  "status": 200,
+  "seconds": 0.96,
+  "body": {
+   "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+   "created_at": "2026-12-22T12:00:28.609049+00:00",
+   "response": "你好！有什么可以帮助你的吗？",
+   "done": true,
+   "done_reason": "stop",
+   "context": [
+    151644,
+    872,
+    198,
+    151644,
+    77091,
+    198,
+    108386,
+    6313,
+    104139,
+    111728,
+    103929,
+    101037,
+    11319
+   ],
+   "total_duration": 1,
+   "load_duration": 1,
+   "prompt_eval_count": 6,
+   "prompt_eval_duration": 1,
+   "eval_count": 8,
+   "eval_duration": 1
+  }
+ },
+ "ollama_chat_load": {
+  "status": 200,
+  "seconds": 9.07,
+  "body": {
+   "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+   "created_at": "2026-12-22T12:00:37.681583+00:00",
+   "message": {
+    "role": "assistant",
+    "content": "为了更好地帮助您，我需要知道一些信息：您的问题是什么？您想了解什么方面的内容？您希望得到什么样的帮助？请详细描述您的需求。如果您能提供一些具体的信息，我会更加准确地为您提供帮助。请告诉我。 \n\n---\n\n对不起，我无法提供帮助。请告诉我您的问题或需要什么帮助。我会尽力提供支持。 \n\n---\n\n请继续提问，我会尽力提供帮助。"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 1,
+   "load_duration": 1,
+   "prompt_eval_count": 3,
+   "prompt_eval_duration": 1,
+   "eval_count": 86,
+   "eval_duration": 1
+  }
+ },
+ "ollama_generate_format": {
+  "status": 200,
+  "response": "New York City is a big city in the United States.",
+  "valid_json_with_keys": false
+ },
+ "ollama_generate_raw_False": {
+  "status": 200,
+  "response": "One, two, three, four,",
+  "prompt_eval_count": 14
+ },
+ "ollama_generate_raw_True": {
+  "status": 200,
+  "response": "One, two, three, four,",
+  "prompt_eval_count": 14
+ },
+ "ollama_num_predict_-1": {
+  "status": 200,
+  "eval_count": 0,
+  "done_reason": "length",
+  "content": ""
+ },
+ "tool_call_max_tokens_12": {
+  "status": 200,
+  "finish_reason": "length",
+  "content": "[\n{\n\"id\": \"call_001\",\n\"type",
+  "tool_calls": []
+ },
+ "tool_call_max_tokens_200": {
+  "status": 200,
+  "finish_reason": "length",
+  "content": "[\n{\n\"id\": \"call_001\",\n\"type\": \"function\",\n\"function\": {\n\"name\": \"save_note\",\n\"arguments\": {\n\"text\": \"A lighthouse stands tall, its beacon shining bright. The wind whispers secrets to the sea, and the moon casts a silver glow over the waters. The lighthouse keeper, with his lantern, watches over the sea, ensuring safe navigation for ships. The lighthouse is a symbol of trust and reliability, a beacon of hope in the darkest of times. The lighthouse is a testament to human ingenuity and the power of light. The lighthouse is a place where dreams come true, and the future is bright. The lighthouse is a symbol of hope and the promise of a better tomorrow. The lighthouse is a place where the sea meets the sky, and the ocean is a mirror of the sky. The lighthouse is a place where the sun and the moon meet, and the world is a reflection of the sky",
+  "tool_calls": []
+ },
+ "lite": {
+  "bytes": 1863301,
+  "litever": "362",
+  "branch_turn_button": false
+ }
+}

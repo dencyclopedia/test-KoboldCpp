@@ -1,0 +1,11 @@
+{
+ "machine": "127",
+ "os": "macOS-15.8.3-arm64-arm-64bit",
+ "python": "3.12.10",
+ "cpu_count": 3,
+ "processor": "arm",
+ "machine_arch": "arm64",
+ "binary": "koboldcpp-mac-arm64",
+ "binary_bytes": 74972400,
+ "ram_mb": 7168
+}

@@ -1,0 +1,89 @@
+{
+ "anthropic_default": {
+  "status": 200,
+  "seconds": 36.11,
+  "output_tokens": 344,
+  "stop_reason": "end_turn",
+  "blocks": [
+   {
+    "type": "thinking",
+    "chars": 894,
+    "end": "'t think I made any mistakes here. The answer should be 42.\n"
+   },
+   {
+    "type": "text",
+    "chars": 15,
+    "end": "\n\n17 + 25 = 42."
+   }
+  ]
+ },
+ "anthropic_enabled_budget_30": {
+  "status": 200,
+  "seconds": 41.47,
+  "output_tokens": 344,
+  "stop_reason": "end_turn",
+  "blocks": [
+   {
+    "type": "thinking",
+    "chars": 894,
+    "end": "'t think I made any mistakes here. The answer should be 42.\n"
+   },
+   {
+    "type": "text",
+    "chars": 15,
+    "end": "\n\n17 + 25 = 42."
+   }
+  ]
+ },
+ "anthropic_disabled": {
+  "status": 200,
+  "seconds": 31.57,
+  "output_tokens": 344,
+  "stop_reason": "end_turn",
+  "blocks": [
+   {
+    "type": "thinking",
+    "chars": 894,
+    "end": "'t think I made any mistakes here. The answer should be 42.\n"
+   },
+   {
+    "type": "text",
+    "chars": 15,
+    "end": "\n\n17 + 25 = 42."
+   }
+  ]
+ },
+ "responses_default": {
+  "status": 200,
+  "seconds": 35.44,
+  "output_tokens": 344,
+  "types": [
+   "message"
+  ]
+ },
+ "responses_effort_none": {
+  "status": 200,
+  "seconds": 35.91,
+  "output_tokens": 344,
+  "types": [
+   "message"
+  ]
+ },
+ "responses_effort_low": {
+  "status": 200,
+  "seconds": 33.96,
+  "output_tokens": 344,
+  "types": [
+   "message"
+  ]
+ },
+ "assistant_prefill": {
+  "status": 200,
+  "message": {
+   "role": "assistant",
+   "content": "\n\nThe answer is 42.",
+   "tool_calls": [],
+   "reasoning_content": " 42.\n"
+  }
+ }
+}

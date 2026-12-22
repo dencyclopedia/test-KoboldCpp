@@ -1,0 +1,13 @@
+Apple M1 (Virtual)
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+Executable=/Users/runner/work/test-KoboldCpp/test-KoboldCpp/b127/koboldcpp-mac-arm64
+Identifier=koboldcpp-mac-arm64-55554944d6b65310373a63bc9e0810c0677f6267
+Format=Mach-O thin (arm64)
+CodeDirectory v=20400 size=581269 flags=0x2(adhoc) hashes=18158+2 location=embedded
+Signature=adhoc
+Info.plist=not bound
+TeamIdentifier=not set
+Sealed Resources=none
+q: rejected

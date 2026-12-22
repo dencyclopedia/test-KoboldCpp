@@ -1,0 +1,65 @@
+{
+ "ollama_generate_load": {
+  "status": 200,
+  "seconds": 0.0,
+  "body": {
+   "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+   "created_at": "2026-12-22T12:01:14.770511+00:00",
+   "done": true,
+   "done_reason": "load",
+   "response": ""
+  }
+ },
+ "ollama_chat_load": {
+  "status": 200,
+  "seconds": 0.19,
+  "body": {
+   "model": "koboldcpp/qwen2.5-0.5b-instruct-q4_k_m",
+   "created_at": "2026-12-22T12:01:14.963822+00:00",
+   "done": true,
+   "done_reason": "load",
+   "message": {
+    "role": "assistant",
+    "content": ""
+   }
+  }
+ },
+ "ollama_generate_format": {
+  "status": 200,
+  "response": "{\"city\":\"Tokyo\",\"country\":\"Japan\"}",
+  "valid_json_with_keys": true
+ },
+ "ollama_generate_raw_False": {
+  "status": 200,
+  "response": "One, two, three, four,",
+  "prompt_eval_count": 14
+ },
+ "ollama_generate_raw_True": {
+  "status": 200,
+  "response": " five, six, seven, eight, nine, ten,",
+  "prompt_eval_count": 8
+ },
+ "ollama_num_predict_-1": {
+  "status": 200,
+  "eval_count": 16,
+  "done_reason": "stop",
+  "content": "Rain falls from the sky, creating a gentle, refreshing shower of water."
+ },
+ "tool_call_max_tokens_12": {
+  "status": 200,
+  "finish_reason": "length",
+  "content": "[\n{\n\"id\": \"call_001\",\n\"type",
+  "tool_calls": []
+ },
+ "tool_call_max_tokens_200": {
+  "status": 200,
+  "finish_reason": "length",
+  "content": "[\n{\n\"id\": \"call_001\",\n\"type\": \"function\",\n\"function\": {\n\"name\": \"save_note\",\n\"arguments\": {\n\"text\": \"A lighthouse stands tall, its beacon shining bright. The wind whispers secrets to the sea, and the moon casts a silver glow over the waters. The lighthouse keeper, with his lantern, watches over the sea, ensuring safe navigation for ships. The lighthouse is a symbol of trust and reliability, a beacon of hope in the darkest of times. The lighthouse is a testament to human ingenuity and the power of light. The lighthouse is a place where dreams come true, and the future is bright. The lighthouse is a symbol of hope and the promise of a better tomorrow. The lighthouse is a place where the sea meets the sky, and the ocean is a mirror of the sky. The lighthouse is a place where the sun and the moon meet, and the world is a reflection of the sky",
+  "tool_calls": []
+ },
+ "lite": {
+  "bytes": 1864488,
+  "litever": "362",
+  "branch_turn_button": true
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "transcribe_json": {
+  "status": 200,
+  "seconds": 40.79,
+  "content_type": "application/json",
+  "body": "{\"text\": \" And so my fellow Americans ask not what your country can do for you, ask what you can do for your country.\"}"
+ },
+ "transcribe_srt": {
+  "status": 200,
+  "seconds": 33.27,
+  "content_type": "application/json",
+  "body": "{\"text\": \" And so my fellow Americans ask not what your country can do for you, ask what you can do for your country.\"}"
+ },
+ "transcribe_verbose_json": {
+  "status": 200,
+  "seconds": 14.91,
+  "content_type": "application/json",
+  "body": "{\"text\": \" And so my fellow Americans ask not what your country can do for you, ask what you can do for your country.\"}"
+ },
+ "transcribe_include_srt": {
+  "status": 200,
+  "seconds": 14.48,
+  "content_type": "application/json",
+  "body": "{\"text\": \" And so my fellow Americans ask not what your country can do for you, ask what you can do for your country.\"}"
+ }
+}

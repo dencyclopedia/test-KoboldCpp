@@ -1,0 +1,53 @@
+{
+ "case": "fail-ctx-too-big",
+ "machine": "126",
+ "run": ".",
+ "args": [
+  "--model",
+  "models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "--contextsize",
+  "9999999"
+ ],
+ "started": "2026-12-22T11:37:58+0000",
+ "start": {
+  "ready": false,
+  "exit_code": 2,
+  "seconds": 1.1
+ },
+ "peak_rss_mb": 1.5,
+ "log_lines": [
+  "[--threads [threads]] [--version] [--agent]",
+  "[--blasthreads [threads]]",
+  "[--sdllm [filename]] [--sdthreads [threads]]",
+  "[--ttsmaxlen TTSMAXLEN] [--ttsthreads [threads]]",
+  "koboldcpp-mac-arm64: error: argument --contextsize/--ctx-size/-c: must be within [256, 524288]"
+ ],
+ "log_tail": [
+  "                           [--ttsmodel [filename]]",
+  "                           [--ttswavtokenizer [filename]] [--ttsgpu]",
+  "                           [--ttsmaxlen TTSMAXLEN] [--ttsthreads [threads]]",
+  "                           [--ttsdir [directory]] [--musicllm [filename]]",
+  "                           [--musicembeddings [filename]]",
+  "                           [--musicdiffusion [filename]]",
+  "                           [--musicvae [filename]] [--musiclowvram]",
+  "                           [--embeddingsmodel [filename]]",
+  "                           [--embeddingsmaxctx [amount]] [--embeddingsgpu]",
+  "                           [--rpcmode [disabled/connect/host]]",
+  "                           [--rpcport [portnumber] |",
+  "                           --rpctargets [remotehost1:port1,remotehost2:port2]]",
+  "                           [--rpchost [IP address]]",
+  "                           [--rpcdevice <dev1,dev2,..>]",
+  "                           [--rpccache <directory>] [--admin]",
+  "                           [--adminpassword [password]]",
+  "                           [--admindir [directory]]",
+  "                           [--adminunloadtimeout ADMINUNLOADTIMEOUT]",
+  "                           [--routermode] [--reqtimeout [seconds]]",
+  "                           [--autoswapmode]",
+  "                           [--autoswapthreshold AUTOSWAPTHRESHOLD]",
+  "                           [--baseconfig BASECONFIG]",
+  "                           [--model [filenames] [[filenames] ...] |",
+  "                           model_param] [--port [portnumber] | port_param]",
+  "koboldcpp-mac-arm64: error: argument --contextsize/--ctx-size/-c: must be within [256, 524288]"
+ ],
+ "finished": "2026-12-22T11:37:59+0000"
+}

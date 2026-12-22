@@ -1,0 +1,24 @@
+{
+ "download_after_kill": {
+  "full_size": 491400032,
+  "files": {
+   "model.gguf": 100663296,
+   "model.gguf.aria2": 117
+  }
+ },
+ "download_second_start": {
+  "files": {
+   "model.gguf": 491400032
+  },
+  "exit": null,
+  "ready": true,
+  "log": [
+   "Downloading http://127.0.0.1:6150/model.gguf",
+   "12/22 12:09:49 [\u001b[1;31mERROR\u001b[0m] CUID#8 - Download aborted. URI=http://127.0.0.1:6150/model.gguf",
+   "Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf",
+   "-> [HttpResponse.cc:86] errorCode=8 Invalid range header. Request: 246415360-277872639/491400032, Response: 0-491400031/491400032",
+   "12/22 12:09:49 [\u001b[1;31mERROR\u001b[0m] CUID#9 - Download aborted. URI=http://127.0.0.1:6150/model.gguf",
+   "Exception: [AbstractCommand.cc:351] errorCode=8 URI=http://127.0.0.1:6150/model.gguf"
+  ]
+ }
+}
