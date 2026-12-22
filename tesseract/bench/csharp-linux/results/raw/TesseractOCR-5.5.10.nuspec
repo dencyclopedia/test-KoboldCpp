@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>TesseractOCR</id>
+    <version>5.5.10</version>
+    <authors>Kees van Spelde</authors>
+    <owners></owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="expression">Apache-2.0</license>
+    <licenseUrl>https://licenses.nuget.org/Apache-2.0</licenseUrl>
+    <icon>ocr.png</icon>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/Sicos1977/TesseractOCR</projectUrl>
+    <description>TesseractOCR is a .NET wrapper for Tesseract 5.5.5 and Leptonica 1.87.0. Recognize text in images using LSTM or legacy OCR, preprocess images, inspect page layout and confidence at block, paragraph, line, word and symbol level, and visualize recognized regions. Export results as text, hOCR, ALTO, TSV and searchable PDF, among other formats. EnginePool supports concurrent recognition with reusable engines. Optional PDF packages add OCR for PDF input. Language data must be installed separately; legacy OCR requires compatible traineddata. Includes native libraries for Windows, Linux and macOS; additional platform dependencies may be required.</description>
+    <releaseNotes>Improved documentation for native interoperability and image helpers, with minor internal cleanup. Bundled native runtimes are unchanged.</releaseNotes>
+    <copyright>Copyright 2021-2027 Kees van Spelde</copyright>
+    <tags>Tesseract OCR text readable PDF</tags>
+    <repository type="git" url="https://github.com/Sicos1977/TesseractOCR" commit="c03210e8b2111cec32daf23bcb8033f9c0e6b275" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Microsoft.Extensions.Logging.Abstractions" version="11.0.1" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.ObjectPool" version="11.0.1" exclude="Build,Analyzers" />
+        <dependency id="System.Reflection.Emit" version="4.7.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework=".NETStandard2.1">
+        <dependency id="Microsoft.Extensions.Logging.Abstractions" version="11.0.1" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.ObjectPool" version="11.0.1" exclude="Build,Analyzers" />
+        <dependency id="System.Reflection.Emit" version="4.7.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

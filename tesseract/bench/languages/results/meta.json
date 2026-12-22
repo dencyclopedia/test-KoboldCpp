@@ -1,0 +1,45 @@
+{
+ "date_utc": "2026-12-21T18:46:07Z",
+ "machine": "development container (accuracy only; timings from this machine are not published)",
+ "os": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+ "cpu": "Intel(R) Xeon(R) Processor",
+ "cores": 4,
+ "engine_default": "5.5.6",
+ "python": "3.13.18",
+ "tesseract_binaries": {
+  "5.3.4": {
+   "path": "/usr/bin/tesseract",
+   "version": [
+    "tesseract 5.3.4",
+    " leptonica-1.82.0"
+   ]
+  }
+ },
+ "models": {
+  "fast": {
+   "path": "/opt/tessdata/tessdata_fast",
+   "commit": "87416418657359cb625c412a48b6e1d6d41c29bd"
+  },
+  "standard": {
+   "path": "/opt/tessdata/tessdata",
+   "commit": "ced78752cc61322fb554c280d13360b35b8684e4"
+  },
+  "best": {
+   "path": "/opt/tessdata/tessdata_best",
+   "commit": "e12c65a915945e4c28e237a9b52bc4a8f39a0cec"
+  }
+ },
+ "repo_git_sha": "28665d5279e9d37b7c1c955af0f84f6163eedae0",
+ "corpus_manifest": "corpus/manifest.json",
+ "env": {
+  "OMP_THREAD_LIMIT": "1"
+ },
+ "metrics": "tools/metrics.py (CER/WER after NFC + whitespace collapse; case and punctuation kept)",
+ "commands": {
+  "fast": "/opt/tess556/bin/tesseract <image> stdout --tessdata-dir /opt/tessdata/tessdata_fast -l <lang> --oem 1 --psm 3",
+  "standard": "/opt/tess556/bin/tesseract <image> stdout --tessdata-dir /opt/tessdata/tessdata -l <lang> --oem 1 --psm 3",
+  "best": "/opt/tess556/bin/tesseract <image> stdout --tessdata-dir /opt/tessdata/tessdata_best -l <lang> --oem 1 --psm 3",
+  "standard+pis1": "/opt/tess556/bin/tesseract <image> stdout --tessdata-dir /opt/tessdata/tessdata -l <lang> --oem 1 --psm 3 -c preserve_interword_spaces=1"
+ },
+ "images": 28
+}

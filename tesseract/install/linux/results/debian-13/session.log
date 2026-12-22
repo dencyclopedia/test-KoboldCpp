@@ -1,0 +1,821 @@
+[1;32mroot@debian-13[0m:[1;34m/[0m# cat /etc/os-release | head -4
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+[1;32mroot@debian-13[0m:[1;34m/[0m# command -v tesseract || echo 'tesseract: not installed'
+tesseract: not installed
+[1;32mroot@debian-13[0m:[1;34m/[0m# tesseract --version
+sh: 1: tesseract: not found
+[1;32mroot@debian-13[0m:[1;34m/[0m# apt-get update
+0% [Working]            Get:1 http://deb.debian.org/debian trixie InRelease [140 kB]
+0% [1 InRelease 3571 B/140 kB 3%]                                 0% [Working]0% [Waiting for headers]                        Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+0% [2 InRelease 5002 B/47.3 kB 11%]                                   0% [Working]0% [Waiting for headers]                        Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+0% [3 InRelease 6390 B/43.4 kB 15%]                                   0% [Working]15% [Waiting for headers]                         Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+15% [4 Packages 1428 B/9679 kB 0%]                                  91% [Waiting for headers]                         Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+                         91% [Working]91% [4 Packages store 0 B] [Waiting for headers]                                                Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [311 kB]
+91% [4 Packages store 0 B] [6 Packages 45.5 kB/311 kB 15%]                                                          93% [4 Packages store 0 B]93% [4 Packages store 0 B]                          96% [Working]96% [5 Packages store 0 B]                          98% [Working]98% [6 Packages store 0 B]                          100% [Working]              Fetched 10.2 MB in 1s (10.9 MB/s)
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 96%Reading package lists... 96%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+[1;32mroot@debian-13[0m:[1;34m/[0m# apt-cache policy tesseract-ocr
+tesseract-ocr:
+  Installed: (none)
+  Candidate: 5.5.0-1+b1
+  Version table:
+     5.5.0-1+b1 500
+        500 http://deb.debian.org/debian trixie/main amd64 Packages
+[1;32mroot@debian-13[0m:[1;34m/[0m# apt-get install -y tesseract-ocr
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 96%Reading package lists... 96%Reading package lists... 96%Reading package lists... 96%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 1%Reading state information... Done
+The following additional packages will be installed:
+  ca-certificates fontconfig fontconfig-config fonts-dejavu-core fonts-dejavu-mono krb5-locales libarchive13t64
+  libatomic1 libbrotli1 libcairo2 libcom-err2 libcurl4t64 libdatrie1 libdeflate0 libexpat1 libffi8 libfontconfig1
+  libfreetype6 libfribidi0 libgif7 libglib2.0-0t64 libglib2.0-data libgnutls30t64 libgomp1 libgraphite2-3
+  libgssapi-krb5-2 libharfbuzz0b libicu76 libidn2-0 libjbig0 libjpeg62-turbo libk5crypto3 libkeyutils1 libkrb5-3
+  libkrb5support0 libldap-common libldap2 libleptonica6 liblerc4 libnghttp2-14 libnghttp3-9 libopenjp2-7 libp11-kit0
+  libpango-1.0-0 libpangocairo-1.0-0 libpangoft2-1.0-0 libpixman-1-0 libpng16-16t64 libpsl5t64 librtmp1 libsasl2-2
+  libsasl2-modules libsasl2-modules-db libsharpyuv0 libssh2-1t64 libtasn1-6 libtesseract5 libthai-data libthai0
+  libtiff6 libunistring5 libwebp7 libwebpmux3 libx11-6 libx11-data libxau6 libxcb-render0 libxcb-shm0 libxcb1
+  libxdmcp6 libxext6 libxml2 libxrender1 openssl publicsuffix shared-mime-info tesseract-ocr-eng tesseract-ocr-osd
+  xdg-user-dirs
+Suggested packages:
+  lrzip low-memory-monitor gnutls-bin krb5-doc krb5-user libsasl2-modules-gssapi-mit | libsasl2-modules-gssapi-heimdal
+  libsasl2-modules-ldap libsasl2-modules-otp libsasl2-modules-sql
+The following NEW packages will be installed:
+  ca-certificates fontconfig fontconfig-config fonts-dejavu-core fonts-dejavu-mono krb5-locales libarchive13t64
+  libatomic1 libbrotli1 libcairo2 libcom-err2 libcurl4t64 libdatrie1 libdeflate0 libexpat1 libffi8 libfontconfig1
+  libfreetype6 libfribidi0 libgif7 libglib2.0-0t64 libglib2.0-data libgnutls30t64 libgomp1 libgraphite2-3
+  libgssapi-krb5-2 libharfbuzz0b libicu76 libidn2-0 libjbig0 libjpeg62-turbo libk5crypto3 libkeyutils1 libkrb5-3
+  libkrb5support0 libldap-common libldap2 libleptonica6 liblerc4 libnghttp2-14 libnghttp3-9 libopenjp2-7 libp11-kit0
+  libpango-1.0-0 libpangocairo-1.0-0 libpangoft2-1.0-0 libpixman-1-0 libpng16-16t64 libpsl5t64 librtmp1 libsasl2-2
+  libsasl2-modules libsasl2-modules-db libsharpyuv0 libssh2-1t64 libtasn1-6 libtesseract5 libthai-data libthai0
+  libtiff6 libunistring5 libwebp7 libwebpmux3 libx11-6 libx11-data libxau6 libxcb-render0 libxcb-shm0 libxcb1
+  libxdmcp6 libxext6 libxml2 libxrender1 openssl publicsuffix shared-mime-info tesseract-ocr tesseract-ocr-eng
+  tesseract-ocr-osd xdg-user-dirs
+0 upgraded, 80 newly installed, 0 to remove and 3 not upgraded.
+Need to get 37.4 MB of archives.
+After this operation, 126 MB of additional disk space will be used.
+0% [Working]            Get:1 http://deb.debian.org/debian trixie/main amd64 libexpat1 amd64 2.9.0-1~deb13u1 [126 kB]
+0% [1 libexpat1 5712 B/126 kB 5%]                                 1% [Working]            Get:2 http://deb.debian.org/debian trixie/main amd64 openssl amd64 3.5.9-1~deb13u1 [1518 kB]
+1% [2 openssl 5712 B/1518 kB 0%]                                4% [Working]            Get:3 http://deb.debian.org/debian trixie/main amd64 ca-certificates all 20250419+deb13u1 [161 kB]
+4% [3 ca-certificates 21.0 kB/161 kB 13%]                                         5% [Waiting for headers]                        Get:4 http://deb.debian.org/debian-security trixie-security/main amd64 krb5-locales all 1.21.3-5+deb13u2 [102 kB]
+5% [4 krb5-locales 56.1 kB/102 kB 55%]                                      5% [Working]            Get:5 http://deb.debian.org/debian trixie/main amd64 libbrotli1 amd64 1.1.0-2+deb13u1 [304 kB]
+5% [5 libbrotli1 19.0 kB/304 kB 6%]                                   6% [Waiting for headers]                        Get:6 http://deb.debian.org/debian trixie/main amd64 libpng16-16t64 amd64 1.6.48-1+deb13u6 [283 kB]
+6% [6 libpng16-16t64 16.4 kB/283 kB 6%]                                       7% [Waiting for headers]                        Get:7 http://deb.debian.org/debian trixie/main amd64 libfreetype6 amd64 2.13.3+dfsg-1+deb13u2 [452 kB]
+7% [7 libfreetype6 20.2 kB/452 kB 4%]                                     8% [Waiting for headers]                        Get:8 http://deb.debian.org/debian trixie/main amd64 fonts-dejavu-mono all 2.37-8 [489 kB]
+8% [8 fonts-dejavu-mono 26.0 kB/489 kB 5%]                                          9% [Waiting for headers]                        Get:9 http://deb.debian.org/debian trixie/main amd64 fonts-dejavu-core all 2.37-8 [840 kB]
+9% [9 fonts-dejavu-core 31.8 kB/840 kB 4%]                                          11% [Waiting for headers]                         Get:10 http://deb.debian.org/debian trixie/main amd64 fontconfig-config amd64 2.15.0-2.3 [318 kB]
+11% [10 fontconfig-config 6075 B/318 kB 2%]                                           12% [Waiting for headers]                         Get:11 http://deb.debian.org/debian trixie/main amd64 libfontconfig1 amd64 2.15.0-2.3 [392 kB]
+12% [11 libfontconfig1 51.3 kB/392 kB 13%]                                          13% [Waiting for headers]                         Get:12 http://deb.debian.org/debian trixie/main amd64 fontconfig amd64 2.15.0-2.3 [463 kB]
+14% [12 fontconfig 52.2 kB/463 kB 11%]                                      15% [Waiting for headers]                         Get:13 http://deb.debian.org/debian trixie/main amd64 libxml2 amd64 2.12.7+dfsg+really2.9.14-2.1+deb13u3 [700 kB]
+15% [13 libxml2 46.9 kB/700 kB 7%]                                  16% [Waiting for headers]                         Get:14 http://deb.debian.org/debian trixie/main amd64 libarchive13t64 amd64 3.7.4-4+deb13u1 [350 kB]
+16% [14 libarchive13t64 30.7 kB/350 kB 9%]                                          17% [Waiting for headers]                         Get:15 http://deb.debian.org/debian trixie/main amd64 libatomic1 amd64 14.2.0-19 [9308 B]
+17% [15 libatomic1 9308 B/9308 B 100%]                                      18% [Working]             Get:16 http://deb.debian.org/debian trixie/main amd64 libpixman-1-0 amd64 0.44.0-3 [248 kB]
+18% [16 libpixman-1-0 34.1 kB/248 kB 14%]                                         18% [Waiting for headers]                         Get:17 http://deb.debian.org/debian trixie/main amd64 libxau6 amd64 1:1.0.11-1 [20.4 kB]
+18% [17 libxau6 20.4 kB/20.4 kB 100%]                                     19% [Working]             Get:18 http://deb.debian.org/debian trixie/main amd64 libxdmcp6 amd64 1:1.1.5-1 [27.8 kB]
+19% [18 libxdmcp6 26.6 kB/27.8 kB 96%]                                      19% [Working]             Get:19 http://deb.debian.org/debian trixie/main amd64 libxcb1 amd64 1.17.0-2+b1 [144 kB]
+19% [19 libxcb1 63.6 kB/144 kB 44%]                                   20% [Waiting for headers]                         Get:20 http://deb.debian.org/debian trixie/main amd64 libx11-data all 2:1.8.12-1 [343 kB]
+20% [20 libx11-data 49.7 kB/343 kB 14%]                                       21% [Waiting for headers]                         Get:21 http://deb.debian.org/debian trixie/main amd64 libx11-6 amd64 2:1.8.12-1 [815 kB]
+21% [21 libx11-6 34.8 kB/815 kB 4%]                                   23% [Waiting for headers]                         Get:22 http://deb.debian.org/debian trixie/main amd64 libxcb-render0 amd64 1.17.0-2+b1 [115 kB]
+23% [22 libxcb-render0 16.4 kB/115 kB 14%]                                          23% [Waiting for headers]                         Get:23 http://deb.debian.org/debian trixie/main amd64 libxcb-shm0 amd64 1.17.0-2+b1 [105 kB]
+23% [23 libxcb-shm0 20.4 kB/105 kB 19%]                                       24% [Working]             Get:24 http://deb.debian.org/debian trixie/main amd64 libxext6 amd64 2:1.3.4-1+b3 [50.4 kB]
+24% [24 libxext6 44.4 kB/50.4 kB 88%]                                     24% [Working]             Get:25 http://deb.debian.org/debian trixie/main amd64 libxrender1 amd64 1:0.9.12-1 [27.9 kB]
+24% [25 libxrender1 7672 B/27.9 kB 28%]                                       24% [Waiting for headers]                         Get:26 http://deb.debian.org/debian trixie/main amd64 libcairo2 amd64 1.18.4-1+b1 [538 kB]
+24% [26 libcairo2 15.6 kB/538 kB 3%]                                    26% [Waiting for headers]                         Get:27 http://deb.debian.org/debian trixie/main amd64 libcom-err2 amd64 1.47.2-3+b12 [25.0 kB]
+26% [27 libcom-err2 15.6 kB/25.0 kB 62%]                                        26% [Waiting for headers]                         Get:28 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5support0 amd64 1.21.3-5+deb13u2 [34.0 kB]
+26% [28 libkrb5support0 15.6 kB/34.0 kB 46%]                                            26% [Working]             Get:29 http://deb.debian.org/debian-security trixie-security/main amd64 libk5crypto3 amd64 1.21.3-5+deb13u2 [82.0 kB]
+26% [29 libk5crypto3 20.8 kB/82.0 kB 25%]                                         27% [Working]             Get:30 http://deb.debian.org/debian trixie/main amd64 libkeyutils1 amd64 1.6.3-6 [9456 B]
+27% [30 libkeyutils1 4096 B/9456 B 43%]                                       27% [Waiting for headers]                         Get:31 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5-3 amd64 1.21.3-5+deb13u2 [328 kB]
+27% [31 libkrb5-3 61.4 kB/328 kB 19%]                                     28% [Waiting for headers]                         Get:32 http://deb.debian.org/debian-security trixie-security/main amd64 libgssapi-krb5-2 amd64 1.21.3-5+deb13u2 [139 kB]
+28% [32 libgssapi-krb5-2 63.5 kB/139 kB 46%]                                            28% [Waiting for headers]                         Get:33 http://deb.debian.org/debian trixie/main amd64 libunistring5 amd64 1.3-2 [477 kB]
+29% [33 libunistring5 48.8 kB/477 kB 10%]                                         30% [Waiting for headers]                         Get:34 http://deb.debian.org/debian trixie/main amd64 libidn2-0 amd64 2.3.8-2 [109 kB]
+30% [34 libidn2-0 30.1 kB/109 kB 28%]                                     30% [Waiting for headers]                         Get:35 http://deb.debian.org/debian trixie/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg1-9 [19.8 kB]
+30% [35 libsasl2-modules-db 19.8 kB/19.8 kB 100%]                                                 30% [Working]             Get:36 http://deb.debian.org/debian trixie/main amd64 libsasl2-2 amd64 2.1.28+dfsg1-9 [57.5 kB]
+31% [36 libsasl2-2 31.0 kB/57.5 kB 54%]                                       31% [Working]             Get:37 http://deb.debian.org/debian trixie/main amd64 libldap2 amd64 2.6.10+dfsg-1 [194 kB]
+31% [37 libldap2 38.3 kB/194 kB 20%]                                    32% [Waiting for headers]                         Get:38 http://deb.debian.org/debian trixie/main amd64 libnghttp2-14 amd64 1.64.0-1.1+deb13u2 [75.4 kB]
+32% [38 libnghttp2-14 8192 B/75.4 kB 11%]                                         32% [Waiting for headers]                         Get:39 http://deb.debian.org/debian trixie/main amd64 libnghttp3-9 amd64 1.8.0-1 [67.7 kB]
+32% [39 libnghttp3-9 16.4 kB/67.7 kB 24%]                                         32% [Waiting for headers]                         Get:40 http://deb.debian.org/debian trixie/main amd64 libpsl5t64 amd64 0.21.2-1.1+b1 [57.2 kB]
+32% [40 libpsl5t64 27.2 kB/57.2 kB 48%]                                       33% [Working]             Get:41 http://deb.debian.org/debian trixie/main amd64 libffi8 amd64 3.4.8-2 [24.1 kB]
+33% [41 libffi8 16.4 kB/24.1 kB 68%]                                    33% [Waiting for headers]                         Get:42 http://deb.debian.org/debian trixie/main amd64 libp11-kit0 amd64 0.25.5-3 [425 kB]
+33% [42 libp11-kit0 130 kB/425 kB 31%]                                      34% [Waiting for headers]                         Get:43 http://deb.debian.org/debian trixie/main amd64 libtasn1-6 amd64 4.20.0-2+deb13u1 [50.1 kB]
+34% [43 libtasn1-6 32.1 kB/50.1 kB 64%]                                       35% [Working]             Get:44 http://deb.debian.org/debian trixie/main amd64 libgnutls30t64 amd64 3.8.9-3+deb13u4 [1469 kB]
+35% [44 libgnutls30t64 46.7 kB/1469 kB 3%]                                          38% [Waiting for headers]                         Get:45 http://deb.debian.org/debian trixie/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b5 [58.8 kB]
+38% [45 librtmp1 29.5 kB/58.8 kB 50%]                                     38% [Working]             Get:46 http://deb.debian.org/debian trixie/main amd64 libssh2-1t64 amd64 1.11.1-1+deb13u2 [245 kB]
+38% [46 libssh2-1t64 24.7 kB/245 kB 10%]                                        39% [Waiting for headers]                         Get:47 http://deb.debian.org/debian trixie/main amd64 libcurl4t64 amd64 8.14.1-2+deb13u7 [392 kB]
+39% [47 libcurl4t64 40.8 kB/392 kB 10%]                                       40% [Waiting for headers]                         Get:48 http://deb.debian.org/debian trixie/main amd64 libdatrie1 amd64 0.2.13-3+b1 [38.1 kB]
+40% [48 libdatrie1 38.1 kB/38.1 kB 100%]                                        40% [Working]             Get:49 http://deb.debian.org/debian trixie/main amd64 libdeflate0 amd64 1.23-2 [47.3 kB]
+41% [49 libdeflate0 13.5 kB/47.3 kB 29%]                                        41% [Working]             Get:50 http://deb.debian.org/debian trixie/main amd64 libfribidi0 amd64 1.0.16-1 [26.5 kB]
+41% [50 libfribidi0 26.5 kB/26.5 kB 100%]                                         41% [Working]             Get:51 http://deb.debian.org/debian trixie/main amd64 libgif7 amd64 5.2.2-1+deb13u1 [44.1 kB]
+41% [51 libgif7 44.1 kB/44.1 kB 100%]                                     41% [Working]             Get:52 http://deb.debian.org/debian trixie/main amd64 libglib2.0-0t64 amd64 2.84.4-3~deb13u5 [1521 kB]
+42% [52 libglib2.0-0t64 24.5 kB/1521 kB 2%]                                           45% [Waiting for headers]                         Get:53 http://deb.debian.org/debian trixie/main amd64 libglib2.0-data all 2.84.4-3~deb13u5 [1287 kB]
+45% [53 libglib2.0-data 50.2 kB/1287 kB 4%]                                           48% [Working]             Get:54 http://deb.debian.org/debian trixie/main amd64 libgomp1 amd64 14.2.0-19 [137 kB]
+48% [54 libgomp1 7928 B/137 kB 6%]                                  49% [Waiting for headers]                         Get:55 http://deb.debian.org/debian trixie/main amd64 libgraphite2-3 amd64 1.3.14-2+deb13u1 [75.2 kB]
+49% [55 libgraphite2-3 1040 B/75.2 kB 1%]                                         49% [Working]             Get:56 http://deb.debian.org/debian trixie/main amd64 libharfbuzz0b amd64 10.2.0-1+deb13u1 [479 kB]
+49% [56 libharfbuzz0b 15.9 kB/479 kB 3%]                                        50% [Waiting for headers]                         Get:57 http://deb.debian.org/debian trixie/main amd64 libicu76 amd64 76.1-4 [9722 kB]
+50% [57 libicu76 35.1 kB/9722 kB 0%]                                    71% [Waiting for headers]                         Get:58 http://deb.debian.org/debian trixie/main amd64 libjbig0 amd64 2.1-6.1+b2 [32.1 kB]
+71% [58 libjbig0 32.1 kB/32.1 kB 100%]                                      72% [Working]             Get:59 http://deb.debian.org/debian trixie/main amd64 libjpeg62-turbo amd64 1:2.1.5-4 [168 kB]
+72% [59 libjpeg62-turbo 44.4 kB/168 kB 26%]                                           72% [Waiting for headers]                         Get:60 http://deb.debian.org/debian trixie/main amd64 libldap-common all 2.6.10+dfsg-1 [35.1 kB]
+72% [60 libldap-common 31.9 kB/35.1 kB 91%]                                           73% [Working]             Get:61 http://deb.debian.org/debian trixie/main amd64 libopenjp2-7 amd64 2.5.3-2.1~deb13u2 [205 kB]
+73% [61 libopenjp2-7 36.3 kB/205 kB 18%]                                        Get:62 http://deb.debian.org/debian trixie/main amd64 liblerc4 amd64 4.0.0+ds-5 [183 kB]
+                                        73% [62 liblerc4 93.1 kB/183 kB 51%]                                    74% [Waiting for headers]                         Get:63 http://deb.debian.org/debian trixie/main amd64 libsharpyuv0 amd64 1.5.0-0.1 [116 kB]
+74% [63 libsharpyuv0 65.8 kB/116 kB 57%]                                        74% [Working]             Get:64 http://deb.debian.org/debian trixie/main amd64 libwebp7 amd64 1.5.0-0.1 [318 kB]
+74% [64 libwebp7 32.8 kB/318 kB 10%]                                    75% [Waiting for headers]                         Get:65 http://deb.debian.org/debian trixie/main amd64 libtiff6 amd64 4.7.0-3+deb13u3 [345 kB]
+75% [65 libtiff6 24.1 kB/345 kB 7%]                                   76% [Waiting for headers]                         Get:66 http://deb.debian.org/debian trixie/main amd64 libwebpmux3 amd64 1.5.0-0.1 [126 kB]
+76% [66 libwebpmux3 45.9 kB/126 kB 36%]                                       77% [Waiting for headers]                         Get:67 http://deb.debian.org/debian trixie/main amd64 libleptonica6 amd64 1.84.1-4 [1066 kB]
+77% [67 libleptonica6 49.9 kB/1066 kB 5%]                                         79% [Waiting for headers]                         Get:68 http://deb.debian.org/debian trixie/main amd64 libthai-data all 0.1.29-2 [168 kB]
+79% [68 libthai-data 31.9 kB/168 kB 19%]                                        80% [Waiting for headers]                         Get:69 http://deb.debian.org/debian trixie/main amd64 libthai0 amd64 0.1.29-2+b1 [49.4 kB]
+80% [69 libthai0 19.9 kB/49.4 kB 40%]                                     80% [Working]             Get:70 http://deb.debian.org/debian trixie/main amd64 libpango-1.0-0 amd64 1.56.3-1 [226 kB]
+81% [70 libpango-1.0-0 226 kB/226 kB 100%]                                          81% [Waiting for headers]                         Get:71 http://deb.debian.org/debian trixie/main amd64 libpangoft2-1.0-0 amd64 1.56.3-1 [55.6 kB]
+81% [71 libpangoft2-1.0-0 55.6 kB/55.6 kB 100%]                                               81% [Waiting for headers]                         Get:72 http://deb.debian.org/debian trixie/main amd64 libpangocairo-1.0-0 amd64 1.56.3-1 [35.7 kB]
+                         82% [Working]             Get:73 http://deb.debian.org/debian trixie/main amd64 libsasl2-modules amd64 2.1.28+dfsg1-9 [66.7 kB]
+82% [73 libsasl2-modules 66.7 kB/66.7 kB 100%]                                              82% [Waiting for headers]                         Get:74 http://deb.debian.org/debian trixie/main amd64 libtesseract5 amd64 5.5.0-1+b1 [1417 kB]
+82% [74 libtesseract5 127 kB/1417 kB 9%]                                        85% [Waiting for headers]                         Get:75 http://deb.debian.org/debian trixie/main amd64 publicsuffix all 20250328.1952-0.1 [296 kB]
+85% [75 publicsuffix 24.6 kB/296 kB 8%]                                       86% [Waiting for headers]                         Get:76 http://deb.debian.org/debian trixie/main amd64 shared-mime-info amd64 2.4-5+b2 [760 kB]
+86% [76 shared-mime-info 52.7 kB/760 kB 7%]                                           88% [Waiting for headers]                         Get:77 http://deb.debian.org/debian trixie/main amd64 tesseract-ocr-eng all 1:4.1.0-2 [1594 kB]
+88% [77 tesseract-ocr-eng 56.7 kB/1594 kB 4%]                                             92% [Waiting for headers]                         Get:78 http://deb.debian.org/debian trixie/main amd64 tesseract-ocr-osd all 1:4.1.0-2 [2992 kB]
+92% [78 tesseract-ocr-osd 35.1 kB/2992 kB 1%]                                             98% [Waiting for headers]                         Get:79 http://deb.debian.org/debian trixie/main amd64 tesseract-ocr amd64 5.5.0-1+b1 [439 kB]
+99% [79 tesseract-ocr 56.7 kB/439 kB 13%]                                         100% [Working]              Get:80 http://deb.debian.org/debian trixie/main amd64 xdg-user-dirs amd64 0.18-2 [53.2 kB]
+100% [80 xdg-user-dirs 32.1 kB/53.2 kB 60%]                                           100% [Working]              Fetched 37.4 MB in 0s (194 MB/s)
+Extracting templates from packages: 37%Extracting templates from packages: 75%Extracting templates from packages: 100%
+Preconfiguring packages ...
+Selecting previously unselected package libexpat1:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 4950 files and directories currently installed.)
+Preparing to unpack .../00-libexpat1_2.9.0-1~deb13u1_amd64.deb ...
+Unpacking libexpat1:amd64 (2.9.0-1~deb13u1) ...
+Selecting previously unselected package openssl.
+Preparing to unpack .../01-openssl_3.5.9-1~deb13u1_amd64.deb ...
+Unpacking openssl (3.5.9-1~deb13u1) ...
+Selecting previously unselected package ca-certificates.
+Preparing to unpack .../02-ca-certificates_20250419+deb13u1_all.deb ...
+Unpacking ca-certificates (20250419+deb13u1) ...
+Selecting previously unselected package krb5-locales.
+Preparing to unpack .../03-krb5-locales_1.21.3-5+deb13u2_all.deb ...
+Unpacking krb5-locales (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libbrotli1:amd64.
+Preparing to unpack .../04-libbrotli1_1.1.0-2+deb13u1_amd64.deb ...
+Unpacking libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+Selecting previously unselected package libpng16-16t64:amd64.
+Preparing to unpack .../05-libpng16-16t64_1.6.48-1+deb13u6_amd64.deb ...
+Unpacking libpng16-16t64:amd64 (1.6.48-1+deb13u6) ...
+Selecting previously unselected package libfreetype6:amd64.
+Preparing to unpack .../06-libfreetype6_2.13.3+dfsg-1+deb13u2_amd64.deb ...
+Unpacking libfreetype6:amd64 (2.13.3+dfsg-1+deb13u2) ...
+Selecting previously unselected package fonts-dejavu-mono.
+Preparing to unpack .../07-fonts-dejavu-mono_2.37-8_all.deb ...
+Unpacking fonts-dejavu-mono (2.37-8) ...
+Selecting previously unselected package fonts-dejavu-core.
+Preparing to unpack .../08-fonts-dejavu-core_2.37-8_all.deb ...
+Unpacking fonts-dejavu-core (2.37-8) ...
+Selecting previously unselected package fontconfig-config.
+Preparing to unpack .../09-fontconfig-config_2.15.0-2.3_amd64.deb ...
+Unpacking fontconfig-config (2.15.0-2.3) ...
+Selecting previously unselected package libfontconfig1:amd64.
+Preparing to unpack .../10-libfontconfig1_2.15.0-2.3_amd64.deb ...
+Unpacking libfontconfig1:amd64 (2.15.0-2.3) ...
+Selecting previously unselected package fontconfig.
+Preparing to unpack .../11-fontconfig_2.15.0-2.3_amd64.deb ...
+Unpacking fontconfig (2.15.0-2.3) ...
+Selecting previously unselected package libxml2:amd64.
+Preparing to unpack .../12-libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u3_amd64.deb ...
+Unpacking libxml2:amd64 (2.12.7+dfsg+really2.9.14-2.1+deb13u3) ...
+Selecting previously unselected package libarchive13t64:amd64.
+Preparing to unpack .../13-libarchive13t64_3.7.4-4+deb13u1_amd64.deb ...
+Unpacking libarchive13t64:amd64 (3.7.4-4+deb13u1) ...
+Selecting previously unselected package libatomic1:amd64.
+Preparing to unpack .../14-libatomic1_14.2.0-19_amd64.deb ...
+Unpacking libatomic1:amd64 (14.2.0-19) ...
+Selecting previously unselected package libpixman-1-0:amd64.
+Preparing to unpack .../15-libpixman-1-0_0.44.0-3_amd64.deb ...
+Unpacking libpixman-1-0:amd64 (0.44.0-3) ...
+Selecting previously unselected package libxau6:amd64.
+Preparing to unpack .../16-libxau6_1%3a1.0.11-1_amd64.deb ...
+Unpacking libxau6:amd64 (1:1.0.11-1) ...
+Selecting previously unselected package libxdmcp6:amd64.
+Preparing to unpack .../17-libxdmcp6_1%3a1.1.5-1_amd64.deb ...
+Unpacking libxdmcp6:amd64 (1:1.1.5-1) ...
+Selecting previously unselected package libxcb1:amd64.
+Preparing to unpack .../18-libxcb1_1.17.0-2+b1_amd64.deb ...
+Unpacking libxcb1:amd64 (1.17.0-2+b1) ...
+Selecting previously unselected package libx11-data.
+Preparing to unpack .../19-libx11-data_2%3a1.8.12-1_all.deb ...
+Unpacking libx11-data (2:1.8.12-1) ...
+Selecting previously unselected package libx11-6:amd64.
+Preparing to unpack .../20-libx11-6_2%3a1.8.12-1_amd64.deb ...
+Unpacking libx11-6:amd64 (2:1.8.12-1) ...
+Selecting previously unselected package libxcb-render0:amd64.
+Preparing to unpack .../21-libxcb-render0_1.17.0-2+b1_amd64.deb ...
+Unpacking libxcb-render0:amd64 (1.17.0-2+b1) ...
+Selecting previously unselected package libxcb-shm0:amd64.
+Preparing to unpack .../22-libxcb-shm0_1.17.0-2+b1_amd64.deb ...
+Unpacking libxcb-shm0:amd64 (1.17.0-2+b1) ...
+Selecting previously unselected package libxext6:amd64.
+Preparing to unpack .../23-libxext6_2%3a1.3.4-1+b3_amd64.deb ...
+Unpacking libxext6:amd64 (2:1.3.4-1+b3) ...
+Selecting previously unselected package libxrender1:amd64.
+Preparing to unpack .../24-libxrender1_1%3a0.9.12-1_amd64.deb ...
+Unpacking libxrender1:amd64 (1:0.9.12-1) ...
+Selecting previously unselected package libcairo2:amd64.
+Preparing to unpack .../25-libcairo2_1.18.4-1+b1_amd64.deb ...
+Unpacking libcairo2:amd64 (1.18.4-1+b1) ...
+Selecting previously unselected package libcom-err2:amd64.
+Preparing to unpack .../26-libcom-err2_1.47.2-3+b12_amd64.deb ...
+Unpacking libcom-err2:amd64 (1.47.2-3+b12) ...
+Selecting previously unselected package libkrb5support0:amd64.
+Preparing to unpack .../27-libkrb5support0_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libk5crypto3:amd64.
+Preparing to unpack .../28-libk5crypto3_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libkeyutils1:amd64.
+Preparing to unpack .../29-libkeyutils1_1.6.3-6_amd64.deb ...
+Unpacking libkeyutils1:amd64 (1.6.3-6) ...
+Selecting previously unselected package libkrb5-3:amd64.
+Preparing to unpack .../30-libkrb5-3_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libgssapi-krb5-2:amd64.
+Preparing to unpack .../31-libgssapi-krb5-2_1.21.3-5+deb13u2_amd64.deb ...
+Unpacking libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+Selecting previously unselected package libunistring5:amd64.
+Preparing to unpack .../32-libunistring5_1.3-2_amd64.deb ...
+Unpacking libunistring5:amd64 (1.3-2) ...
+Selecting previously unselected package libidn2-0:amd64.
+Preparing to unpack .../33-libidn2-0_2.3.8-2_amd64.deb ...
+Unpacking libidn2-0:amd64 (2.3.8-2) ...
+Selecting previously unselected package libsasl2-modules-db:amd64.
+Preparing to unpack .../34-libsasl2-modules-db_2.1.28+dfsg1-9_amd64.deb ...
+Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+Selecting previously unselected package libsasl2-2:amd64.
+Preparing to unpack .../35-libsasl2-2_2.1.28+dfsg1-9_amd64.deb ...
+Unpacking libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+Selecting previously unselected package libldap2:amd64.
+Preparing to unpack .../36-libldap2_2.6.10+dfsg-1_amd64.deb ...
+Unpacking libldap2:amd64 (2.6.10+dfsg-1) ...
+Selecting previously unselected package libnghttp2-14:amd64.
+Preparing to unpack .../37-libnghttp2-14_1.64.0-1.1+deb13u2_amd64.deb ...
+Unpacking libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+Selecting previously unselected package libnghttp3-9:amd64.
+Preparing to unpack .../38-libnghttp3-9_1.8.0-1_amd64.deb ...
+Unpacking libnghttp3-9:amd64 (1.8.0-1) ...
+Selecting previously unselected package libpsl5t64:amd64.
+Preparing to unpack .../39-libpsl5t64_0.21.2-1.1+b1_amd64.deb ...
+Unpacking libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+Selecting previously unselected package libffi8:amd64.
+Preparing to unpack .../40-libffi8_3.4.8-2_amd64.deb ...
+Unpacking libffi8:amd64 (3.4.8-2) ...
+Selecting previously unselected package libp11-kit0:amd64.
+Preparing to unpack .../41-libp11-kit0_0.25.5-3_amd64.deb ...
+Unpacking libp11-kit0:amd64 (0.25.5-3) ...
+Selecting previously unselected package libtasn1-6:amd64.
+Preparing to unpack .../42-libtasn1-6_4.20.0-2+deb13u1_amd64.deb ...
+Unpacking libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+Selecting previously unselected package libgnutls30t64:amd64.
+Preparing to unpack .../43-libgnutls30t64_3.8.9-3+deb13u4_amd64.deb ...
+Unpacking libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+Selecting previously unselected package librtmp1:amd64.
+Preparing to unpack .../44-librtmp1_2.4+20151223.gitfa8646d.1-2+b5_amd64.deb ...
+Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+Selecting previously unselected package libssh2-1t64:amd64.
+Preparing to unpack .../45-libssh2-1t64_1.11.1-1+deb13u2_amd64.deb ...
+Unpacking libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+Selecting previously unselected package libcurl4t64:amd64.
+Preparing to unpack .../46-libcurl4t64_8.14.1-2+deb13u7_amd64.deb ...
+Unpacking libcurl4t64:amd64 (8.14.1-2+deb13u7) ...
+Selecting previously unselected package libdatrie1:amd64.
+Preparing to unpack .../47-libdatrie1_0.2.13-3+b1_amd64.deb ...
+Unpacking libdatrie1:amd64 (0.2.13-3+b1) ...
+Selecting previously unselected package libdeflate0:amd64.
+Preparing to unpack .../48-libdeflate0_1.23-2_amd64.deb ...
+Unpacking libdeflate0:amd64 (1.23-2) ...
+Selecting previously unselected package libfribidi0:amd64.
+Preparing to unpack .../49-libfribidi0_1.0.16-1_amd64.deb ...
+Unpacking libfribidi0:amd64 (1.0.16-1) ...
+Selecting previously unselected package libgif7:amd64.
+Preparing to unpack .../50-libgif7_5.2.2-1+deb13u1_amd64.deb ...
+Unpacking libgif7:amd64 (5.2.2-1+deb13u1) ...
+Selecting previously unselected package libglib2.0-0t64:amd64.
+Preparing to unpack .../51-libglib2.0-0t64_2.84.4-3~deb13u5_amd64.deb ...
+Unpacking libglib2.0-0t64:amd64 (2.84.4-3~deb13u5) ...
+Selecting previously unselected package libglib2.0-data.
+Preparing to unpack .../52-libglib2.0-data_2.84.4-3~deb13u5_all.deb ...
+Unpacking libglib2.0-data (2.84.4-3~deb13u5) ...
+Selecting previously unselected package libgomp1:amd64.
+Preparing to unpack .../53-libgomp1_14.2.0-19_amd64.deb ...
+Unpacking libgomp1:amd64 (14.2.0-19) ...
+Selecting previously unselected package libgraphite2-3:amd64.
+Preparing to unpack .../54-libgraphite2-3_1.3.14-2+deb13u1_amd64.deb ...
+Unpacking libgraphite2-3:amd64 (1.3.14-2+deb13u1) ...
+Selecting previously unselected package libharfbuzz0b:amd64.
+Preparing to unpack .../55-libharfbuzz0b_10.2.0-1+deb13u1_amd64.deb ...
+Unpacking libharfbuzz0b:amd64 (10.2.0-1+deb13u1) ...
+Selecting previously unselected package libicu76:amd64.
+Preparing to unpack .../56-libicu76_76.1-4_amd64.deb ...
+Unpacking libicu76:amd64 (76.1-4) ...
+Selecting previously unselected package libjbig0:amd64.
+Preparing to unpack .../57-libjbig0_2.1-6.1+b2_amd64.deb ...
+Unpacking libjbig0:amd64 (2.1-6.1+b2) ...
+Selecting previously unselected package libjpeg62-turbo:amd64.
+Preparing to unpack .../58-libjpeg62-turbo_1%3a2.1.5-4_amd64.deb ...
+Unpacking libjpeg62-turbo:amd64 (1:2.1.5-4) ...
+Selecting previously unselected package libldap-common.
+Preparing to unpack .../59-libldap-common_2.6.10+dfsg-1_all.deb ...
+Unpacking libldap-common (2.6.10+dfsg-1) ...
+Selecting previously unselected package libopenjp2-7:amd64.
+Preparing to unpack .../60-libopenjp2-7_2.5.3-2.1~deb13u2_amd64.deb ...
+Unpacking libopenjp2-7:amd64 (2.5.3-2.1~deb13u2) ...
+Selecting previously unselected package liblerc4:amd64.
+Preparing to unpack .../61-liblerc4_4.0.0+ds-5_amd64.deb ...
+Unpacking liblerc4:amd64 (4.0.0+ds-5) ...
+Selecting previously unselected package libsharpyuv0:amd64.
+Preparing to unpack .../62-libsharpyuv0_1.5.0-0.1_amd64.deb ...
+Unpacking libsharpyuv0:amd64 (1.5.0-0.1) ...
+Selecting previously unselected package libwebp7:amd64.
+Preparing to unpack .../63-libwebp7_1.5.0-0.1_amd64.deb ...
+Unpacking libwebp7:amd64 (1.5.0-0.1) ...
+Selecting previously unselected package libtiff6:amd64.
+Preparing to unpack .../64-libtiff6_4.7.0-3+deb13u3_amd64.deb ...
+Unpacking libtiff6:amd64 (4.7.0-3+deb13u3) ...
+Selecting previously unselected package libwebpmux3:amd64.
+Preparing to unpack .../65-libwebpmux3_1.5.0-0.1_amd64.deb ...
+Unpacking libwebpmux3:amd64 (1.5.0-0.1) ...
+Selecting previously unselected package libleptonica6:amd64.
+Preparing to unpack .../66-libleptonica6_1.84.1-4_amd64.deb ...
+Unpacking libleptonica6:amd64 (1.84.1-4) ...
+Selecting previously unselected package libthai-data.
+Preparing to unpack .../67-libthai-data_0.1.29-2_all.deb ...
+Unpacking libthai-data (0.1.29-2) ...
+Selecting previously unselected package libthai0:amd64.
+Preparing to unpack .../68-libthai0_0.1.29-2+b1_amd64.deb ...
+Unpacking libthai0:amd64 (0.1.29-2+b1) ...
+Selecting previously unselected package libpango-1.0-0:amd64.
+Preparing to unpack .../69-libpango-1.0-0_1.56.3-1_amd64.deb ...
+Unpacking libpango-1.0-0:amd64 (1.56.3-1) ...
+Selecting previously unselected package libpangoft2-1.0-0:amd64.
+Preparing to unpack .../70-libpangoft2-1.0-0_1.56.3-1_amd64.deb ...
+Unpacking libpangoft2-1.0-0:amd64 (1.56.3-1) ...
+Selecting previously unselected package libpangocairo-1.0-0:amd64.
+Preparing to unpack .../71-libpangocairo-1.0-0_1.56.3-1_amd64.deb ...
+Unpacking libpangocairo-1.0-0:amd64 (1.56.3-1) ...
+Selecting previously unselected package libsasl2-modules:amd64.
+Preparing to unpack .../72-libsasl2-modules_2.1.28+dfsg1-9_amd64.deb ...
+Unpacking libsasl2-modules:amd64 (2.1.28+dfsg1-9) ...
+Selecting previously unselected package libtesseract5:amd64.
+Preparing to unpack .../73-libtesseract5_5.5.0-1+b1_amd64.deb ...
+Unpacking libtesseract5:amd64 (5.5.0-1+b1) ...
+Selecting previously unselected package publicsuffix.
+Preparing to unpack .../74-publicsuffix_20250328.1952-0.1_all.deb ...
+Unpacking publicsuffix (20250328.1952-0.1) ...
+Selecting previously unselected package shared-mime-info.
+Preparing to unpack .../75-shared-mime-info_2.4-5+b2_amd64.deb ...
+Unpacking shared-mime-info (2.4-5+b2) ...
+Selecting previously unselected package tesseract-ocr-eng.
+Preparing to unpack .../76-tesseract-ocr-eng_1%3a4.1.0-2_all.deb ...
+Unpacking tesseract-ocr-eng (1:4.1.0-2) ...
+Selecting previously unselected package tesseract-ocr-osd.
+Preparing to unpack .../77-tesseract-ocr-osd_1%3a4.1.0-2_all.deb ...
+Unpacking tesseract-ocr-osd (1:4.1.0-2) ...
+Selecting previously unselected package tesseract-ocr.
+Preparing to unpack .../78-tesseract-ocr_5.5.0-1+b1_amd64.deb ...
+Unpacking tesseract-ocr (5.5.0-1+b1) ...
+Selecting previously unselected package xdg-user-dirs.
+Preparing to unpack .../79-xdg-user-dirs_0.18-2_amd64.deb ...
+Unpacking xdg-user-dirs (0.18-2) ...
+Setting up libexpat1:amd64 (2.9.0-1~deb13u1) ...
+Setting up libgraphite2-3:amd64 (1.3.14-2+deb13u1) ...
+Setting up libpixman-1-0:amd64 (0.44.0-3) ...
+Setting up libsharpyuv0:amd64 (1.5.0-0.1) ...
+Setting up libxau6:amd64 (1:1.0.11-1) ...
+Setting up libxdmcp6:amd64 (1:1.1.5-1) ...
+Setting up libkeyutils1:amd64 (1.6.3-6) ...
+Setting up libxcb1:amd64 (1.17.0-2+b1) ...
+Setting up liblerc4:amd64 (4.0.0+ds-5) ...
+Setting up libdatrie1:amd64 (0.2.13-3+b1) ...
+Setting up xdg-user-dirs (0.18-2) ...
+Setting up libxcb-render0:amd64 (1.17.0-2+b1) ...
+Setting up libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+Setting up libsasl2-modules:amd64 (2.1.28+dfsg1-9) ...
+Setting up libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+Setting up libdeflate0:amd64 (1.23-2) ...
+Setting up tesseract-ocr-eng (1:4.1.0-2) ...
+Setting up krb5-locales (1.21.3-5+deb13u2) ...
+Setting up libxcb-shm0:amd64 (1.17.0-2+b1) ...
+Setting up libcom-err2:amd64 (1.47.2-3+b12) ...
+Setting up libgomp1:amd64 (14.2.0-19) ...
+Setting up libldap-common (2.6.10+dfsg-1) ...
+Setting up libjbig0:amd64 (2.1-6.1+b2) ...
+Setting up libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+Setting up libglib2.0-data (2.84.4-3~deb13u5) ...
+Setting up libjpeg62-turbo:amd64 (1:2.1.5-4) ...
+Setting up libx11-data (2:1.8.12-1) ...
+Setting up libfribidi0:amd64 (1.0.16-1) ...
+Setting up libunistring5:amd64 (1.3-2) ...
+Setting up fonts-dejavu-mono (2.37-8) ...
+Setting up libpng16-16t64:amd64 (1.6.48-1+deb13u6) ...
+Setting up libatomic1:amd64 (14.2.0-19) ...
+Setting up fonts-dejavu-core (2.37-8) ...
+Setting up libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+Setting up libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+Setting up libnghttp3-9:amd64 (1.8.0-1) ...
+Setting up libwebp7:amd64 (1.5.0-0.1) ...
+Setting up libgif7:amd64 (5.2.2-1+deb13u1) ...
+Setting up libffi8:amd64 (3.4.8-2) ...
+Setting up libtiff6:amd64 (4.7.0-3+deb13u3) ...
+Setting up libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+Setting up libopenjp2-7:amd64 (2.5.3-2.1~deb13u2) ...
+Setting up libx11-6:amd64 (2:1.8.12-1) ...
+Setting up libthai-data (0.1.29-2) ...
+Setting up libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+Setting up libicu76:amd64 (76.1-4) ...
+Setting up tesseract-ocr-osd (1:4.1.0-2) ...
+Setting up libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+Setting up openssl (3.5.9-1~deb13u1) ...
+Setting up libwebpmux3:amd64 (1.5.0-0.1) ...
+Setting up publicsuffix (20250328.1952-0.1) ...
+Setting up libxml2:amd64 (2.12.7+dfsg+really2.9.14-2.1+deb13u3) ...
+Setting up libldap2:amd64 (2.6.10+dfsg-1) ...
+Setting up libxrender1:amd64 (1:0.9.12-1) ...
+Setting up fontconfig-config (2.15.0-2.3) ...
+Setting up libxext6:amd64 (2:1.3.4-1+b3) ...
+Setting up libleptonica6:amd64 (1.84.1-4) ...
+Setting up libidn2-0:amd64 (2.3.8-2) ...
+Setting up libthai0:amd64 (0.1.29-2+b1) ...
+Setting up ca-certificates (20250419+deb13u1) ...
+Updating certificates in /etc/ssl/certs...
+148 added, 0 removed; done.
+Setting up libglib2.0-0t64:amd64 (2.84.4-3~deb13u5) ...
+No schema files found: doing nothing.
+Setting up libfreetype6:amd64 (2.13.3+dfsg-1+deb13u2) ...
+Setting up shared-mime-info (2.4-5+b2) ...
+Setting up libp11-kit0:amd64 (0.25.5-3) ...
+Setting up libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+Setting up libharfbuzz0b:amd64 (10.2.0-1+deb13u1) ...
+Setting up libfontconfig1:amd64 (2.15.0-2.3) ...
+Setting up libarchive13t64:amd64 (3.7.4-4+deb13u1) ...
+Setting up libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+Setting up fontconfig (2.15.0-2.3) ...
+Regenerating fonts cache... done.
+Setting up libpango-1.0-0:amd64 (1.56.3-1) ...
+Setting up libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+Setting up libcairo2:amd64 (1.18.4-1+b1) ...
+Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+Setting up libpangoft2-1.0-0:amd64 (1.56.3-1) ...
+Setting up libpangocairo-1.0-0:amd64 (1.56.3-1) ...
+Setting up libcurl4t64:amd64 (8.14.1-2+deb13u7) ...
+Setting up libtesseract5:amd64 (5.5.0-1+b1) ...
+Setting up tesseract-ocr (5.5.0-1+b1) ...
+Processing triggers for libc-bin (2.41-12+deb13u5) ...
+Processing triggers for ca-certificates (20250419+deb13u1) ...
+Updating certificates in /etc/ssl/certs...
+0 added, 0 removed; done.
+Running hooks in /etc/ca-certificates/update.d...
+done.
+[1;32mroot@debian-13[0m:[1;34m/[0m# apt-get clean
+[1;32mroot@debian-13[0m:[1;34m/[0m# dpkg-query -W -f='${Package} ${Version} ${Installed-Size}KiB\n' | grep -Ei 'tesseract|lept|libarchive|libtiff|libwebp|libgif|libpng|libjpeg|libopenjp|libicu|libpango|libcairo'
+libarchive13t64 3.7.4-4+deb13u1 881KiB
+libcairo2 1.18.4-1+b1 1391KiB
+libgif7 5.2.2-1+deb13u1 85KiB
+libicu76 76.1-4 37371KiB
+libjpeg62-turbo 1:2.1.5-4 694KiB
+libleptonica6 1.84.1-4 2891KiB
+libopenjp2-7 2.5.3-2.1~deb13u2 532KiB
+libpango-1.0-0 1.56.3-1 554KiB
+libpangocairo-1.0-0 1.56.3-1 103KiB
+libpangoft2-1.0-0 1.56.3-1 158KiB
+libpng16-16t64 1.6.48-1+deb13u6 444KiB
+libtesseract5 5.5.0-1+b1 3948KiB
+libtiff6 4.7.0-3+deb13u3 766KiB
+libwebp7 1.5.0-0.1 631KiB
+libwebpmux3 1.5.0-0.1 171KiB
+tesseract-ocr 5.5.0-1+b1 2279KiB
+tesseract-ocr-eng 1:4.1.0-2 4032KiB
+tesseract-ocr-osd 1:4.1.0-2 10331KiB
+[1;32mroot@debian-13[0m:[1;34m/[0m# apt-cache search --names-only '^tesseract-ocr-' | sort
+tesseract-ocr-afr - tesseract-ocr language files for Afrikaans
+tesseract-ocr-all - Tesseract OCR with all language and script packages
+tesseract-ocr-amh - tesseract-ocr language files for Amharic
+tesseract-ocr-ara - tesseract-ocr language files for Arabic
+tesseract-ocr-asm - tesseract-ocr language files for Assamese
+tesseract-ocr-aze - tesseract-ocr language files for Azerbaijani
+tesseract-ocr-aze-cyrl - tesseract-ocr language files for Azerbaijani (Cyrillic)
+tesseract-ocr-bel - tesseract-ocr language files for Belarusian
+tesseract-ocr-ben - tesseract-ocr language files for Bengali
+tesseract-ocr-bod - tesseract-ocr language files for Tibetan Standard
+tesseract-ocr-bos - tesseract-ocr language files for Bosnian
+tesseract-ocr-bre - tesseract-ocr language files for Breton
+tesseract-ocr-bul - tesseract-ocr language files for Bulgarian
+tesseract-ocr-cat - tesseract-ocr language files for Catalan
+tesseract-ocr-ceb - tesseract-ocr language files for Cebuano
+tesseract-ocr-ces - tesseract-ocr language files for Czech
+tesseract-ocr-chi-sim - tesseract-ocr language files for Chinese - Simplified
+tesseract-ocr-chi-sim-vert - tesseract-ocr language files for Chinese - Simplified (vertical)
+tesseract-ocr-chi-tra - tesseract-ocr language files for Chinese - Traditional
+tesseract-ocr-chi-tra-vert - tesseract-ocr language files for Chinese - Traditional (vertical)
+tesseract-ocr-chr - tesseract-ocr language files for Cherokee
+tesseract-ocr-cos - tesseract-ocr language files for Corsican
+tesseract-ocr-cym - tesseract-ocr language files for Welsh
+tesseract-ocr-dan - tesseract-ocr language files for Danish
+tesseract-ocr-deu - tesseract-ocr language files for German
+tesseract-ocr-div - tesseract-ocr language files for Divehi
+tesseract-ocr-dzo - tesseract-ocr language files for Dzongkha
+tesseract-ocr-ell - tesseract-ocr language files for Greek
+tesseract-ocr-eng - tesseract-ocr language files for English
+tesseract-ocr-enm - tesseract-ocr language files for English, Middle (1100-1500)
+tesseract-ocr-epo - tesseract-ocr language files for Esperanto
+tesseract-ocr-est - tesseract-ocr language files for Estonian
+tesseract-ocr-eus - tesseract-ocr language files for Basque
+tesseract-ocr-fao - tesseract-ocr language files for Faroese
+tesseract-ocr-fas - tesseract-ocr language files for Persian
+tesseract-ocr-fil - tesseract-ocr language files for Filipino
+tesseract-ocr-fin - tesseract-ocr language files for Finnish
+tesseract-ocr-fra - tesseract-ocr language files for French
+tesseract-ocr-frk - tesseract-ocr language files for German (Fraktur)
+tesseract-ocr-frm - tesseract-ocr language files for French, Middle (ca.1400-1600)
+tesseract-ocr-fry - tesseract-ocr language files for Frisian (Western)
+tesseract-ocr-gla - tesseract-ocr language files for Gaelic (Scots)
+tesseract-ocr-gle - tesseract-ocr language files for Irish
+tesseract-ocr-glg - tesseract-ocr language files for Galician
+tesseract-ocr-grc - tesseract-ocr language files for Greek, Ancient (to 1453)
+tesseract-ocr-guj - tesseract-ocr language files for Gujarati
+tesseract-ocr-hat - tesseract-ocr language files for Haitian
+tesseract-ocr-heb - tesseract-ocr language files for Hebrew
+tesseract-ocr-hin - tesseract-ocr language files for Hindi
+tesseract-ocr-hrv - tesseract-ocr language files for Croatian
+tesseract-ocr-hun - tesseract-ocr language files for Hungarian
+tesseract-ocr-hye - tesseract-ocr language files for Armenian
+tesseract-ocr-iku - tesseract-ocr language files for Inuktitut
+tesseract-ocr-ind - tesseract-ocr language files for Indonesian
+tesseract-ocr-isl - tesseract-ocr language files for Icelandic
+tesseract-ocr-ita - tesseract-ocr language files for Italian
+tesseract-ocr-ita-old - tesseract-ocr language files for Italian - Old
+tesseract-ocr-jav - tesseract-ocr language files for Javanese
+tesseract-ocr-jpn - tesseract-ocr language files for Japanese
+tesseract-ocr-jpn-vert - tesseract-ocr language files for Japanese (vertical)
+tesseract-ocr-kan - tesseract-ocr language files for Kannada
+tesseract-ocr-kat - tesseract-ocr language files for Georgian
+tesseract-ocr-kat-old - tesseract-ocr language files for Old Georgian
+tesseract-ocr-kaz - tesseract-ocr language files for Kazakh
+tesseract-ocr-khm - tesseract-ocr language files for Khmer
+tesseract-ocr-kir - tesseract-ocr language files for Kyrgyz
+tesseract-ocr-kmr - tesseract-ocr language files for Kurmanji (Latin)
+tesseract-ocr-kor - tesseract-ocr language files for Korean
+tesseract-ocr-kor-vert - tesseract-ocr language files for Korean (vertical)
+tesseract-ocr-lao - tesseract-ocr language files for Lao
+tesseract-ocr-lat - tesseract-ocr language files for Latin
+tesseract-ocr-lav - tesseract-ocr language files for Latvian
+tesseract-ocr-lit - tesseract-ocr language files for Lithuanian
+tesseract-ocr-ltz - tesseract-ocr language files for Luxembourgish
+tesseract-ocr-mal - tesseract-ocr language files for Malayalam
+tesseract-ocr-mar - tesseract-ocr language files for Marathi
+tesseract-ocr-mkd - tesseract-ocr language files for Macedonian
+tesseract-ocr-mlt - tesseract-ocr language files for Maltese
+tesseract-ocr-mon - tesseract-ocr language files for Mongolian
+tesseract-ocr-mri - tesseract-ocr language files for Maori
+tesseract-ocr-msa - tesseract-ocr language files for Malay
+tesseract-ocr-mya - tesseract-ocr language files for Burmese
+tesseract-ocr-nep - tesseract-ocr language files for Nepali
+tesseract-ocr-nld - tesseract-ocr language files for Dutch
+tesseract-ocr-nor - tesseract-ocr language files for Norwegian
+tesseract-ocr-oci - tesseract-ocr language files for Occitan (post 1500)
+tesseract-ocr-ori - tesseract-ocr language files for Oriya
+tesseract-ocr-osd - tesseract-ocr language files for script and orientation
+tesseract-ocr-pan - tesseract-ocr language files for Punjabi
+tesseract-ocr-pol - tesseract-ocr language files for Polish
+tesseract-ocr-por - tesseract-ocr language files for Portuguese
+tesseract-ocr-pus - tesseract-ocr language files for Pashto
+tesseract-ocr-que - tesseract-ocr language files for Quechua
+tesseract-ocr-ron - tesseract-ocr language files for Romanian
+tesseract-ocr-rus - tesseract-ocr language files for Russian
+tesseract-ocr-san - tesseract-ocr language files for Sanskrit
+tesseract-ocr-script-arab - tesseract-ocr data for Arabic script
+tesseract-ocr-script-armn - tesseract-ocr data for Armenian script
+tesseract-ocr-script-beng - tesseract-ocr data for Bengali script
+tesseract-ocr-script-cans - tesseract-ocr data for Canadian Aboriginal script
+tesseract-ocr-script-cher - tesseract-ocr data for Cherokee script
+tesseract-ocr-script-cyrl - tesseract-ocr data for Cyrillic script
+tesseract-ocr-script-deva - tesseract-ocr data for Devanagari script
+tesseract-ocr-script-ethi - tesseract-ocr data for Ethiopic script
+tesseract-ocr-script-frak - tesseract-ocr data for Fraktur script
+tesseract-ocr-script-geor - tesseract-ocr data for Georgian script
+tesseract-ocr-script-grek - tesseract-ocr data for Greek script
+tesseract-ocr-script-gujr - tesseract-ocr data for Gujarati script
+tesseract-ocr-script-guru - tesseract-ocr data for Gurmukhi script
+tesseract-ocr-script-hang - tesseract-ocr data for Hangul script
+tesseract-ocr-script-hang-vert - tesseract-ocr data for Hangul (vertical) script
+tesseract-ocr-script-hans - tesseract-ocr data for Han - Simplified script
+tesseract-ocr-script-hans-vert - tesseract-ocr data for Han - Simplified (vertical) script
+tesseract-ocr-script-hant - tesseract-ocr data for Han - Traditional script
+tesseract-ocr-script-hant-vert - tesseract-ocr data for Han - Traditional (vertical) script
+tesseract-ocr-script-hebr - tesseract-ocr data for Hebrew script
+tesseract-ocr-script-jpan - tesseract-ocr data for Japanese script
+tesseract-ocr-script-jpan-vert - tesseract-ocr data for Japanese (vertical) script
+tesseract-ocr-script-khmr - tesseract-ocr data for Khmer script
+tesseract-ocr-script-knda - tesseract-ocr data for Kannada script
+tesseract-ocr-script-laoo - tesseract-ocr data for Lao script
+tesseract-ocr-script-latn - tesseract-ocr data for Latin script
+tesseract-ocr-script-mlym - tesseract-ocr data for Malayalam script
+tesseract-ocr-script-mymr - tesseract-ocr data for Myanmar script
+tesseract-ocr-script-orya - tesseract-ocr data for Oriya (Odia) script
+tesseract-ocr-script-sinh - tesseract-ocr data for Sinhala script
+tesseract-ocr-script-syrc - tesseract-ocr data for Syriac script
+tesseract-ocr-script-taml - tesseract-ocr data for Tamil script
+tesseract-ocr-script-telu - tesseract-ocr data for Telugu script
+tesseract-ocr-script-thaa - tesseract-ocr data for Thaana script
+tesseract-ocr-script-thai - tesseract-ocr data for Thai script
+tesseract-ocr-script-tibt - tesseract-ocr data for Tibetan script
+tesseract-ocr-script-viet - tesseract-ocr data for Vietnamese script
+tesseract-ocr-sin - tesseract-ocr language files for Sinhala
+tesseract-ocr-slk - tesseract-ocr language files for Slovakian
+tesseract-ocr-slv - tesseract-ocr language files for Slovenian
+tesseract-ocr-snd - tesseract-ocr language files for Sindhi
+tesseract-ocr-spa - tesseract-ocr language files for Spanish
+tesseract-ocr-spa-old - tesseract-ocr language files for Spanish, Castilian - Old
+tesseract-ocr-sqi - tesseract-ocr language files for Albanian
+tesseract-ocr-srp - tesseract-ocr language files for Serbian
+tesseract-ocr-srp-latn - tesseract-ocr language files for Serbian (Latin)
+tesseract-ocr-sun - tesseract-ocr language files for Sundanese
+tesseract-ocr-swa - tesseract-ocr language files for Swahili
+tesseract-ocr-swe - tesseract-ocr language files for Swedish
+tesseract-ocr-syr - tesseract-ocr language files for Syriac
+tesseract-ocr-tam - tesseract-ocr language files for Tamil
+tesseract-ocr-tat - tesseract-ocr language files for Tatar
+tesseract-ocr-tel - tesseract-ocr language files for Telugu
+tesseract-ocr-tgk - tesseract-ocr language files for Tajik
+tesseract-ocr-tha - tesseract-ocr language files for Thai
+tesseract-ocr-tir - tesseract-ocr language files for Tigrinya
+tesseract-ocr-ton - tesseract-ocr language files for Tonga
+tesseract-ocr-tur - tesseract-ocr language files for Turkish
+tesseract-ocr-uig - tesseract-ocr language files for Uyghur
+tesseract-ocr-ukr - tesseract-ocr language files for Ukrainian
+tesseract-ocr-urd - tesseract-ocr language files for Urdu
+tesseract-ocr-uzb - tesseract-ocr language files for Uzbek
+tesseract-ocr-uzb-cyrl - tesseract-ocr language files for Uzbek (Cyrillic)
+tesseract-ocr-vie - tesseract-ocr language files for Vietnamese
+tesseract-ocr-yid - tesseract-ocr language files for Yiddish
+tesseract-ocr-yor - tesseract-ocr language files for Yoruba
+[1;32mroot@debian-13[0m:[1;34m/[0m# apt-cache search --names-only '^tesseract-ocr-' | grep -vE '^tesseract-ocr-(all|script-|osd|dev)' | wc -l
+123
+[1;32mroot@debian-13[0m:[1;34m/[0m# apt-get install --assume-no libtesseract-dev
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 95%Reading package lists... 95%Reading package lists... 95%Reading package lists... 95%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 0%Reading state information... Done
+The following additional packages will be installed:
+  bzip2-doc comerr-dev krb5-multidev libacl1-dev libarchive-dev libattr1-dev libbrotli-dev libbz2-dev libc-dev-bin
+  libc6-dev libcrypt-dev libcurl4-openssl-dev libevent-2.1-7t64 libext2fs-dev libext2fs2t64 libgmp-dev libgmpxx4ldbl
+  libgnutls-dane0t64 libgnutls-openssl27t64 libgnutls28-dev libgssrpc4t64 libidn2-dev libkadm5clnt-mit12
+  libkadm5srv-mit12 libkdb5-10t64 libkrb5-dev libldap-dev libleptonica-dev liblz4-dev liblzma-dev libnghttp2-dev
+  libnghttp3-dev libp11-kit-dev libpkgconf3 libpsl-dev librtmp-dev libssh2-1-dev libssl-dev libtasn1-6-dev
+  libtasn1-doc libunbound8 libxml2-dev libxxhash-dev libzstd-dev libzstd1 linux-libc-dev manpages manpages-dev
+  nettle-dev pkgconf pkgconf-bin rpcsvc-proto zlib1g-dev
+Suggested packages:
+  doc-base krb5-doc libc-devtools glibc-doc dpkg-dev libcurl4-doc libidn-dev gmp-doc libgmp10-doc libmpfr-dev
+  dns-root-data gnutls-bin gnutls-doc krb5-user liblzma-doc libnghttp2-doc p11-kit-doc libssl-doc man-browser
+The following NEW packages will be installed:
+  bzip2-doc comerr-dev krb5-multidev libacl1-dev libarchive-dev libattr1-dev libbrotli-dev libbz2-dev libc-dev-bin
+  libc6-dev libcrypt-dev libcurl4-openssl-dev libevent-2.1-7t64 libext2fs-dev libext2fs2t64 libgmp-dev libgmpxx4ldbl
+  libgnutls-dane0t64 libgnutls-openssl27t64 libgnutls28-dev libgssrpc4t64 libidn2-dev libkadm5clnt-mit12
+  libkadm5srv-mit12 libkdb5-10t64 libkrb5-dev libldap-dev libleptonica-dev liblz4-dev liblzma-dev libnghttp2-dev
+  libnghttp3-dev libp11-kit-dev libpkgconf3 libpsl-dev librtmp-dev libssh2-1-dev libssl-dev libtasn1-6-dev
+  libtasn1-doc libtesseract-dev libunbound8 libxml2-dev libxxhash-dev libzstd-dev linux-libc-dev manpages manpages-dev
+  nettle-dev pkgconf pkgconf-bin rpcsvc-proto zlib1g-dev
+The following packages will be upgraded:
+  libzstd1
+1 upgraded, 53 newly installed, 0 to remove and 2 not upgraded.
+Need to get 53.9 MB of archives.
+After this operation, 279 MB of additional disk space will be used.
+Do you want to continue? [Y/n] N
+Abort.
+[1;32mroot@debian-13[0m:[1;34m/[0m# apt-get install --assume-no tesseract-ocr-all
+Reading package lists... 0%Reading package lists... 0%Reading package lists... 0%Reading package lists... 95%Reading package lists... 95%Reading package lists... 95%Reading package lists... 95%Reading package lists... 99%Reading package lists... 99%Reading package lists... Done
+Building dependency tree... 0%Building dependency tree... 0%Building dependency tree... 50%Building dependency tree... 50%Building dependency tree... Done
+Reading state information... 0% Reading state information... 0%Reading state information... Done
+The following additional packages will be installed:
+  tesseract-ocr-afr tesseract-ocr-amh tesseract-ocr-ara tesseract-ocr-asm tesseract-ocr-aze tesseract-ocr-aze-cyrl
+  tesseract-ocr-bel tesseract-ocr-ben tesseract-ocr-bod tesseract-ocr-bos tesseract-ocr-bre tesseract-ocr-bul
+  tesseract-ocr-cat tesseract-ocr-ceb tesseract-ocr-ces tesseract-ocr-chi-sim tesseract-ocr-chi-sim-vert
+  tesseract-ocr-chi-tra tesseract-ocr-chi-tra-vert tesseract-ocr-chr tesseract-ocr-cos tesseract-ocr-cym
+  tesseract-ocr-dan tesseract-ocr-deu tesseract-ocr-div tesseract-ocr-dzo tesseract-ocr-ell tesseract-ocr-enm
+  tesseract-ocr-epo tesseract-ocr-est tesseract-ocr-eus tesseract-ocr-fao tesseract-ocr-fas tesseract-ocr-fil
+  tesseract-ocr-fin tesseract-ocr-fra tesseract-ocr-frk tesseract-ocr-frm tesseract-ocr-fry tesseract-ocr-gla
+  tesseract-ocr-gle tesseract-ocr-glg tesseract-ocr-grc tesseract-ocr-guj tesseract-ocr-hat tesseract-ocr-heb
+  tesseract-ocr-hin tesseract-ocr-hrv tesseract-ocr-hun tesseract-ocr-hye tesseract-ocr-iku tesseract-ocr-ind
+  tesseract-ocr-isl tesseract-ocr-ita tesseract-ocr-ita-old tesseract-ocr-jav tesseract-ocr-jpn tesseract-ocr-jpn-vert
+  tesseract-ocr-kan tesseract-ocr-kat tesseract-ocr-kat-old tesseract-ocr-kaz tesseract-ocr-khm tesseract-ocr-kir
+  tesseract-ocr-kmr tesseract-ocr-kor tesseract-ocr-kor-vert tesseract-ocr-lao tesseract-ocr-lat tesseract-ocr-lav
+  tesseract-ocr-lit tesseract-ocr-ltz tesseract-ocr-mal tesseract-ocr-mar tesseract-ocr-mkd tesseract-ocr-mlt
+  tesseract-ocr-mon tesseract-ocr-mri tesseract-ocr-msa tesseract-ocr-mya tesseract-ocr-nep tesseract-ocr-nld
+  tesseract-ocr-nor tesseract-ocr-oci tesseract-ocr-ori tesseract-ocr-pan tesseract-ocr-pol tesseract-ocr-por
+  tesseract-ocr-pus tesseract-ocr-que tesseract-ocr-ron tesseract-ocr-rus tesseract-ocr-san tesseract-ocr-script-arab
+  tesseract-ocr-script-armn tesseract-ocr-script-beng tesseract-ocr-script-cans tesseract-ocr-script-cher
+  tesseract-ocr-script-cyrl tesseract-ocr-script-deva tesseract-ocr-script-ethi tesseract-ocr-script-frak
+  tesseract-ocr-script-geor tesseract-ocr-script-grek tesseract-ocr-script-gujr tesseract-ocr-script-guru
+  tesseract-ocr-script-hang tesseract-ocr-script-hang-vert tesseract-ocr-script-hans tesseract-ocr-script-hans-vert
+  tesseract-ocr-script-hant tesseract-ocr-script-hant-vert tesseract-ocr-script-hebr tesseract-ocr-script-jpan
+  tesseract-ocr-script-jpan-vert tesseract-ocr-script-khmr tesseract-ocr-script-knda tesseract-ocr-script-laoo
+  tesseract-ocr-script-latn tesseract-ocr-script-mlym tesseract-ocr-script-mymr tesseract-ocr-script-orya
+  tesseract-ocr-script-sinh tesseract-ocr-script-syrc tesseract-ocr-script-taml tesseract-ocr-script-telu
+  tesseract-ocr-script-thaa tesseract-ocr-script-thai tesseract-ocr-script-tibt tesseract-ocr-script-viet
+  tesseract-ocr-sin tesseract-ocr-slk tesseract-ocr-slv tesseract-ocr-snd tesseract-ocr-spa tesseract-ocr-spa-old
+  tesseract-ocr-sqi tesseract-ocr-srp tesseract-ocr-srp-latn tesseract-ocr-sun tesseract-ocr-swa tesseract-ocr-swe
+  tesseract-ocr-syr tesseract-ocr-tam tesseract-ocr-tat tesseract-ocr-tel tesseract-ocr-tgk tesseract-ocr-tha
+  tesseract-ocr-tir tesseract-ocr-ton tesseract-ocr-tur tesseract-ocr-uig tesseract-ocr-ukr tesseract-ocr-urd
+  tesseract-ocr-uzb tesseract-ocr-uzb-cyrl tesseract-ocr-vie tesseract-ocr-yid tesseract-ocr-yor
+The following NEW packages will be installed:
+  tesseract-ocr-afr tesseract-ocr-all tesseract-ocr-amh tesseract-ocr-ara tesseract-ocr-asm tesseract-ocr-aze
+  tesseract-ocr-aze-cyrl tesseract-ocr-bel tesseract-ocr-ben tesseract-ocr-bod tesseract-ocr-bos tesseract-ocr-bre
+  tesseract-ocr-bul tesseract-ocr-cat tesseract-ocr-ceb tesseract-ocr-ces tesseract-ocr-chi-sim
+  tesseract-ocr-chi-sim-vert tesseract-ocr-chi-tra tesseract-ocr-chi-tra-vert tesseract-ocr-chr tesseract-ocr-cos
+  tesseract-ocr-cym tesseract-ocr-dan tesseract-ocr-deu tesseract-ocr-div tesseract-ocr-dzo tesseract-ocr-ell
+  tesseract-ocr-enm tesseract-ocr-epo tesseract-ocr-est tesseract-ocr-eus tesseract-ocr-fao tesseract-ocr-fas
+  tesseract-ocr-fil tesseract-ocr-fin tesseract-ocr-fra tesseract-ocr-frk tesseract-ocr-frm tesseract-ocr-fry
+  tesseract-ocr-gla tesseract-ocr-gle tesseract-ocr-glg tesseract-ocr-grc tesseract-ocr-guj tesseract-ocr-hat
+  tesseract-ocr-heb tesseract-ocr-hin tesseract-ocr-hrv tesseract-ocr-hun tesseract-ocr-hye tesseract-ocr-iku
+  tesseract-ocr-ind tesseract-ocr-isl tesseract-ocr-ita tesseract-ocr-ita-old tesseract-ocr-jav tesseract-ocr-jpn
+  tesseract-ocr-jpn-vert tesseract-ocr-kan tesseract-ocr-kat tesseract-ocr-kat-old tesseract-ocr-kaz tesseract-ocr-khm
+  tesseract-ocr-kir tesseract-ocr-kmr tesseract-ocr-kor tesseract-ocr-kor-vert tesseract-ocr-lao tesseract-ocr-lat
+  tesseract-ocr-lav tesseract-ocr-lit tesseract-ocr-ltz tesseract-ocr-mal tesseract-ocr-mar tesseract-ocr-mkd
+  tesseract-ocr-mlt tesseract-ocr-mon tesseract-ocr-mri tesseract-ocr-msa tesseract-ocr-mya tesseract-ocr-nep
+  tesseract-ocr-nld tesseract-ocr-nor tesseract-ocr-oci tesseract-ocr-ori tesseract-ocr-pan tesseract-ocr-pol
+  tesseract-ocr-por tesseract-ocr-pus tesseract-ocr-que tesseract-ocr-ron tesseract-ocr-rus tesseract-ocr-san
+  tesseract-ocr-script-arab tesseract-ocr-script-armn tesseract-ocr-script-beng tesseract-ocr-script-cans
+  tesseract-ocr-script-cher tesseract-ocr-script-cyrl tesseract-ocr-script-deva tesseract-ocr-script-ethi
+  tesseract-ocr-script-frak tesseract-ocr-script-geor tesseract-ocr-script-grek tesseract-ocr-script-gujr
+  tesseract-ocr-script-guru tesseract-ocr-script-hang tesseract-ocr-script-hang-vert tesseract-ocr-script-hans
+  tesseract-ocr-script-hans-vert tesseract-ocr-script-hant tesseract-ocr-script-hant-vert tesseract-ocr-script-hebr
+  tesseract-ocr-script-jpan tesseract-ocr-script-jpan-vert tesseract-ocr-script-khmr tesseract-ocr-script-knda
+  tesseract-ocr-script-laoo tesseract-ocr-script-latn tesseract-ocr-script-mlym tesseract-ocr-script-mymr
+  tesseract-ocr-script-orya tesseract-ocr-script-sinh tesseract-ocr-script-syrc tesseract-ocr-script-taml
+  tesseract-ocr-script-telu tesseract-ocr-script-thaa tesseract-ocr-script-thai tesseract-ocr-script-tibt
+  tesseract-ocr-script-viet tesseract-ocr-sin tesseract-ocr-slk tesseract-ocr-slv tesseract-ocr-snd tesseract-ocr-spa
+  tesseract-ocr-spa-old tesseract-ocr-sqi tesseract-ocr-srp tesseract-ocr-srp-latn tesseract-ocr-sun tesseract-ocr-swa
+  tesseract-ocr-swe tesseract-ocr-syr tesseract-ocr-tam tesseract-ocr-tat tesseract-ocr-tel tesseract-ocr-tgk
+  tesseract-ocr-tha tesseract-ocr-tir tesseract-ocr-ton tesseract-ocr-tur tesseract-ocr-uig tesseract-ocr-ukr
+  tesseract-ocr-urd tesseract-ocr-uzb tesseract-ocr-uzb-cyrl tesseract-ocr-vie tesseract-ocr-yid tesseract-ocr-yor
+0 upgraded, 160 newly installed, 0 to remove and 3 not upgraded.
+Need to get 282 MB of archives.
+After this operation, 686 MB of additional disk space will be used.
+Do you want to continue? [Y/n] N
+Abort.
+[1;32mroot@debian-13[0m:[1;34m/[0m# tesseract --version
+tesseract 5.5.0
+ leptonica-1.84.1
+  libgif 5.2.2 : libjpeg 6b (libjpeg-turbo 2.1.5) : libpng 1.6.48 : libtiff 4.7.0 : zlib 1.3.1 : libwebp 1.5.0 : libopenjp2 2.5.3
+ Found AVX2
+ Found AVX
+ Found FMA
+ Found SSE4.1
+ Found OpenMP 201511
+ Found libarchive 3.7.4 zlib/1.3.1 liblzma/5.8.1 bz2lib/1.0.8 liblz4/1.10.0 libzstd/1.5.7
+ Found libcurl/8.14.1 OpenSSL/3.5.9 zlib/1.3.1 brotli/1.1.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.64.0 nghttp3/1.8.0 librtmp/2.3 OpenLDAP/2.6.10
+[1;32mroot@debian-13[0m:[1;34m/[0m# tesseract --list-langs
+List of available languages in "/usr/share/tesseract-ocr/5/tessdata/" (2):
+eng
+osd
+[1;32mroot@debian-13[0m:[1;34m/[0m# tesseract /samples/receipt.png -
+Estimating resolution as 246
+CORNER MARKET
+12 Harbour Street
+
+Oat milk 1L 2.49
+Sourdough loaf 3.80
+Free-range eggs x6 2.95
+Bananas 1.2kg 1.38
+Dark chocolate 85% 2.20
+Coffee beans 250g 6.50
+SUBTOTAL 19.32
+VAT 5% 0.97
+TOTAL 20.29
+
+CARD ****4821 APPROVED
+Thank you for shopping!
+[1;32mroot@debian-13[0m:[1;34m/[0m# command -v tesseract; ls -la '/usr/share/tesseract-ocr/5/tessdata/'; du -sh '/usr/share/tesseract-ocr/5/tessdata/'
+/usr/bin/tesseract
+total 14356
+drwxr-xr-x 4 root root     4096 Nov 28 05:16 .
+drwxr-xr-x 3 root root     4096 Nov 28 05:16 ..
+drwxr-xr-x 2 root root     4096 Nov 28 05:16 configs
+-rw-r--r-- 1 root root  4113088 Oct 30  2019 eng.traineddata
+-rw-r--r-- 1 root root 10562727 Oct 30  2019 osd.traineddata
+-rw-r--r-- 1 root root      572 Mar 13  2025 pdf.ttf
+drwxr-xr-x 2 root root     4096 Nov 28 05:16 tessconfigs
+15M	/usr/share/tesseract-ocr/5/tessdata/
+[1;32mroot@debian-13[0m:[1;34m/[0m# tesseract /samples/receipt.png - -l xyz
+Error opening data file /usr/share/tesseract-ocr/5/tessdata/xyz.traineddata
+Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory.
+Failed loading language 'xyz'
+Tesseract couldn't load any languages!
+Could not initialize tesseract.
+[1;32mroot@debian-13[0m:[1;34m/[0m# tesseract /samples/receipt.png - --tessdata-dir /nonexistent
+Error opening data file /nonexistent/eng.traineddata
+Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory.
+Failed loading language 'eng'
+Tesseract couldn't load any languages!
+Could not initialize tesseract.
+[1;32mroot@debian-13[0m:[1;34m/[0m# TESSDATA_PREFIX=/tmp tesseract /samples/receipt.png -
+Error opening data file /tmp/eng.traineddata
+Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory.
+Failed loading language 'eng'
+Tesseract couldn't load any languages!
+Could not initialize tesseract.
+[1;32mroot@debian-13[0m:[1;34m/[0m# tesseract /samples/missing.png -
+Error, cannot read input file /samples/missing.png: No such file or directory
+Error during processing.

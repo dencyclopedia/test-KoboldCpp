@@ -1,0 +1,23 @@
+{
+  "date_utc": "2026-11-28T07:05:57+00:00",
+  "runner": "github-actions",
+  "runner_image": "ubuntu24 20261122.23.1",
+  "os": "Ubuntu 24.04.5 LTS",
+  "kernel": "7.0.0-1018-aws",
+  "cpu_model": "Intel(R) Xeon(R) 6975P-C",
+  "cpu_cores_logical": 4,
+  "mem_total": "15Gi",
+  "engine": "tesseract 5.5.5 |  leptonica-1.82.0",
+  "engine_path": "/opt/tess555/bin/tesseract",
+  "models": {
+    "tessdata_fast": "87416418657359cb625c412a48b6e1d6d41c29bd",
+    "tessdata": "ced78752cc61322fb554c280d13360b35b8684e4",
+    "tessdata_best": "e12c65a915945e4c28e237a9b52bc4a8f39a0cec"
+  },
+  "git_sha": "b65840d59258a241c37b62a155a0a3bd43bd0d72",
+  "run_url": "GitHub Actions run 46116254948",
+  "python": "3.12.3",
+  "host_server": "uvicorn app:app (one uvicorn worker) on the runner, tesseract 5.5.5 (built from tag), eng tessdata_fast",
+  "docker_claim_test": "the /api/ page Dockerfile, verbatim (apt tesseract of the python:3.12-slim base), with and without ENV OMP_THREAD_LIMIT=1",
+  "load_client": "bench/api/loadtest.py (httpx AsyncClient) on the same runner"
+}

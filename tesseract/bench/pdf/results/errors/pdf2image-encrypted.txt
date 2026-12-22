@@ -1,0 +1,21 @@
+$ /home/runner/venv/bin/python -c 'from pdf2image import convert_from_path; convert_from_path("enc.pdf")'
+# exit code: 1
+--- stdout ---
+--- stderr ---
+Traceback (most recent call last):
+  File "/home/runner/venv/lib/python3.12/site-packages/pdf2image/pdf2image.py", line 609, in pdfinfo_from_path
+    raise ValueError
+ValueError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/home/runner/venv/lib/python3.12/site-packages/pdf2image/pdf2image.py", line 131, in convert_from_path
+    page_count = pdfinfo_from_path(
+                 ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/venv/lib/python3.12/site-packages/pdf2image/pdf2image.py", line 618, in pdfinfo_from_path
+    raise PDFPageCountError(
+pdf2image.exceptions.PDFPageCountError: Unable to get page count.
+Command Line Error: Incorrect password
+

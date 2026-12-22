@@ -1,0 +1,112 @@
+[
+  {
+    "rasterize_dpi": 150,
+    "pages": 5,
+    "source": "300-DPI JPEG scan, re-rasterised with pdftoppm",
+    "ocr_s_per_page_median": 0.788,
+    "median_s": 3.939,
+    "min_s": 3.818,
+    "max_s": 3.987,
+    "runs": 5,
+    "all_s": [
+      3.818,
+      3.901,
+      3.939,
+      3.987,
+      3.959
+    ],
+    "png_bytes_total": 8782139,
+    "output_pdf_bytes": 8800139,
+    "cer": 0.00085,
+    "wer": 0.00501,
+    "cer_text_layer": 0.00092
+  },
+  {
+    "rasterize_dpi": 200,
+    "pages": 5,
+    "source": "300-DPI JPEG scan, re-rasterised with pdftoppm",
+    "ocr_s_per_page_median": 0.973,
+    "median_s": 4.864,
+    "min_s": 4.818,
+    "max_s": 4.899,
+    "runs": 5,
+    "all_s": [
+      4.818,
+      4.863,
+      4.895,
+      4.899,
+      4.864
+    ],
+    "png_bytes_total": 15017631,
+    "output_pdf_bytes": 15026407,
+    "cer": 0.00163,
+    "wer": 0.00809,
+    "cer_text_layer": 0.00156
+  },
+  {
+    "rasterize_dpi": 300,
+    "pages": 5,
+    "source": "300-DPI JPEG scan, re-rasterised with pdftoppm",
+    "ocr_s_per_page_median": 1.449,
+    "median_s": 7.244,
+    "min_s": 7.029,
+    "max_s": 7.287,
+    "runs": 5,
+    "all_s": [
+      7.096,
+      7.244,
+      7.286,
+      7.029,
+      7.287
+    ],
+    "png_bytes_total": 26885265,
+    "output_pdf_bytes": 26877321,
+    "cer": 0.00141,
+    "wer": 0.00655,
+    "cer_text_layer": 0.00149
+  },
+  {
+    "rasterize_dpi": 400,
+    "pages": 5,
+    "source": "300-DPI JPEG scan, re-rasterised with pdftoppm",
+    "ocr_s_per_page_median": 1.978,
+    "median_s": 9.889,
+    "min_s": 9.772,
+    "max_s": 10.004,
+    "runs": 5,
+    "all_s": [
+      9.889,
+      9.928,
+      9.819,
+      9.772,
+      10.004
+    ],
+    "png_bytes_total": 40493350,
+    "output_pdf_bytes": 40466352,
+    "cer": 0.00191,
+    "wer": 0.00848,
+    "cer_text_layer": 0.00205
+  },
+  {
+    "rasterize_dpi": 600,
+    "pages": 5,
+    "source": "300-DPI JPEG scan, re-rasterised with pdftoppm",
+    "ocr_s_per_page_median": 3.432,
+    "median_s": 17.162,
+    "min_s": 16.968,
+    "max_s": 17.396,
+    "runs": 5,
+    "all_s": [
+      17.096,
+      17.25,
+      17.162,
+      17.396,
+      16.968
+    ],
+    "png_bytes_total": 66439293,
+    "output_pdf_bytes": 66374623,
+    "cer": 0.00226,
+    "wer": 0.00925,
+    "cer_text_layer": 0.00248
+  }
+]

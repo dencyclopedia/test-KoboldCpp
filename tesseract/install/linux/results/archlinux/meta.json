@@ -1,0 +1,6 @@
+{
+"runner_os": "ubuntu24", "runner_image_version": "20261122.23.1",
+"cpu": "AMD EPYC 7763 64-Core Processor", "cores": 4,
+"docker": "Docker version 28.0.4, build b8034c0", "date_utc": "2026-11-28T05:16:18Z",
+"run": "GitHub Actions run 46111318072", "git_sha": "a6fa865540abd61fa98e77ec279920788a6ea746"
+}

@@ -1,0 +1,41 @@
+$ grep PRETTY_NAME /etc/os-release; uname -m; dotnet --version
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+x86_64
+8.0.134
+
+$ command -v tesseract || echo '(no tesseract on this machine)'
+(no tesseract on this machine)
+
+$ dpkg -l | grep -E 'libtesseract|liblept' || echo '(no libtesseract / liblept packages)'
+(no libtesseract / liblept packages)
+
+$ grep -E 'PackageReference' project/linuxtest.csproj
+    <PackageReference Include="TesseractOCR" Version="5.5.10" />
+    <PackageReference Include="TesseractOCR.Languages.English" Version="1.0.0" />
+
+$ cd project && rm -rf bin obj && dotnet build -c Debug --nologo 2>&1 | grep -E '^ +[0-9]+ (Warning|Error)|Time Elapsed' ; cd ..
+    3 Warning(s)
+    0 Error(s)
+Time Elapsed 00:00:03.79
+
+$ find project/bin/Debug/net8.0 -type l | wc -l   # symlinks in the build output
+0
+
+$ ls project/bin/Debug/net8.0/runtimes/linux-x64/native project/bin/Debug/net8.0/tessdata
+project/bin/Debug/net8.0/runtimes/linux-x64/native:
+libleptonica.so.6
+libtesseract.so.5
+
+project/bin/Debug/net8.0/tessdata:
+eng.traineddata
+
+$ dotnet project/bin/Debug/net8.0/linuxtest.dll work/clean.png 2>&1 | grep -v '^tessdata'
+=== work/clean.png
+Estimating resolution as 360
+mean_confidence 0.95
+--- text
+The quick brown fox jumps over the lazy dog.
+
+Invoice 20481 total 1,234.56 EUR due 2026-12-31
+--- end
+

@@ -1,0 +1,68 @@
+$ pdfsandwich -verbose -lang eng -o sw.pdf one.pdf ; pdfimages -list sw.pdf
+# exit code: 0
+--- stdout ---
+pdfsandwich version 0.1.7
+Checking for convert:
+convert -version
+Version: ImageMagick 6.9.12-98 Q16 x86_64 18038 https://legacy.imagemagick.org
+Copyright: (C) 1999 ImageMagick Studio LLC
+License: https://imagemagick.org/script/license.php
+Features: Cipher DPC Modules OpenMP(4.5) 
+Delegates (built-in): bzlib djvu fftw fontconfig freetype heic jbig jng jp2 jpeg lcms lqr ltdl lzma openexr pangocairo png raw tiff webp wmf x xml zlib
+Checking for unpaper:
+unpaper -V
+7.0.0
+Checking for tesseract:
+tesseract -v
+tesseract 5.5.5
+ leptonica-1.82.0
+  libgif 5.2.1 : libjpeg 8d (libjpeg-turbo 2.1.5) : libpng 1.6.43 : libtiff 4.5.1 : zlib 1.3 : libwebp 1.3.2 : libopenjp2 2.5.0
+ Found AVX512BW
+ Found AVX512F
+ Found AVX512VNNI
+ Found AVX2
+ Found AVX
+ Found FMA
+ Found SSE4.1
+ Found OpenMP 201511
+ Found libarchive 3.7.2 zlib/1.3 liblzma/5.4.5 bz2lib/1.0.8 liblz4/1.9.4 libzstd/1.5.5
+ Found libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10
+Checking for gs:
+gs -v
+GPL Ghostscript 10.02.1 (2023-11-01)
+Copyright (C) 2023 Artifex Software, Inc.  All rights reserved.
+Checking for pdfinfo:
+pdfinfo -v
+Checking for pdfunite:
+pdfunite -v
+Input file: "one.pdf"
+Output file: "sw.pdf"
+Number of pages in inputfile: 1
+More threads than pages. Using 1 threads instead.
+Processing page 1.
+identify -format "%w\n%h\n"  "/tmp/pdfsandwich_tmp552639/pdfsandwich_inputfile1a1289.pdf[0]" 
+convert -units PixelsPerInch  -type Bilevel -density 300x300  "/tmp/pdfsandwich_tmp552639/pdfsandwich_inputfile1a1289.pdf[0]" /tmp/pdfsandwich_tmp552639/pdfsandwich8934cd.pbm
+unpaper --overwrite  --no-grayfilter --layout none /tmp/pdfsandwich_tmp552639/pdfsandwich8934cd.pbm /tmp/pdfsandwich_tmp552639/pdfsandwich3827e5_unpaper.pbm
+Processing sheet #1: /tmp/pdfsandwich_tmp552639/pdfsandwich8934cd.pbm -> /tmp/pdfsandwich_tmp552639/pdfsandwich3827e5_unpaper.pbm
+convert -units PixelsPerInch -density 300x300 /tmp/pdfsandwich_tmp552639/pdfsandwich3827e5_unpaper.pbm /tmp/pdfsandwich_tmp552639/pdfsandwich89a21f.tif
+OMP_THREAD_LIMIT=1 tesseract /tmp/pdfsandwich_tmp552639/pdfsandwich89a21f.tif /tmp/pdfsandwich_tmp552639/pdfsandwichfce9d9  -l eng pdf 
+OCR pdf generated. Renaming output file to /tmp/pdfsandwich_tmp552639/pdfsandwichd3cd07.pdf
+
+OCR done. Writing "sw.pdf"
+
+sw.pdf generated.
+
+Done.
+page   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio
+--------------------------------------------------------------------------------------------
+   1     0 image    2481  3507  gray    1   1  ccitt  no        11  0   300   300 34.6K 3.3%
+--- stderr ---
+pdfinfo version 24.02.0
+Copyright 2005-2024 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
+pdfunite version 24.02.0
+Copyright 2005-2024 The Poppler Developers - http://poppler.freedesktop.org
+Copyright 1996-2011, 2022 Glyph & Cog, LLC
+[image2 @ 0x5608c4661b40] Encoder did not produce proper pts, making some up.
+[image2 @ 0x5608c4661b40] The specified filename '/tmp/pdfsandwich_tmp552639/pdfsandwich3827e5_unpaper.pbm' does not contain an image sequence pattern or a pattern is invalid.
+[image2 @ 0x5608c4661b40] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.

@@ -1,0 +1,403 @@
+[1;32mroot@fedora[0m:[1;34m/[0m# cat /etc/os-release | head -4
+NAME="Fedora Linux"
+VERSION="45 (Container Image)"
+RELEASE_TYPE=stable
+ID=fedora
+[1;32mroot@fedora[0m:[1;34m/[0m# command -v tesseract || echo 'tesseract: not installed'
+tesseract: not installed
+[1;32mroot@fedora[0m:[1;34m/[0m# tesseract --version
+sh: line 1: tesseract: command not found
+[1;32mroot@fedora[0m:[1;34m/[0m# dnf install -y tesseract
+Updating and loading repositories:
+[?25l Fedora 45 openh264 (From Cisco) - x86_64                  ???% [<=>               ] |   0.0   B/s |   0.0   B |  00m00s[0J Fedora 45 openh264 (From Cisco) - x86_64                  100% [==================] |   8.0   B/s | 986.0   B |  00m00s
+ Fedora 45 - x86_64 - Updates                               85% [===============   ] |  64.0 KiB/s |  15.7 KiB |  00m00s
+ Fedora 45 - x86_64                                        ???% [<=>               ] |   0.0   B/s |   0.0   B |  00m00s[2A[0J Fedora 45 openh264 (From Cisco) - x86_64                  100% [==================] |   8.0   B/s | 986.0   B |  00m00s
+ Fedora 45 - x86_64 - Updates                              100% [==================] |  64.0 KiB/s |  18.4 KiB |  00m00s
+ Fedora 45 - x86_64                                        100% [==================] |   4.0   B/s |  20.4 KiB |  00m00s[2A[0J Fedora 45 openh264 (From Cisco) - x86_64                  100% [==================] |   8.0   B/s | 986.0   B |  00m00s
+ Fedora 45 - x86_64 - Updates                              100% [==================] |  64.0 KiB/s |  25.3 KiB |  00m00s
+ Fedora 45 - x86_64                                        100% [==================] |   4.0   B/s |  26.2 KiB |  00m00s[2A[0J Fedora 45 openh264 (From Cisco) - x86_64                  100% [==================] |   8.0   B/s |   4.0 KiB |  00m00s
+ Fedora 45 - x86_64 - Updates                               14% [===               ] |  64.0 KiB/s | 260.7 KiB |  00m23s
+ Fedora 45 - x86_64                                        100% [==================] |   4.0   B/s |  26.2 KiB |  00m00s[2A[0J Fedora 45 - x86_64 - Updates                                                   100% |  11.5 MiB/s |   6.3 MiB |  00m01s
+ Fedora 45 openh264 (From Cisco) - x86_64                  100% [==================] |   8.0   B/s |   4.0 KiB |  00m00s
+ Fedora 45 - x86_64                                          9% [==                ] |   4.0   B/s |  60.3 KiB |  01d15h[1A[0J Fedora 45 openh264 (From Cisco) - x86_64                  100% [==================] |   8.0   B/s |   4.0 KiB |  00m00s
+ Fedora 45 - x86_64                                        100% [==================] |   4.0   B/s | 609.6 KiB |  00m00s[1A[0J Fedora 45 openh264 (From Cisco) - x86_64                  100% [==================] |   3.9 KiB/s |   4.0 KiB |  00m00s
+ Fedora 45 - x86_64                                         36% [=======           ] |  14.0 MiB/s |  14.3 MiB |  00m01s[1A[0J Fedora 45 openh264 (From Cisco) - x86_64                                       100% |   5.3 KiB/s |   5.3 KiB |  00m01s
+ Fedora 45 - x86_64                                         85% [===============   ] |  14.0 MiB/s |  33.8 MiB |  00m00s[0J Fedora 45 - x86_64                                         93% [================= ] |  14.0 MiB/s |  36.9 MiB |  00m00s[0J Fedora 45 - x86_64                                                             100% |  31.8 MiB/s |  36.9 MiB |  00m01s
+]9;4;0;0\[?25hRepositories loaded.
+[1mPackage                                [0m [1mArch      [0m [1mVersion                                [0m [1mRepository     [0m [1m         Size[0m
+Installing:
+[32m tesseract                             [0m x86_64     0:5.5.4-1.fc45                          updates              83.5 KiB
+Installing dependencies:
+[32m giflib                                [0m x86_64     0:6.1.3-3.fc45                          fedora              122.1 KiB
+[32m jbigkit-libs                          [0m x86_64     0:2.1-34.fc45                           fedora              117.2 KiB
+[32m leptonica                             [0m x86_64     0:1.87.0-5.fc45                         fedora                3.2 MiB
+[32m libjpeg-turbo                         [0m x86_64     0:3.1.4.1-2.fc45                        fedora              821.8 KiB
+[32m liblerc                               [0m x86_64     0:4.3.0-1.fc45                          updates             665.2 KiB
+[32m libpng                                [0m x86_64     2:1.6.59-1.fc45                         updates             253.7 KiB
+[32m libtiff                               [0m x86_64     0:4.7.2-3.fc45                          updates             644.5 KiB
+[32m libwebp                               [0m x86_64     0:1.6.0-4.fc45                          fedora              968.1 KiB
+[32m tesseract-common                      [0m noarch     0:5.5.4-1.fc45                          updates              14.7 KiB
+[32m tesseract-langpack-eng                [0m noarch     0:4.1.0-13.fc45                         fedora                3.9 MiB
+[32m tesseract-libs                        [0m x86_64     0:5.5.4-1.fc45                          updates               3.4 MiB
+[32m tesseract-tessdata-doc                [0m noarch     0:4.1.0-13.fc45                         fedora               15.0 KiB
+
+Transaction Summary:
+ Installing:        13 packages
+
+Total size of inbound packages is 6 MiB. Need to download 6 MiB.
+After this operation, 14 MiB extra will be used (install 14 MiB, remove 0 B).
+[?25l[ 1/13] tesseract-libs-0:5.5.4-1.fc45.x86_64                 0% [<=>               ] |  55.0   B/s |   0.0   B |  07h15m
+------------------------------------------------------------------------------------------------------------------------
+[ 0/13] Total                                                0% [<=>               ] |  55.0   B/s |   0.0   B |  01d06h]9;4;1;0\[2A[0J[ 1/13] tesseract-0:5.5.4-1.fc45.x86_64                                         100% |   3.7 MiB/s |  49.8 KiB |  00m00s
+[ 2/13] tesseract-libs-0:5.5.4-1.fc45.x86_64                 9% [==                ] |  55.0   B/s | 126.7 KiB |  06h36m
+[ 3/13] leptonica-0:1.87.0-5.fc45.x86_64                     2% [                  ] | 977.8 KiB/s |  34.2 KiB |  00m01s
+------------------------------------------------------------------------------------------------------------------------
+[ 1/13] Total                                                3% [=                 ] |  55.0   B/s | 210.8 KiB |  01d05h]9;4;1;3\[3A[0J[ 2/13] tesseract-common-0:5.5.4-1.fc45.noarch                                  100% |   3.0 MiB/s |  24.3 KiB |  00m00s
+[ 3/13] tesseract-libs-0:5.5.4-1.fc45.x86_64                27% [=====             ] |  55.0   B/s | 381.1 KiB |  05h17m
+[ 4/13] leptonica-0:1.87.0-5.fc45.x86_64                    15% [===               ] | 977.8 KiB/s | 194.0 KiB |  00m01s
+------------------------------------------------------------------------------------------------------------------------
+[ 2/13] Total                                               11% [==                ] |  55.0   B/s | 649.3 KiB |  01d02h]9;4;1;11\[3A[0J[ 3/13] giflib-0:6.1.3-3.fc45.x86_64                                            100% |   6.0 MiB/s |  55.6 KiB |  00m00s
+[ 4/13] tesseract-libs-0:5.5.4-1.fc45.x86_64                96% [================= ] |  55.0   B/s |   1.3 MiB |  15m28s
+[ 5/13] leptonica-0:1.87.0-5.fc45.x86_64                    54% [==========        ] | 977.8 KiB/s | 706.2 KiB |  00m00s
+------------------------------------------------------------------------------------------------------------------------
+[ 3/13] Total                                               37% [=======           ] |  55.0   B/s |   2.1 MiB |  18h49m]9;4;1;37\[3A[0J[ 4/13] tesseract-libs-0:5.5.4-1.fc45.x86_64                                    100% |  37.1 MiB/s |   1.4 MiB |  00m00s
+[ 5/13] leptonica-0:1.87.0-5.fc45.x86_64                    59% [===========       ] | 977.8 KiB/s | 770.1 KiB |  00m00s
+[ 6/13] libjpeg-turbo-0:3.1.4.1-2.fc45.x86_64                0% [<=>               ] |  18.0   B/s |   0.0   B |  03h50m
+------------------------------------------------------------------------------------------------------------------------
+[ 4/13] Total                                               39% [=======           ] |  55.0   B/s |   2.2 MiB |  18h14m]9;4;1;39\[3A[0J[ 5/13] leptonica-0:1.87.0-5.fc45.x86_64                                        100% |  34.0 MiB/s |   1.3 MiB |  00m00s
+[ 6/13] libjpeg-turbo-0:3.1.4.1-2.fc45.x86_64                0% [<=>               ] |  18.0   B/s |   0.0   B |  03h50m
+[ 7/13] libwebp-0:1.6.0-4.fc45.x86_64                        0% [<=>               ] |  16.0   B/s |   0.0   B |  05h50m
+------------------------------------------------------------------------------------------------------------------------
+[ 5/13] Total                                               48% [=========         ] |  55.0   B/s |   2.8 MiB |  15h33m]9;4;1;48\[3A[0J[ 6/13] libjpeg-turbo-0:3.1.4.1-2.fc45.x86_64                                   100% |  13.9 MiB/s | 242.6 KiB |  00m00s
+[ 7/13] libwebp-0:1.6.0-4.fc45.x86_64                        0% [                  ] |  16.0   B/s |   2.3 KiB |  05h48m
+[ 8/13] tesseract-langpack-eng-0:4.1.0-13.fc45.noarch        0% [<=>               ] |  14.0   B/s |   0.0   B |  01d12h
+------------------------------------------------------------------------------------------------------------------------
+[ 6/13] Total                                               52% [=========         ] |  55.0   B/s |   3.0 MiB |  14h17m]9;4;1;52\[3A[0J[ 7/13] libwebp-0:1.6.0-4.fc45.x86_64                                           100% |  14.6 MiB/s | 328.9 KiB |  00m00s
+[ 8/13] tesseract-langpack-eng-0:4.1.0-13.fc45.noarch        0% [                  ] |  14.0   B/s |  15.5 KiB |  01d11h
+[ 9/13] tesseract-tessdata-doc-0:4.1.0-13.fc45.noarch        0% [<=>               ] |  12.0   B/s |   0.0   B |  18m58s
+------------------------------------------------------------------------------------------------------------------------
+[ 7/13] Total                                               58% [===========       ] |  55.0   B/s |   3.3 MiB |  12h30m]9;4;1;58\[3A[0J[ 8/13] tesseract-langpack-eng-0:4.1.0-13.fc45.noarch                           100% |  52.5 MiB/s |   1.7 MiB |  00m00s
+[ 9/13] tesseract-tessdata-doc-0:4.1.0-13.fc45.noarch       16% [===               ] |  12.0   B/s |   2.3 KiB |  15m45s
+[10/13] libpng-2:1.6.59-1.fc45.x86_64                        0% [<=>               ] |  10.0   B/s |   0.0   B |  03h40m
+------------------------------------------------------------------------------------------------------------------------
+[ 8/13] Total                                               88% [================  ] |  55.0   B/s |   5.0 MiB |  03h24m]9;4;1;88\[3A[0J[ 9/13] tesseract-tessdata-doc-0:4.1.0-13.fc45.noarch                           100% | 606.3 KiB/s |  13.3 KiB |  00m00s
+[10/13] libpng-2:1.6.59-1.fc45.x86_64                       14% [===               ] |  10.0   B/s |  18.3 KiB |  03h09m
+[11/13] libtiff-0:4.7.2-3.fc45.x86_64                        0% [<=>               ] |  10.0   B/s |   0.0   B |  06h38m
+------------------------------------------------------------------------------------------------------------------------
+[ 9/13] Total                                               89% [================  ] |  55.0   B/s |   5.1 MiB |  03h15m]9;4;1;89\[3A[0J[10/13] libpng-2:1.6.59-1.fc45.x86_64                                           100% |   7.9 MiB/s | 129.2 KiB |  00m00s
+[11/13] libtiff-0:4.7.2-3.fc45.x86_64                        0% [<=>               ] |  10.0   B/s |   0.0   B |  06h38m
+[12/13] jbigkit-libs-0:2.1-34.fc45.x86_64                    0% [<=>               ] |  10.0   B/s |   0.0   B |  01h32m
+------------------------------------------------------------------------------------------------------------------------
+[10/13] Total                                               91% [================  ] |  55.0   B/s |   5.2 MiB |  02h40m]9;4;1;91\[3A[0J[11/13] jbigkit-libs-0:2.1-34.fc45.x86_64                                       100% |   6.6 MiB/s |  54.1 KiB |  00m00s
+[12/13] libtiff-0:4.7.2-3.fc45.x86_64                        0% [                  ] |  10.0   B/s |   2.3 KiB |  06h34m
+[13/13] liblerc-0:4.3.0-1.fc45.x86_64                        0% [                  ] |  22.3 KiB/s |   2.3 KiB |  00m10s
+------------------------------------------------------------------------------------------------------------------------
+[11/13] Total                                               92% [================= ] |  55.0   B/s |   5.2 MiB |  02h22m]9;4;1;92\[3A[0J[12/13] libtiff-0:4.7.2-3.fc45.x86_64                                           100% |  25.3 MiB/s | 233.4 KiB |  00m00s
+[13/13] liblerc-0:4.3.0-1.fc45.x86_64                        0% [                  ] |  22.3 KiB/s |   2.3 KiB |  00m10s
+------------------------------------------------------------------------------------------------------------------------
+[12/13] Total                                               96% [================= ] |  55.0   B/s |   5.5 MiB |  01h10m]9;4;1;96\[2A[0J[13/13] liblerc-0:4.3.0-1.fc45.x86_64                                           100% |  25.0 MiB/s | 230.8 KiB |  00m00s
+------------------------------------------------------------------------------------------------------------------------
+[13/13] Total                                                                   100% |  54.7 MiB/s |   5.7 MiB |  00m00s]9;4;0;0\
+Running transaction
+[?25l[ 1/15] Verify package files                                 0% [<=>               ] |   0.0   B/s |   0.0   B |  00m00s[0J[ 1/15] Verify package files                               100% [==================] | 777.0   B/s |  13.0   B |  00m00s[0J[ 1/15] Verify package files                                                    100% | 722.0   B/s |  13.0   B |  00m00s
+[ 2/15] Prepare transaction                                100% [==================] |   1.2 KiB/s |  13.0   B |  00m00s[0J[ 2/15] Prepare transaction                                                     100% |   1.0 KiB/s |  13.0   B |  00m00s
+[ 3/15] Installing libwebp-0:1.6.0-4.fc45.x86_64           100% [==================] | 316.5 MiB/s | 972.2 KiB |  00m00s[0J[ 3/15] Installing libwebp-0:1.6.0-4.fc45.x86_64                                100% | 189.9 MiB/s | 972.2 KiB |  00m00s
+[ 4/15] Installing libjpeg-turbo-0:3.1.4.1-2.fc45.x86_64   100% [==================] | 804.3 MiB/s | 823.6 KiB |  00m00s[0J[ 4/15] Installing libjpeg-turbo-0:3.1.4.1-2.fc45.x86_64                        100% | 268.1 MiB/s | 823.6 KiB |  00m00s
+[ 5/15] Installing liblerc-0:4.3.0-1.fc45.x86_64           100% [==================] | 651.1 MiB/s | 666.8 KiB |  00m00s[0J[ 5/15] Installing liblerc-0:4.3.0-1.fc45.x86_64                                100% | 217.0 MiB/s | 666.8 KiB |  00m00s
+[ 6/15] Installing jbigkit-libs-0:2.1-34.fc45.x86_64       100% [==================] |   0.0   B/s | 119.2 KiB |  00m00s[0J[ 6/15] Installing jbigkit-libs-0:2.1-34.fc45.x86_64                            100% | 116.4 MiB/s | 119.2 KiB |  00m00s
+[ 7/15] Installing libtiff-0:4.7.2-3.fc45.x86_64           100% [==================] | 631.6 MiB/s | 646.8 KiB |  00m00s[0J[ 7/15] Installing libtiff-0:4.7.2-3.fc45.x86_64                                100% | 210.5 MiB/s | 646.8 KiB |  00m00s
+[ 8/15] Installing libpng-2:1.6.59-1.fc45.x86_64           100% [==================] |   0.0   B/s | 254.9 KiB |  00m00s[0J[ 8/15] Installing libpng-2:1.6.59-1.fc45.x86_64                                100% | 124.5 MiB/s | 254.9 KiB |  00m00s
+[ 9/15] Installing tesseract-tessdata-doc-0:4.1.0-13.fc45. 100% [==================] |   0.0   B/s |  15.7 KiB |  00m00s[0J[ 9/15] Installing tesseract-tessdata-doc-0:4.1.0-13.fc45.noarch                100% |  15.3 MiB/s |  15.7 KiB |  00m00s
+[10/15] Installing tesseract-common-0:5.5.4-1.fc45.noarch  100% [==================] |  20.4 MiB/s |  20.9 KiB |  00m00s[0J[10/15] Installing tesseract-common-0:5.5.4-1.fc45.noarch                       100% |  10.2 MiB/s |  20.9 KiB |  00m00s
+[11/15] Installing tesseract-langpack-eng-0:4.1.0-13.fc45. 100% [==================] | 435.9 MiB/s |   3.9 MiB |  00m00s[0J[11/15] Installing tesseract-langpack-eng-0:4.1.0-13.fc45.noarch                100% | 392.3 MiB/s |   3.9 MiB |  00m00s
+[12/15] Installing giflib-0:6.1.3-3.fc45.x86_64            100% [==================] |   0.0   B/s | 123.8 KiB |  00m00s[0J[12/15] Installing giflib-0:6.1.3-3.fc45.x86_64                                 100% | 120.9 MiB/s | 123.8 KiB |  00m00s
+[13/15] Installing leptonica-0:1.87.0-5.fc45.x86_64        100% [==================] | 457.5 MiB/s |   3.2 MiB |  00m00s[0J[13/15] Installing leptonica-0:1.87.0-5.fc45.x86_64                             100% | 400.3 MiB/s |   3.2 MiB |  00m00s
+[14/15] Installing tesseract-libs-0:5.5.4-1.fc45.x86_64    100% [==================] | 480.3 MiB/s |   3.4 MiB |  00m00s[0J[14/15] Installing tesseract-libs-0:5.5.4-1.fc45.x86_64                         100% | 373.5 MiB/s |   3.4 MiB |  00m00s
+[15/15] Installing tesseract-0:5.5.4-1.fc45.x86_64         100% [==================] |   0.0   B/s |  85.2 KiB |  00m00s[0J[15/15] Installing tesseract-0:5.5.4-1.fc45.x86_64         100% [==================] |   8.3 MiB/s |  85.2 KiB |  00m00s
+>>> Running %triggerin scriptlet: filesystem-0:3.18-59.fc45.x86_64[1A[0J[15/15] Installing tesseract-0:5.5.4-1.fc45.x86_64         100% [==================] |   8.3 MiB/s |  85.2 KiB |  00m00s[0J[15/15] Installing tesseract-0:5.5.4-1.fc45.x86_64         100% [==================] |   8.3 MiB/s |  85.2 KiB |  00m00s
+>>> Running %triggerin scriptlet: glibc-common-0:2.44-2.fc45.x86_64[1A[0J[15/15] Installing tesseract-0:5.5.4-1.fc45.x86_64         100% [==================] |   8.3 MiB/s |  85.2 KiB |  00m00s[0J[15/15] Installing tesseract-0:5.5.4-1.fc45.x86_64                              100% |   1.2 MiB/s |  85.2 KiB |  00m00s
+]9;4;0;0\[?25hComplete!
+]9;4;0;0\[?25h[1;32mroot@fedora[0m:[1;34m/[0m# dnf clean all
+Removed 18 files, 11 directories (total of 87 MiB). 0 errors occurred.
+[1;32mroot@fedora[0m:[1;34m/[0m# rpm -qa | grep -Ei 'tesseract|lept' | sort
+leptonica-1.87.0-5.fc45.x86_64
+tesseract-5.5.4-1.fc45.x86_64
+tesseract-common-5.5.4-1.fc45.noarch
+tesseract-langpack-eng-4.1.0-13.fc45.noarch
+tesseract-libs-5.5.4-1.fc45.x86_64
+tesseract-tessdata-doc-4.1.0-13.fc45.noarch
+[1;32mroot@fedora[0m:[1;34m/[0m# dnf info --installed tesseract
+Installed packages
+[1m[32mName            : tesseract[0m
+Epoch           : 0
+Version         : 5.5.4
+Release         : 1.fc45
+Architecture    : x86_64
+Installed size  : 83.5 KiB
+Source          : tesseract-5.5.4-1.fc45.src.rpm
+From repository : updates
+Summary         : Raw OCR Engine
+URL             : https://github.com/tesseract-ocr/tesseract
+License         : Apache-2.0
+Description     : A commercial quality OCR engine originally developed at HP between 1985 and
+                : 1995. In 1995, this engine was among the top 3 evaluated by UNLV. It was
+                : open-sourced by HP and UNLV in 2005.
+Vendor          : Fedora Project
+[1;32mroot@fedora[0m:[1;34m/[0m# dnf repoquery --qf '%{name}\n' 'tesseract-langpack-*' 'tesseract-script-*' 2>/dev/null | sort -u
+tesseract-langpack-afr
+tesseract-langpack-amh
+tesseract-langpack-ara
+tesseract-langpack-asm
+tesseract-langpack-aze
+tesseract-langpack-aze_cyrl
+tesseract-langpack-bel
+tesseract-langpack-ben
+tesseract-langpack-bod
+tesseract-langpack-bos
+tesseract-langpack-bre
+tesseract-langpack-bul
+tesseract-langpack-cat
+tesseract-langpack-ceb
+tesseract-langpack-ces
+tesseract-langpack-chi_sim
+tesseract-langpack-chi_sim_vert
+tesseract-langpack-chi_tra
+tesseract-langpack-chi_tra_vert
+tesseract-langpack-chr
+tesseract-langpack-cos
+tesseract-langpack-cym
+tesseract-langpack-dan
+tesseract-langpack-deu
+tesseract-langpack-div
+tesseract-langpack-dzo
+tesseract-langpack-ell
+tesseract-langpack-eng
+tesseract-langpack-enm
+tesseract-langpack-epo
+tesseract-langpack-est
+tesseract-langpack-eus
+tesseract-langpack-fao
+tesseract-langpack-fas
+tesseract-langpack-fil
+tesseract-langpack-fin
+tesseract-langpack-fra
+tesseract-langpack-frk
+tesseract-langpack-frm
+tesseract-langpack-fry
+tesseract-langpack-gla
+tesseract-langpack-gle
+tesseract-langpack-glg
+tesseract-langpack-grc
+tesseract-langpack-guj
+tesseract-langpack-hat
+tesseract-langpack-heb
+tesseract-langpack-hin
+tesseract-langpack-hrv
+tesseract-langpack-hun
+tesseract-langpack-hye
+tesseract-langpack-iku
+tesseract-langpack-ind
+tesseract-langpack-isl
+tesseract-langpack-ita
+tesseract-langpack-ita_old
+tesseract-langpack-jav
+tesseract-langpack-jpn
+tesseract-langpack-jpn_vert
+tesseract-langpack-kan
+tesseract-langpack-kat
+tesseract-langpack-kat_old
+tesseract-langpack-kaz
+tesseract-langpack-khm
+tesseract-langpack-kir
+tesseract-langpack-kmr
+tesseract-langpack-kor
+tesseract-langpack-kor_vert
+tesseract-langpack-lao
+tesseract-langpack-lat
+tesseract-langpack-lav
+tesseract-langpack-lit
+tesseract-langpack-ltz
+tesseract-langpack-mal
+tesseract-langpack-mar
+tesseract-langpack-mkd
+tesseract-langpack-mlt
+tesseract-langpack-mon
+tesseract-langpack-mri
+tesseract-langpack-msa
+tesseract-langpack-mya
+tesseract-langpack-nep
+tesseract-langpack-nld
+tesseract-langpack-nor
+tesseract-langpack-oci
+tesseract-langpack-ori
+tesseract-langpack-pan
+tesseract-langpack-pol
+tesseract-langpack-por
+tesseract-langpack-pus
+tesseract-langpack-que
+tesseract-langpack-ron
+tesseract-langpack-rus
+tesseract-langpack-san
+tesseract-langpack-sin
+tesseract-langpack-slk
+tesseract-langpack-slv
+tesseract-langpack-snd
+tesseract-langpack-spa
+tesseract-langpack-spa_old
+tesseract-langpack-sqi
+tesseract-langpack-srp
+tesseract-langpack-srp_latn
+tesseract-langpack-sun
+tesseract-langpack-swa
+tesseract-langpack-swe
+tesseract-langpack-syr
+tesseract-langpack-tam
+tesseract-langpack-tat
+tesseract-langpack-tel
+tesseract-langpack-tgk
+tesseract-langpack-tha
+tesseract-langpack-tir
+tesseract-langpack-ton
+tesseract-langpack-tur
+tesseract-langpack-uig
+tesseract-langpack-ukr
+tesseract-langpack-urd
+tesseract-langpack-uzb
+tesseract-langpack-uzb_cyrl
+tesseract-langpack-vie
+tesseract-langpack-yid
+tesseract-langpack-yor
+tesseract-script-arabic
+tesseract-script-armenian
+tesseract-script-bengali
+tesseract-script-canadian_aboriginal
+tesseract-script-cherokee
+tesseract-script-cyrillic
+tesseract-script-devanagari
+tesseract-script-ethiopic
+tesseract-script-fraktur
+tesseract-script-georgian
+tesseract-script-greek
+tesseract-script-gujarati
+tesseract-script-gurmukhi
+tesseract-script-hangul
+tesseract-script-hangul_vert
+tesseract-script-hans
+tesseract-script-hans_vert
+tesseract-script-hant
+tesseract-script-hant_vert
+tesseract-script-hebrew
+tesseract-script-japanese
+tesseract-script-japanese_vert
+tesseract-script-kannada
+tesseract-script-khmer
+tesseract-script-lao
+tesseract-script-latin
+tesseract-script-malayalam
+tesseract-script-myanmar
+tesseract-script-oriya
+tesseract-script-sinhala
+tesseract-script-syriac
+tesseract-script-tamil
+tesseract-script-telugu
+tesseract-script-thaana
+tesseract-script-thai
+tesseract-script-tibetan
+tesseract-script-vietnamese
+[1;32mroot@fedora[0m:[1;34m/[0m# dnf repoquery --qf '%{name}\n' 'tesseract-langpack-*' 2>/dev/null | sort -u | wc -l
+123
+[1;32mroot@fedora[0m:[1;34m/[0m# dnf install --assumeno tesseract-devel
+Updating and loading repositories:
+Repositories loaded.
+[1mPackage                            [0m [1mArch  [0m [1mVersion                            [0m [1mRepository                     [0m [1m     Size[0m
+Upgrading:
+[32m libzstd                           [0m x86_64 [1m0:1.6.0-1.fc45                     [0m updates                         754.7 KiB
+[2m   replacing libzstd               [0m [2mx86_64[0m [2m0:1.5.7-6.fc45                     [0m [2mf18332a422324da9b45596b39ceaf28[0m [2m956.1 KiB[0m
+Installing:
+[32m tesseract-devel                   [0m x86_64 0:5.5.4-1.fc45                      updates                          19.7 MiB
+Installing dependencies:
+[32m cmake-filesystem                  [0m x86_64 0:4.3.0-7.fc45                      updates                           0.0   B
+[32m leptonica-devel                   [0m x86_64 0:1.87.0-5.fc45                     fedora                          574.6 KiB
+[32m libjpeg-turbo-devel               [0m x86_64 0:3.1.4.1-2.fc45                    fedora                          354.2 KiB
+[32m liblerc-devel                     [0m x86_64 0:4.3.0-1.fc45                      updates                           4.3 MiB
+[32m libpkgconf                        [0m x86_64 0:2.5.1-2.fc45                      fedora                           90.1 KiB
+[32m libpng-devel                      [0m x86_64 2:1.6.59-1.fc45                     updates                         906.6 KiB
+[32m libtiff-devel                     [0m x86_64 0:4.7.2-3.fc45                      updates                         885.0 KiB
+[32m libwebp-devel                     [0m x86_64 0:1.6.0-4.fc45                      fedora                          121.7 KiB
+[32m libzstd-devel                     [0m x86_64 0:1.6.0-1.fc45                      updates                         229.1 KiB
+[32m pkgconf                           [0m x86_64 0:2.5.1-2.fc45                      fedora                           92.7 KiB
+[32m pkgconf-m4                        [0m noarch 0:2.5.1-2.fc45                      fedora                           14.3 KiB
+[32m pkgconf-pkg-config                [0m x86_64 0:2.5.1-2.fc45                      fedora                          989.0   B
+[32m xz-devel                          [0m x86_64 1:5.8.3-2.fc45                      fedora                          258.8 KiB
+[32m zlib-ng-compat-devel              [0m x86_64 0:2.3.3-6.fc45                      fedora                          107.0 KiB
+
+Transaction Summary:
+ Installing:        15 packages
+ Upgrading:          1 package
+ Replacing:          1 package
+
+Total size of inbound packages is 8 MiB. Need to download 8 MiB.
+After this operation, 27 MiB extra will be used (install 28 MiB, remove 956 KiB).
+Operation aborted by the user.
+[1;32mroot@fedora[0m:[1;34m/[0m# tesseract --version
+tesseract 5.5.4
+ leptonica-1.87.0
+  libgif 6.1.3 : libjpeg 6b (libjpeg-turbo 3.1.4.1) : libpng 1.6.59 : libtiff 4.7.2 : zlib 1.3.1.zlib-ng : libwebp 1.6.0
+ Found AVX512BW
+ Found AVX512F
+ Found AVX512VNNI
+ Found AVX2
+ Found AVX
+ Found FMA
+ Found SSE4.1
+ Found libcurl/8.21.0 OpenSSL/4.0.3 zlib/1.3.1.zlib-ng brotli/1.2.1 zstd/1.5.7 libidn2/2.3.8 libpsl/0.23.1 libssh/0.12.2/openssl/zlib nghttp2/1.69.0 ngtcp2/1.22.1 nghttp3/1.18.0 mit-krb5/1.22.2 OpenLDAP/2.6.15
+[1;32mroot@fedora[0m:[1;34m/[0m# tesseract --list-langs
+List of available languages in "/usr/share/tesseract/tessdata/" (1):
+eng
+[1;32mroot@fedora[0m:[1;34m/[0m# tesseract /samples/receipt.png -
+Estimating resolution as 246
+CORNER MARKET
+12 Harbour Street
+
+Oat milk 1L 2.49
+Sourdough loaf 3.80
+Free-range eggs x6 2.95
+Bananas 1.2kg 1.38
+Dark chocolate 85% 2.20
+Coffee beans 250g 6.50
+SUBTOTAL 19.32
+VAT 5% 0.97
+TOTAL 20.29
+
+CARD ****4821 APPROVED
+Thank you for shopping!
+[1;32mroot@fedora[0m:[1;34m/[0m# command -v tesseract; ls -la '/usr/share/tesseract/tessdata/'; du -sh '/usr/share/tesseract/tessdata/'
+/usr/sbin/tesseract
+total 4036
+drwxr-xr-x 4 root root    4096 Nov 28 05:16 .
+drwxr-xr-x 3 root root    4096 Nov 28 05:16 ..
+drwxr-xr-x 2 root root    4096 Nov 28 05:16 configs
+-rw-r--r-- 1 root root 4113088 Oct 30  2019 eng.traineddata
+drwxr-xr-x 2 root root    4096 Nov 28 05:16 tessconfigs
+4.1M	/usr/share/tesseract/tessdata/
+[1;32mroot@fedora[0m:[1;34m/[0m# tesseract /samples/receipt.png - -l xyz
+Error opening data file /usr/share/tesseract/tessdata/xyz.traineddata
+Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory.
+Failed loading language 'xyz'
+Tesseract couldn't load any languages!
+Could not initialize tesseract.
+[1;32mroot@fedora[0m:[1;34m/[0m# tesseract /samples/receipt.png - --tessdata-dir /nonexistent
+Error opening data file /nonexistent/eng.traineddata
+Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory.
+Failed loading language 'eng'
+Tesseract couldn't load any languages!
+Could not initialize tesseract.
+[1;32mroot@fedora[0m:[1;34m/[0m# TESSDATA_PREFIX=/tmp tesseract /samples/receipt.png -
+Error opening data file /tmp/eng.traineddata
+Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory.
+Failed loading language 'eng'
+Tesseract couldn't load any languages!
+Could not initialize tesseract.
+[1;32mroot@fedora[0m:[1;34m/[0m# tesseract /samples/missing.png -
+Error, cannot read input file /samples/missing.png: No such file or directory
+Error during processing.

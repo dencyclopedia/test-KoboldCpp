@@ -1,0 +1,26 @@
+{
+  "date_utc": "2026-11-28T06:41:44+00:00",
+  "runner": "github-actions",
+  "runner_image": "ubuntu24 20261122.23.1",
+  "os": "Ubuntu 24.04.5 LTS",
+  "kernel": "7.0.0-1020-azure",
+  "cpu_model": "AMD EPYC 7763 64-Core Processor",
+  "cpu_cores_logical": 4,
+  "mem_total": "15Gi",
+  "engine": "tesseract 5.5.5 |  leptonica-1.82.0",
+  "engine_path": "/opt/tess555/bin/tesseract",
+  "models": {
+    "tessdata_fast": "87416418657359cb625c412a48b6e1d6d41c29bd",
+    "tessdata": "ced78752cc61322fb554c280d13360b35b8684e4",
+    "tessdata_best": "e12c65a915945e4c28e237a9b52bc4a8f39a0cec"
+  },
+  "git_sha": "16ad967e8c13dbbd09d3050c883ba995f64166ea",
+  "run_url": "GitHub Actions run 46115476897",
+  "python": "3.12.3",
+  "training_tools": "built from source: tesseract tag 5.5.5, ./configure && make training (bench/train/build-tesseract.sh)",
+  "start_model": "eng from tessdata_best (pinned commit)",
+  "font": "OCR-A (fonts-ocr-a, John Sauter, public domain)",
+  "sizes": "100 300 1000",
+  "max_iterations": 4000,
+  "heldout_lines": 300
+}

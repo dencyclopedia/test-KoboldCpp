@@ -1,0 +1,20 @@
+# TesseractOCR 5.5.6  nupkg sha256 ca113f0729cb785e9924c810122e74a7cf5ddca130aafe399b1506e0a00b5ee6  bytes 23700800
+193536	lib/netstandard2.0/TesseractOCR.dll
+193536	lib/netstandard2.1/TesseractOCR.dll
+3922872	runtimes/linux-arm64/native/libleptonica.so.6
+4962944	runtimes/linux-arm64/native/libtesseract.so.5
+3444856	runtimes/linux-x64/native/libleptonica.so.6
+4620608	runtimes/linux-x64/native/libtesseract.so.5
+2798576	runtimes/osx-arm64/native/libleptonica.6.dylib
+3433552	runtimes/osx-arm64/native/libtesseract.5.dylib
+2952576	runtimes/osx-x64/native/libleptonica.6.dylib
+3566384	runtimes/osx-x64/native/libtesseract.5.dylib
+4320256	runtimes/win-arm64/native/leptonica-1.87.0.dll
+59904	runtimes/win-arm64/native/tesseract.exe
+2849792	runtimes/win-arm64/native/tesseract55.dll
+5450752	runtimes/win-x64/native/leptonica-1.87.0.dll
+67584	runtimes/win-x64/native/tesseract.exe
+2978304	runtimes/win-x64/native/tesseract55.dll
+4280832	runtimes/win-x86/native/leptonica-1.87.0.dll
+61952	runtimes/win-x86/native/tesseract.exe
+2500608	runtimes/win-x86/native/tesseract55.dll

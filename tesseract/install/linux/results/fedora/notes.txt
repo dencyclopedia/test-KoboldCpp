@@ -1,0 +1,2 @@
+rootfs_kb_before=207064
+rootfs_kb_after=311396

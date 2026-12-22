@@ -1,0 +1,12 @@
+# TesseractOCR 5.5.2  nupkg sha256 2d11e0a45f8f5887d91277dd61e4b2b57423be0e06aefba432484ebc33a8a794  bytes 9319776
+163840	lib/netstandard2.0/TesseractOCR.dll
+163840	lib/netstandard2.1/TesseractOCR.dll
+4299776	lib/leptonica-1.85.0.dll
+52736	lib/tesseract.exe
+2848768	lib/tesseract55.dll
+4299776	x64/leptonica-1.85.0.dll
+52736	x64/tesseract.exe
+2848768	x64/tesseract55.dll
+3525120	x86/leptonica-1.85.0.dll
+47616	x86/tesseract.exe
+2451968	x86/tesseract55.dll

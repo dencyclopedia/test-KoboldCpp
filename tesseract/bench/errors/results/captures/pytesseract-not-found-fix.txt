@@ -1,0 +1,26 @@
+$ /tmp/claude-0/venv-err/bin/python -c 'import pytesseract; from PIL import Image; pytesseract.pytesseract.tesseract_cmd = "/opt/tess555/bin/tesseract"; print(pytesseract.image_to_string(Image.open("line.png")))'
+# env PATH=/tmp/claude-0/venv-err/bin
+# exit code: 1
+--- stdout ---
+--- stderr ---
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import pytesseract; from PIL import Image; pytesseract.pytesseract.tesseract_cmd = "/opt/tess555/bin/tesseract"; print(pytesseract.image_to_string(Image.open("line.png")))
+                                                                                                                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/claude-0/venv-err/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 486, in image_to_string
+    return {
+           ~
+    ...<2 lines>...
+        Output.STRING: lambda: run_and_get_output(*args),
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    }[output_type]()
+    ~~~~~~~~~~~~~~^^
+  File "/tmp/claude-0/venv-err/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 489, in <lambda>
+    Output.STRING: lambda: run_and_get_output(*args),
+                           ~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/tmp/claude-0/venv-err/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 352, in run_and_get_output
+    run_tesseract(**kwargs)
+    ~~~~~~~~~~~~~^^^^^^^^^^
+  File "/tmp/claude-0/venv-err/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 284, in run_tesseract
+    raise TesseractError(proc.returncode, get_errors(error_string))
+pytesseract.pytesseract.TesseractError: (1, 'Error opening data file /opt/tess555/share/tessdata/eng.traineddata Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory. Failed loading language \'eng\' Tesseract couldn\'t load any languages! Could not initialize tesseract.')

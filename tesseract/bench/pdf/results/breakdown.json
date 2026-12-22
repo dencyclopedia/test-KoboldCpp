@@ -1,0 +1,194 @@
+[
+  {
+    "raster_format": "png",
+    "tesseract_output": "txt",
+    "pages": 20,
+    "raster_bytes_total": 109337725,
+    "pdftoppm": {
+      "median_s": 190.111,
+      "min_s": 190.003,
+      "max_s": 190.36,
+      "runs": 5,
+      "all_s": [
+        190.003,
+        190.349,
+        190.037,
+        190.111,
+        190.36
+      ]
+    },
+    "tesseract": {
+      "median_s": 28.321,
+      "min_s": 28.185,
+      "max_s": 28.392,
+      "runs": 5,
+      "all_s": [
+        28.185,
+        28.319,
+        28.392,
+        28.321,
+        28.377
+      ]
+    }
+  },
+  {
+    "raster_format": "png",
+    "tesseract_output": "pdf",
+    "pages": 20,
+    "raster_bytes_total": 109337725,
+    "pdftoppm": {
+      "median_s": 190.111,
+      "min_s": 190.003,
+      "max_s": 190.36,
+      "runs": 5,
+      "all_s": [
+        190.003,
+        190.349,
+        190.037,
+        190.111,
+        190.36
+      ]
+    },
+    "tesseract": {
+      "median_s": 28.764,
+      "min_s": 28.662,
+      "max_s": 28.888,
+      "runs": 5,
+      "all_s": [
+        28.888,
+        28.75,
+        28.764,
+        28.775,
+        28.662
+      ]
+    }
+  },
+  {
+    "raster_format": "png",
+    "tesseract_output": "-c textonly_pdf=1 pdf",
+    "pages": 20,
+    "raster_bytes_total": 109337725,
+    "pdftoppm": {
+      "median_s": 190.111,
+      "min_s": 190.003,
+      "max_s": 190.36,
+      "runs": 5,
+      "all_s": [
+        190.003,
+        190.349,
+        190.037,
+        190.111,
+        190.36
+      ]
+    },
+    "tesseract": {
+      "median_s": 28.381,
+      "min_s": 28.233,
+      "max_s": 28.548,
+      "runs": 5,
+      "all_s": [
+        28.548,
+        28.381,
+        28.233,
+        28.264,
+        28.494
+      ]
+    }
+  },
+  {
+    "raster_format": "jpeg",
+    "tesseract_output": "txt",
+    "pages": 20,
+    "raster_bytes_total": 19543242,
+    "pdftoppm": {
+      "median_s": 2.563,
+      "min_s": 2.554,
+      "max_s": 2.563,
+      "runs": 5,
+      "all_s": [
+        2.563,
+        2.563,
+        2.554,
+        2.563,
+        2.554
+      ]
+    },
+    "tesseract": {
+      "median_s": 26.531,
+      "min_s": 26.47,
+      "max_s": 26.634,
+      "runs": 5,
+      "all_s": [
+        26.634,
+        26.47,
+        26.506,
+        26.531,
+        26.619
+      ]
+    }
+  },
+  {
+    "raster_format": "jpeg",
+    "tesseract_output": "pdf",
+    "pages": 20,
+    "raster_bytes_total": 19543242,
+    "pdftoppm": {
+      "median_s": 2.563,
+      "min_s": 2.554,
+      "max_s": 2.563,
+      "runs": 5,
+      "all_s": [
+        2.563,
+        2.563,
+        2.554,
+        2.563,
+        2.554
+      ]
+    },
+    "tesseract": {
+      "median_s": 26.659,
+      "min_s": 26.585,
+      "max_s": 26.976,
+      "runs": 5,
+      "all_s": [
+        26.976,
+        26.597,
+        26.659,
+        26.585,
+        26.789
+      ]
+    }
+  },
+  {
+    "raster_format": "jpeg",
+    "tesseract_output": "-c textonly_pdf=1 pdf",
+    "pages": 20,
+    "raster_bytes_total": 19543242,
+    "pdftoppm": {
+      "median_s": 2.563,
+      "min_s": 2.554,
+      "max_s": 2.563,
+      "runs": 5,
+      "all_s": [
+        2.563,
+        2.563,
+        2.554,
+        2.563,
+        2.554
+      ]
+    },
+    "tesseract": {
+      "median_s": 26.687,
+      "min_s": 26.649,
+      "max_s": 26.789,
+      "runs": 5,
+      "all_s": [
+        26.678,
+        26.687,
+        26.766,
+        26.649,
+        26.789
+      ]
+    }
+  }
+]

@@ -1,0 +1,314 @@
+You are using make version: 4.3
+combine_tessdata -u /opt/tessdata/tessdata_best/eng.traineddata data/eng/ocra100
+Extracting tessdata components from /opt/tessdata/tessdata_best/eng.traineddata
+Wrote data/eng/ocra100.lstm
+Wrote data/eng/ocra100.lstm-punc-dawg
+Wrote data/eng/ocra100.lstm-word-dawg
+Wrote data/eng/ocra100.lstm-number-dawg
+Wrote data/eng/ocra100.lstm-unicharset
+Wrote data/eng/ocra100.lstm-recoder
+Wrote data/eng/ocra100.version
+Version:4.00.00alpha:eng:synth20170629:[1,36,0,1Ct3,3,16Mp3,3Lfys64Lfx96Lrx96Lfx512O1c1]
+17:lstm:size=11689099, offset=192
+18:lstm-punc-dawg:size=4322, offset=11689291
+19:lstm-word-dawg:size=3694794, offset=11693613
+20:lstm-number-dawg:size=4738, offset=15388407
+21:lstm-unicharset:size=6360, offset=15393145
+22:lstm-recoder:size=1012, offset=15399505
+23:version:size=80, offset=15400517
+unicharset_extractor --output_unicharset "data/ocra100/my.unicharset" --norm_mode 2 "data/ocra100/all-gt"
+Extracting unicharset from plain text file data/ocra100/all-gt
+Other case U of u is not in unicharset
+Other case P of p is not in unicharset
+Other case Q of q is not in unicharset
+Other case Z of z is not in unicharset
+Other case X of x is not in unicharset
+Wrote unicharset file data/ocra100/my.unicharset
+merge_unicharsets data/eng/ocra100.lstm-unicharset data/ocra100/my.unicharset "data/ocra100/unicharset"
+Loaded unicharset of size 112 from file data/eng/ocra100.lstm-unicharset
+Loaded unicharset of size 60 from file data/ocra100/my.unicharset
+Wrote unicharset file data/ocra100/unicharset.
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00648.png" -t "data/ocra100-ground-truth/tr-00648.gt.txt" > "data/ocra100-ground-truth/tr-00648.box"
+tesseract "data/ocra100-ground-truth/tr-00648.png" data/ocra100-ground-truth/tr-00648 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00401.png" -t "data/ocra100-ground-truth/tr-00401.gt.txt" > "data/ocra100-ground-truth/tr-00401.box"
+tesseract "data/ocra100-ground-truth/tr-00401.png" data/ocra100-ground-truth/tr-00401 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00923.png" -t "data/ocra100-ground-truth/tr-00923.gt.txt" > "data/ocra100-ground-truth/tr-00923.box"
+tesseract "data/ocra100-ground-truth/tr-00923.png" data/ocra100-ground-truth/tr-00923 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01091.png" -t "data/ocra100-ground-truth/tr-01091.gt.txt" > "data/ocra100-ground-truth/tr-01091.box"
+tesseract "data/ocra100-ground-truth/tr-01091.png" data/ocra100-ground-truth/tr-01091 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00662.png" -t "data/ocra100-ground-truth/tr-00662.gt.txt" > "data/ocra100-ground-truth/tr-00662.box"
+tesseract "data/ocra100-ground-truth/tr-00662.png" data/ocra100-ground-truth/tr-00662 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00761.png" -t "data/ocra100-ground-truth/tr-00761.gt.txt" > "data/ocra100-ground-truth/tr-00761.box"
+tesseract "data/ocra100-ground-truth/tr-00761.png" data/ocra100-ground-truth/tr-00761 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01352.png" -t "data/ocra100-ground-truth/tr-01352.gt.txt" > "data/ocra100-ground-truth/tr-01352.box"
+tesseract "data/ocra100-ground-truth/tr-01352.png" data/ocra100-ground-truth/tr-01352 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00632.png" -t "data/ocra100-ground-truth/tr-00632.gt.txt" > "data/ocra100-ground-truth/tr-00632.box"
+tesseract "data/ocra100-ground-truth/tr-00632.png" data/ocra100-ground-truth/tr-00632 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01333.png" -t "data/ocra100-ground-truth/tr-01333.gt.txt" > "data/ocra100-ground-truth/tr-01333.box"
+tesseract "data/ocra100-ground-truth/tr-01333.png" data/ocra100-ground-truth/tr-01333 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00492.png" -t "data/ocra100-ground-truth/tr-00492.gt.txt" > "data/ocra100-ground-truth/tr-00492.box"
+tesseract "data/ocra100-ground-truth/tr-00492.png" data/ocra100-ground-truth/tr-00492 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01664.png" -t "data/ocra100-ground-truth/tr-01664.gt.txt" > "data/ocra100-ground-truth/tr-01664.box"
+tesseract "data/ocra100-ground-truth/tr-01664.png" data/ocra100-ground-truth/tr-01664 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00320.png" -t "data/ocra100-ground-truth/tr-00320.gt.txt" > "data/ocra100-ground-truth/tr-00320.box"
+tesseract "data/ocra100-ground-truth/tr-00320.png" data/ocra100-ground-truth/tr-00320 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00399.png" -t "data/ocra100-ground-truth/tr-00399.gt.txt" > "data/ocra100-ground-truth/tr-00399.box"
+tesseract "data/ocra100-ground-truth/tr-00399.png" data/ocra100-ground-truth/tr-00399 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00665.png" -t "data/ocra100-ground-truth/tr-00665.gt.txt" > "data/ocra100-ground-truth/tr-00665.box"
+tesseract "data/ocra100-ground-truth/tr-00665.png" data/ocra100-ground-truth/tr-00665 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01541.png" -t "data/ocra100-ground-truth/tr-01541.gt.txt" > "data/ocra100-ground-truth/tr-01541.box"
+tesseract "data/ocra100-ground-truth/tr-01541.png" data/ocra100-ground-truth/tr-01541 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00379.png" -t "data/ocra100-ground-truth/tr-00379.gt.txt" > "data/ocra100-ground-truth/tr-00379.box"
+tesseract "data/ocra100-ground-truth/tr-00379.png" data/ocra100-ground-truth/tr-00379 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01208.png" -t "data/ocra100-ground-truth/tr-01208.gt.txt" > "data/ocra100-ground-truth/tr-01208.box"
+tesseract "data/ocra100-ground-truth/tr-01208.png" data/ocra100-ground-truth/tr-01208 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01706.png" -t "data/ocra100-ground-truth/tr-01706.gt.txt" > "data/ocra100-ground-truth/tr-01706.box"
+tesseract "data/ocra100-ground-truth/tr-01706.png" data/ocra100-ground-truth/tr-01706 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00288.png" -t "data/ocra100-ground-truth/tr-00288.gt.txt" > "data/ocra100-ground-truth/tr-00288.box"
+tesseract "data/ocra100-ground-truth/tr-00288.png" data/ocra100-ground-truth/tr-00288 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00733.png" -t "data/ocra100-ground-truth/tr-00733.gt.txt" > "data/ocra100-ground-truth/tr-00733.box"
+tesseract "data/ocra100-ground-truth/tr-00733.png" data/ocra100-ground-truth/tr-00733 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00912.png" -t "data/ocra100-ground-truth/tr-00912.gt.txt" > "data/ocra100-ground-truth/tr-00912.box"
+tesseract "data/ocra100-ground-truth/tr-00912.png" data/ocra100-ground-truth/tr-00912 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01143.png" -t "data/ocra100-ground-truth/tr-01143.gt.txt" > "data/ocra100-ground-truth/tr-01143.box"
+tesseract "data/ocra100-ground-truth/tr-01143.png" data/ocra100-ground-truth/tr-01143 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00628.png" -t "data/ocra100-ground-truth/tr-00628.gt.txt" > "data/ocra100-ground-truth/tr-00628.box"
+tesseract "data/ocra100-ground-truth/tr-00628.png" data/ocra100-ground-truth/tr-00628 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01311.png" -t "data/ocra100-ground-truth/tr-01311.gt.txt" > "data/ocra100-ground-truth/tr-01311.box"
+tesseract "data/ocra100-ground-truth/tr-01311.png" data/ocra100-ground-truth/tr-01311 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01219.png" -t "data/ocra100-ground-truth/tr-01219.gt.txt" > "data/ocra100-ground-truth/tr-01219.box"
+tesseract "data/ocra100-ground-truth/tr-01219.png" data/ocra100-ground-truth/tr-01219 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00715.png" -t "data/ocra100-ground-truth/tr-00715.gt.txt" > "data/ocra100-ground-truth/tr-00715.box"
+tesseract "data/ocra100-ground-truth/tr-00715.png" data/ocra100-ground-truth/tr-00715 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00042.png" -t "data/ocra100-ground-truth/tr-00042.gt.txt" > "data/ocra100-ground-truth/tr-00042.box"
+tesseract "data/ocra100-ground-truth/tr-00042.png" data/ocra100-ground-truth/tr-00042 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00176.png" -t "data/ocra100-ground-truth/tr-00176.gt.txt" > "data/ocra100-ground-truth/tr-00176.box"
+tesseract "data/ocra100-ground-truth/tr-00176.png" data/ocra100-ground-truth/tr-00176 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01246.png" -t "data/ocra100-ground-truth/tr-01246.gt.txt" > "data/ocra100-ground-truth/tr-01246.box"
+tesseract "data/ocra100-ground-truth/tr-01246.png" data/ocra100-ground-truth/tr-01246 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00125.png" -t "data/ocra100-ground-truth/tr-00125.gt.txt" > "data/ocra100-ground-truth/tr-00125.box"
+tesseract "data/ocra100-ground-truth/tr-00125.png" data/ocra100-ground-truth/tr-00125 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01741.png" -t "data/ocra100-ground-truth/tr-01741.gt.txt" > "data/ocra100-ground-truth/tr-01741.box"
+tesseract "data/ocra100-ground-truth/tr-01741.png" data/ocra100-ground-truth/tr-01741 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00133.png" -t "data/ocra100-ground-truth/tr-00133.gt.txt" > "data/ocra100-ground-truth/tr-00133.box"
+tesseract "data/ocra100-ground-truth/tr-00133.png" data/ocra100-ground-truth/tr-00133 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00427.png" -t "data/ocra100-ground-truth/tr-00427.gt.txt" > "data/ocra100-ground-truth/tr-00427.box"
+tesseract "data/ocra100-ground-truth/tr-00427.png" data/ocra100-ground-truth/tr-00427 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00749.png" -t "data/ocra100-ground-truth/tr-00749.gt.txt" > "data/ocra100-ground-truth/tr-00749.box"
+tesseract "data/ocra100-ground-truth/tr-00749.png" data/ocra100-ground-truth/tr-00749 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01391.png" -t "data/ocra100-ground-truth/tr-01391.gt.txt" > "data/ocra100-ground-truth/tr-01391.box"
+tesseract "data/ocra100-ground-truth/tr-01391.png" data/ocra100-ground-truth/tr-01391 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01674.png" -t "data/ocra100-ground-truth/tr-01674.gt.txt" > "data/ocra100-ground-truth/tr-01674.box"
+tesseract "data/ocra100-ground-truth/tr-01674.png" data/ocra100-ground-truth/tr-01674 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00364.png" -t "data/ocra100-ground-truth/tr-00364.gt.txt" > "data/ocra100-ground-truth/tr-00364.box"
+tesseract "data/ocra100-ground-truth/tr-00364.png" data/ocra100-ground-truth/tr-00364 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01414.png" -t "data/ocra100-ground-truth/tr-01414.gt.txt" > "data/ocra100-ground-truth/tr-01414.box"
+tesseract "data/ocra100-ground-truth/tr-01414.png" data/ocra100-ground-truth/tr-01414 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00112.png" -t "data/ocra100-ground-truth/tr-00112.gt.txt" > "data/ocra100-ground-truth/tr-00112.box"
+tesseract "data/ocra100-ground-truth/tr-00112.png" data/ocra100-ground-truth/tr-00112 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00225.png" -t "data/ocra100-ground-truth/tr-00225.gt.txt" > "data/ocra100-ground-truth/tr-00225.box"
+tesseract "data/ocra100-ground-truth/tr-00225.png" data/ocra100-ground-truth/tr-00225 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00233.png" -t "data/ocra100-ground-truth/tr-00233.gt.txt" > "data/ocra100-ground-truth/tr-00233.box"
+tesseract "data/ocra100-ground-truth/tr-00233.png" data/ocra100-ground-truth/tr-00233 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01214.png" -t "data/ocra100-ground-truth/tr-01214.gt.txt" > "data/ocra100-ground-truth/tr-01214.box"
+tesseract "data/ocra100-ground-truth/tr-01214.png" data/ocra100-ground-truth/tr-01214 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00199.png" -t "data/ocra100-ground-truth/tr-00199.gt.txt" > "data/ocra100-ground-truth/tr-00199.box"
+tesseract "data/ocra100-ground-truth/tr-00199.png" data/ocra100-ground-truth/tr-00199 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01579.png" -t "data/ocra100-ground-truth/tr-01579.gt.txt" > "data/ocra100-ground-truth/tr-01579.box"
+tesseract "data/ocra100-ground-truth/tr-01579.png" data/ocra100-ground-truth/tr-01579 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01458.png" -t "data/ocra100-ground-truth/tr-01458.gt.txt" > "data/ocra100-ground-truth/tr-01458.box"
+tesseract "data/ocra100-ground-truth/tr-01458.png" data/ocra100-ground-truth/tr-01458 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01124.png" -t "data/ocra100-ground-truth/tr-01124.gt.txt" > "data/ocra100-ground-truth/tr-01124.box"
+tesseract "data/ocra100-ground-truth/tr-01124.png" data/ocra100-ground-truth/tr-01124 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01487.png" -t "data/ocra100-ground-truth/tr-01487.gt.txt" > "data/ocra100-ground-truth/tr-01487.box"
+tesseract "data/ocra100-ground-truth/tr-01487.png" data/ocra100-ground-truth/tr-01487 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00462.png" -t "data/ocra100-ground-truth/tr-00462.gt.txt" > "data/ocra100-ground-truth/tr-00462.box"
+tesseract "data/ocra100-ground-truth/tr-00462.png" data/ocra100-ground-truth/tr-00462 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00630.png" -t "data/ocra100-ground-truth/tr-00630.gt.txt" > "data/ocra100-ground-truth/tr-00630.box"
+tesseract "data/ocra100-ground-truth/tr-00630.png" data/ocra100-ground-truth/tr-00630 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00767.png" -t "data/ocra100-ground-truth/tr-00767.gt.txt" > "data/ocra100-ground-truth/tr-00767.box"
+tesseract "data/ocra100-ground-truth/tr-00767.png" data/ocra100-ground-truth/tr-00767 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00355.png" -t "data/ocra100-ground-truth/tr-00355.gt.txt" > "data/ocra100-ground-truth/tr-00355.box"
+tesseract "data/ocra100-ground-truth/tr-00355.png" data/ocra100-ground-truth/tr-00355 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01198.png" -t "data/ocra100-ground-truth/tr-01198.gt.txt" > "data/ocra100-ground-truth/tr-01198.box"
+tesseract "data/ocra100-ground-truth/tr-01198.png" data/ocra100-ground-truth/tr-01198 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00132.png" -t "data/ocra100-ground-truth/tr-00132.gt.txt" > "data/ocra100-ground-truth/tr-00132.box"
+tesseract "data/ocra100-ground-truth/tr-00132.png" data/ocra100-ground-truth/tr-00132 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01719.png" -t "data/ocra100-ground-truth/tr-01719.gt.txt" > "data/ocra100-ground-truth/tr-01719.box"
+tesseract "data/ocra100-ground-truth/tr-01719.png" data/ocra100-ground-truth/tr-01719 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00307.png" -t "data/ocra100-ground-truth/tr-00307.gt.txt" > "data/ocra100-ground-truth/tr-00307.box"
+tesseract "data/ocra100-ground-truth/tr-00307.png" data/ocra100-ground-truth/tr-00307 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01158.png" -t "data/ocra100-ground-truth/tr-01158.gt.txt" > "data/ocra100-ground-truth/tr-01158.box"
+tesseract "data/ocra100-ground-truth/tr-01158.png" data/ocra100-ground-truth/tr-01158 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00384.png" -t "data/ocra100-ground-truth/tr-00384.gt.txt" > "data/ocra100-ground-truth/tr-00384.box"
+tesseract "data/ocra100-ground-truth/tr-00384.png" data/ocra100-ground-truth/tr-00384 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00853.png" -t "data/ocra100-ground-truth/tr-00853.gt.txt" > "data/ocra100-ground-truth/tr-00853.box"
+tesseract "data/ocra100-ground-truth/tr-00853.png" data/ocra100-ground-truth/tr-00853 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01519.png" -t "data/ocra100-ground-truth/tr-01519.gt.txt" > "data/ocra100-ground-truth/tr-01519.box"
+tesseract "data/ocra100-ground-truth/tr-01519.png" data/ocra100-ground-truth/tr-01519 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01786.png" -t "data/ocra100-ground-truth/tr-01786.gt.txt" > "data/ocra100-ground-truth/tr-01786.box"
+tesseract "data/ocra100-ground-truth/tr-01786.png" data/ocra100-ground-truth/tr-01786 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00091.png" -t "data/ocra100-ground-truth/tr-00091.gt.txt" > "data/ocra100-ground-truth/tr-00091.box"
+tesseract "data/ocra100-ground-truth/tr-00091.png" data/ocra100-ground-truth/tr-00091 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01693.png" -t "data/ocra100-ground-truth/tr-01693.gt.txt" > "data/ocra100-ground-truth/tr-01693.box"
+tesseract "data/ocra100-ground-truth/tr-01693.png" data/ocra100-ground-truth/tr-01693 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01089.png" -t "data/ocra100-ground-truth/tr-01089.gt.txt" > "data/ocra100-ground-truth/tr-01089.box"
+tesseract "data/ocra100-ground-truth/tr-01089.png" data/ocra100-ground-truth/tr-01089 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00857.png" -t "data/ocra100-ground-truth/tr-00857.gt.txt" > "data/ocra100-ground-truth/tr-00857.box"
+tesseract "data/ocra100-ground-truth/tr-00857.png" data/ocra100-ground-truth/tr-00857 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00598.png" -t "data/ocra100-ground-truth/tr-00598.gt.txt" > "data/ocra100-ground-truth/tr-00598.box"
+tesseract "data/ocra100-ground-truth/tr-00598.png" data/ocra100-ground-truth/tr-00598 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01440.png" -t "data/ocra100-ground-truth/tr-01440.gt.txt" > "data/ocra100-ground-truth/tr-01440.box"
+tesseract "data/ocra100-ground-truth/tr-01440.png" data/ocra100-ground-truth/tr-01440 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00156.png" -t "data/ocra100-ground-truth/tr-00156.gt.txt" > "data/ocra100-ground-truth/tr-00156.box"
+tesseract "data/ocra100-ground-truth/tr-00156.png" data/ocra100-ground-truth/tr-00156 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00754.png" -t "data/ocra100-ground-truth/tr-00754.gt.txt" > "data/ocra100-ground-truth/tr-00754.box"
+tesseract "data/ocra100-ground-truth/tr-00754.png" data/ocra100-ground-truth/tr-00754 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01601.png" -t "data/ocra100-ground-truth/tr-01601.gt.txt" > "data/ocra100-ground-truth/tr-01601.box"
+tesseract "data/ocra100-ground-truth/tr-01601.png" data/ocra100-ground-truth/tr-01601 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00024.png" -t "data/ocra100-ground-truth/tr-00024.gt.txt" > "data/ocra100-ground-truth/tr-00024.box"
+tesseract "data/ocra100-ground-truth/tr-00024.png" data/ocra100-ground-truth/tr-00024 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01023.png" -t "data/ocra100-ground-truth/tr-01023.gt.txt" > "data/ocra100-ground-truth/tr-01023.box"
+tesseract "data/ocra100-ground-truth/tr-01023.png" data/ocra100-ground-truth/tr-01023 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01044.png" -t "data/ocra100-ground-truth/tr-01044.gt.txt" > "data/ocra100-ground-truth/tr-01044.box"
+tesseract "data/ocra100-ground-truth/tr-01044.png" data/ocra100-ground-truth/tr-01044 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01001.png" -t "data/ocra100-ground-truth/tr-01001.gt.txt" > "data/ocra100-ground-truth/tr-01001.box"
+tesseract "data/ocra100-ground-truth/tr-01001.png" data/ocra100-ground-truth/tr-01001 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00126.png" -t "data/ocra100-ground-truth/tr-00126.gt.txt" > "data/ocra100-ground-truth/tr-00126.box"
+tesseract "data/ocra100-ground-truth/tr-00126.png" data/ocra100-ground-truth/tr-00126 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00486.png" -t "data/ocra100-ground-truth/tr-00486.gt.txt" > "data/ocra100-ground-truth/tr-00486.box"
+tesseract "data/ocra100-ground-truth/tr-00486.png" data/ocra100-ground-truth/tr-00486 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00785.png" -t "data/ocra100-ground-truth/tr-00785.gt.txt" > "data/ocra100-ground-truth/tr-00785.box"
+tesseract "data/ocra100-ground-truth/tr-00785.png" data/ocra100-ground-truth/tr-00785 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00068.png" -t "data/ocra100-ground-truth/tr-00068.gt.txt" > "data/ocra100-ground-truth/tr-00068.box"
+tesseract "data/ocra100-ground-truth/tr-00068.png" data/ocra100-ground-truth/tr-00068 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00744.png" -t "data/ocra100-ground-truth/tr-00744.gt.txt" > "data/ocra100-ground-truth/tr-00744.box"
+tesseract "data/ocra100-ground-truth/tr-00744.png" data/ocra100-ground-truth/tr-00744 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01708.png" -t "data/ocra100-ground-truth/tr-01708.gt.txt" > "data/ocra100-ground-truth/tr-01708.box"
+tesseract "data/ocra100-ground-truth/tr-01708.png" data/ocra100-ground-truth/tr-01708 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01113.png" -t "data/ocra100-ground-truth/tr-01113.gt.txt" > "data/ocra100-ground-truth/tr-01113.box"
+tesseract "data/ocra100-ground-truth/tr-01113.png" data/ocra100-ground-truth/tr-01113 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01747.png" -t "data/ocra100-ground-truth/tr-01747.gt.txt" > "data/ocra100-ground-truth/tr-01747.box"
+tesseract "data/ocra100-ground-truth/tr-01747.png" data/ocra100-ground-truth/tr-01747 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00894.png" -t "data/ocra100-ground-truth/tr-00894.gt.txt" > "data/ocra100-ground-truth/tr-00894.box"
+tesseract "data/ocra100-ground-truth/tr-00894.png" data/ocra100-ground-truth/tr-00894 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01320.png" -t "data/ocra100-ground-truth/tr-01320.gt.txt" > "data/ocra100-ground-truth/tr-01320.box"
+tesseract "data/ocra100-ground-truth/tr-01320.png" data/ocra100-ground-truth/tr-01320 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01567.png" -t "data/ocra100-ground-truth/tr-01567.gt.txt" > "data/ocra100-ground-truth/tr-01567.box"
+tesseract "data/ocra100-ground-truth/tr-01567.png" data/ocra100-ground-truth/tr-01567 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00596.png" -t "data/ocra100-ground-truth/tr-00596.gt.txt" > "data/ocra100-ground-truth/tr-00596.box"
+tesseract "data/ocra100-ground-truth/tr-00596.png" data/ocra100-ground-truth/tr-00596 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01668.png" -t "data/ocra100-ground-truth/tr-01668.gt.txt" > "data/ocra100-ground-truth/tr-01668.box"
+tesseract "data/ocra100-ground-truth/tr-01668.png" data/ocra100-ground-truth/tr-01668 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01488.png" -t "data/ocra100-ground-truth/tr-01488.gt.txt" > "data/ocra100-ground-truth/tr-01488.box"
+tesseract "data/ocra100-ground-truth/tr-01488.png" data/ocra100-ground-truth/tr-01488 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00137.png" -t "data/ocra100-ground-truth/tr-00137.gt.txt" > "data/ocra100-ground-truth/tr-00137.box"
+tesseract "data/ocra100-ground-truth/tr-00137.png" data/ocra100-ground-truth/tr-00137 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00422.png" -t "data/ocra100-ground-truth/tr-00422.gt.txt" > "data/ocra100-ground-truth/tr-00422.box"
+tesseract "data/ocra100-ground-truth/tr-00422.png" data/ocra100-ground-truth/tr-00422 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01483.png" -t "data/ocra100-ground-truth/tr-01483.gt.txt" > "data/ocra100-ground-truth/tr-01483.box"
+tesseract "data/ocra100-ground-truth/tr-01483.png" data/ocra100-ground-truth/tr-01483 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01347.png" -t "data/ocra100-ground-truth/tr-01347.gt.txt" > "data/ocra100-ground-truth/tr-01347.box"
+tesseract "data/ocra100-ground-truth/tr-01347.png" data/ocra100-ground-truth/tr-01347 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01004.png" -t "data/ocra100-ground-truth/tr-01004.gt.txt" > "data/ocra100-ground-truth/tr-01004.box"
+tesseract "data/ocra100-ground-truth/tr-01004.png" data/ocra100-ground-truth/tr-01004 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00045.png" -t "data/ocra100-ground-truth/tr-00045.gt.txt" > "data/ocra100-ground-truth/tr-00045.box"
+tesseract "data/ocra100-ground-truth/tr-00045.png" data/ocra100-ground-truth/tr-00045 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01683.png" -t "data/ocra100-ground-truth/tr-01683.gt.txt" > "data/ocra100-ground-truth/tr-01683.box"
+tesseract "data/ocra100-ground-truth/tr-01683.png" data/ocra100-ground-truth/tr-01683 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00238.png" -t "data/ocra100-ground-truth/tr-00238.gt.txt" > "data/ocra100-ground-truth/tr-00238.box"
+tesseract "data/ocra100-ground-truth/tr-00238.png" data/ocra100-ground-truth/tr-00238 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01608.png" -t "data/ocra100-ground-truth/tr-01608.gt.txt" > "data/ocra100-ground-truth/tr-01608.box"
+tesseract "data/ocra100-ground-truth/tr-01608.png" data/ocra100-ground-truth/tr-01608 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01081.png" -t "data/ocra100-ground-truth/tr-01081.gt.txt" > "data/ocra100-ground-truth/tr-01081.box"
+tesseract "data/ocra100-ground-truth/tr-01081.png" data/ocra100-ground-truth/tr-01081 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-01606.png" -t "data/ocra100-ground-truth/tr-01606.gt.txt" > "data/ocra100-ground-truth/tr-01606.box"
+tesseract "data/ocra100-ground-truth/tr-01606.png" data/ocra100-ground-truth/tr-01606 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00182.png" -t "data/ocra100-ground-truth/tr-00182.gt.txt" > "data/ocra100-ground-truth/tr-00182.box"
+tesseract "data/ocra100-ground-truth/tr-00182.png" data/ocra100-ground-truth/tr-00182 --psm 13 lstm.train
+PYTHONIOENCODING=utf-8 python3 generate_line_box.py -i "data/ocra100-ground-truth/tr-00060.png" -t "data/ocra100-ground-truth/tr-00060.gt.txt" > "data/ocra100-ground-truth/tr-00060.box"
+tesseract "data/ocra100-ground-truth/tr-00060.png" data/ocra100-ground-truth/tr-00060 --psm 13 lstm.train
+python3 shuffle.py 0 "data/ocra100/all-lstmf"
+python3 generate_eval_train.py data/ocra100/all-lstmf 0.90
+combine_lang_model \
+  --input_unicharset data/ocra100/unicharset \
+  --script_dir data/langdata \
+  --numbers data/ocra100/ocra100.numbers \
+  --puncs data/ocra100/ocra100.punc \
+  --words data/ocra100/ocra100.wordlist \
+  --output_dir data \
+   \
+  --lang ocra100
+Failed to read data from: data/ocra100/ocra100.wordlist
+Failed to read data from: data/ocra100/ocra100.punc
+Failed to read data from: data/ocra100/ocra100.numbers
+Loaded unicharset of size 112 from file data/ocra100/unicharset
+Setting unichar properties
+Other case É of é is not in unicharset
+Setting script properties
+Warning: properties incomplete for index 47 = ~
+Config file is optional, continuing...
+Failed to read data from: data/langdata/ocra100/ocra100.config
+Null char=2
+Created data/ocra100/ocra100.traineddata
+lstmtraining \
+  --debug_interval 0 \
+  --traineddata data/ocra100/ocra100.traineddata \
+  --old_traineddata /opt/tessdata/tessdata_best/eng.traineddata \
+  --continue_from data/eng/ocra100.lstm \
+  --learning_rate 0.0001 \
+  --model_output data/ocra100/checkpoints/ocra100 \
+  --train_listfile data/ocra100/list.train \
+  --eval_listfile data/ocra100/list.eval \
+  --max_iterations 4000 \
+  --target_error_rate 0.0001 \
+2>&1 | tee -a data/ocra100/training.log
+Loaded file data/eng/ocra100.lstm, unpacking...
+Warning: LSTMTrainer deserialized an LSTMRecognizer!
+Code range changed from 111 to 111!
+Num (Extended) outputs,weights in Series:
+  1,36,0,1:1, 0
+Num (Extended) outputs,weights in Series:
+  C3,3:9, 0
+  Ft16:16, 160
+Total weights = 160
+  [C3,3Ft16]:16, 160
+  Mp3,3:16, 0
+  TxyLfys64:64, 20736
+  Lfx96:96, 61824
+  RxLrx96:96, 74112
+  Lfx512:512, 1247232
+  Fc111:111, 56943
+Total weights = 1461007
+Previous null char=110 mapped to 110
+Continuing from data/eng/ocra100.lstm
+2 Percent improvement time=15, best error was 100 @ 0
+At iteration 15/100/100, mean rms=0.263%, delta=0.242%, BCER train=0.992%, BWER train=2.680%, skip ratio=0.000%, New best BCER = 0.992 Transitioned to stage 1 wrote best model:data/ocra100/checkpoints/ocra100_0.992_15_100.checkpoint wrote checkpoint.
+2 Percent improvement time=15, best error was 100 @ 0
+At iteration 15/200/200, mean rms=0.179%, delta=0.121%, BCER train=0.496%, BWER train=1.340%, skip ratio=0.000%, New best BCER = 0.496 wrote best model:data/ocra100/checkpoints/ocra100_0.496_15_200.checkpoint wrote checkpoint.
+2 Percent improvement time=15, best error was 100 @ 0
+At iteration 15/300/300, mean rms=0.147%, delta=0.081%, BCER train=0.331%, BWER train=0.893%, skip ratio=0.000%, New best BCER = 0.331 wrote best model:data/ocra100/checkpoints/ocra100_0.331_15_300.checkpoint wrote checkpoint.
+2 Percent improvement time=15, best error was 100 @ 0
+At iteration 15/400/400, mean rms=0.129%, delta=0.061%, BCER train=0.248%, BWER train=0.670%, skip ratio=0.000%, New best BCER = 0.248 wrote best model:data/ocra100/checkpoints/ocra100_0.248_15_400.checkpoint wrote checkpoint.
+2 Percent improvement time=15, best error was 100 @ 0
+At iteration 15/500/500, mean rms=0.116%, delta=0.048%, BCER train=0.198%, BWER train=0.536%, skip ratio=0.000%, New best BCER = 0.198 wrote best model:data/ocra100/checkpoints/ocra100_0.198_15_500.checkpoint wrote checkpoint.
+2 Percent improvement time=15, best error was 100 @ 0
+At iteration 15/600/600, mean rms=0.107%, delta=0.040%, BCER train=0.165%, BWER train=0.447%, skip ratio=0.000%, New best BCER = 0.165 wrote best model:data/ocra100/checkpoints/ocra100_0.165_15_600.checkpoint wrote checkpoint.
+2 Percent improvement time=15, best error was 100 @ 0
+At iteration 15/700/700, mean rms=0.100%, delta=0.035%, BCER train=0.142%, BWER train=0.383%, skip ratio=0.000%, New best BCER = 0.142 wrote best model:data/ocra100/checkpoints/ocra100_0.142_15_700.checkpoint wrote checkpoint.
+2 Percent improvement time=15, best error was 100 @ 0
+At iteration 15/800/800, mean rms=0.094%, delta=0.030%, BCER train=0.124%, BWER train=0.335%, skip ratio=0.000%, New best BCER = 0.124 wrote best model:data/ocra100/checkpoints/ocra100_0.124_15_800.checkpoint wrote checkpoint.
+2 Percent improvement time=15, best error was 100 @ 0
+At iteration 15/900/900, mean rms=0.089%, delta=0.027%, BCER train=0.110%, BWER train=0.298%, skip ratio=0.000%, New best BCER = 0.110 wrote best model:data/ocra100/checkpoints/ocra100_0.110_15_900.checkpoint wrote checkpoint.
+2 Percent improvement time=15, best error was 100 @ 0
+At iteration 15/1000/1000, mean rms=0.085%, delta=0.024%, BCER train=0.099%, BWER train=0.268%, skip ratio=0.000%, New best BCER = 0.099 wrote best model:data/ocra100/checkpoints/ocra100_0.099_15_1000.checkpoint wrote checkpoint.
+2 Percent improvement time=15, best error was 100 @ 0
+At iteration 15/1100/1100, mean rms=0.063%, delta=0.000%, BCER train=0.000%, BWER train=0.000%, skip ratio=0.000%, New best BCER = 0.000 wrote best model:data/ocra100/checkpoints/ocra100_0.000_15_1100.checkpoint wrote checkpoint.
+Finished! Selected model with minimal training error rate (BCER) = 0
+
+lstmtraining \
+--stop_training \
+--continue_from data/ocra100/checkpoints/ocra100_checkpoint \
+--traineddata data/ocra100/ocra100.traineddata \
+--model_output data/ocra100.traineddata
+Loaded file data/ocra100/checkpoints/ocra100_checkpoint, unpacking...

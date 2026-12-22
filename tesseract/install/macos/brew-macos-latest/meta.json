@@ -1,0 +1,3 @@
+{"os": "macOS 26.7.2 (25G332)", "arch": "arm64",
+ "cpu": "Apple M1 (Virtual)", "cores": 3, "runner_image": "macos26 20261123.0526.1",
+ "brew": "Homebrew 7.0.15", "date_utc": "2026-11-28T05:16:23Z", "run": "GitHub Actions run 46111320475", "git_sha": "a6fa865540abd61fa98e77ec279920788a6ea746"}

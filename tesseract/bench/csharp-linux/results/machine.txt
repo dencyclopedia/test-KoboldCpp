@@ -1,0 +1,13 @@
+date_utc=2026-12-19T18:01:54Z
+tesseractocr_version=5.5.10
+kernel=Linux 6.18.44-fc-v3140 x86_64
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+VERSION_ID="24.04"
+cpu_model=Intel(R) Xeon(R) Processor @ 2.10GHz
+cpu_logical=4
+mem=15Gi
+glibc=ldd (Ubuntu GLIBC 2.39-0ubuntu8.12) 2.39
+dotnet_sdk=8.0.134
+system_tesseract=none
+system_leptonica=
+exit_code=0

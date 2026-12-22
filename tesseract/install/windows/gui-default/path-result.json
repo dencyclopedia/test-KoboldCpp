@@ -1,0 +1,13 @@
+{
+ "registry_path_has_tesseract_after_gui_install": {
+  "machine": false,
+  "user": false
+ },
+ "system_path_length_chars": 2516,
+ "user_path_length_chars": 103,
+ "path_fixed_by": "Environment Variables dialog (user Path), driven with pywinauto",
+ "registry_path_has_tesseract_after_fix": {
+  "machine": false,
+  "user": true
+ }
+}

@@ -1,0 +1,4 @@
+tesseract: /opt/tess555/bin/tesseract
+tesseract 5.5.5
+lstmtraining: /opt/tess555/bin/lstmtraining
+5.5.5

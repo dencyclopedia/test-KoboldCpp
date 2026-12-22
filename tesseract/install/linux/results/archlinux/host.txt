@@ -1,0 +1,3 @@
+pull_seconds=7.68
+image_id=sha256:ac611c6bb2137d875108771a929336cfb66c24323d7131313a734f5feba7e47d image_size_bytes=400413695 created=2026-11-23T18:21:51.016080505Z digest=archlinux@sha256:375a401bb3c6376b37f40b6dfa25067db37ec78d0b7af67ae6315f43a0184a9d
+container_exit=0

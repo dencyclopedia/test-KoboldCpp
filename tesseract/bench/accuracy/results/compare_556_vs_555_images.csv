@@ -1,0 +1,10 @@
+id,set,dpi,size_pt,font,level,cer_555,cer_556,delta,verdict
+clean/austen_dejavu-mono_8pt_70,clean,70,8,DejaVu Sans Mono,none,0.35137,0.34305,-0.00832,better
+clean/carroll_dejavu-mono_8pt_100,clean,100,8,DejaVu Sans Mono,none,0.0098,0.0098,0.0,different-text-same-CER
+clean/carroll_dejavu-mono_8pt_70,clean,70,8,DejaVu Sans Mono,none,0.46682,0.4638,-0.00302,better
+clean/carroll_dejavu-serif_8pt_70,clean,70,8,DejaVu Serif,none,0.49925,0.4902,-0.00905,better
+clean/doyle_dejavu-mono_8pt_70,clean,70,8,DejaVu Sans Mono,none,0.42183,0.45764,0.03581,worse
+degraded/austen_dejavu-serif_noise50,degraded,300,12,DejaVu Serif,noise50,0.06346,0.03462,-0.02884,better
+degraded/carroll_inter_noise50,degraded,300,12,Inter,noise50,0.03209,0.01182,-0.02027,better
+degraded/doyle_carlito_noise50,degraded,300,12,Carlito,noise50,0.03723,0.01241,-0.02482,better
+degraded/shelley_courier10_noise50,degraded,300,12,Courier 10 Pitch,noise50,0.0119,0.0051,-0.0068,better

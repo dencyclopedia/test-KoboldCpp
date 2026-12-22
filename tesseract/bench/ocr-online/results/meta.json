@@ -1,0 +1,59 @@
+{
+ "date_utc": "2026-11-28T05:35:27Z",
+ "machine": "development container (accuracy only; timings from this machine are not published)",
+ "os": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+ "cores": 4,
+ "engine_default": "5.5.5",
+ "python": "3.13.18",
+ "tesseract_binaries": {
+  "5.5.5": {
+   "path": "/opt/tess555/bin/tesseract",
+   "version": [
+    "tesseract 5.5.5",
+    " leptonica-1.82.0"
+   ]
+  },
+  "5.5.4": {
+   "path": "/opt/tess554/bin/tesseract",
+   "version": [
+    "tesseract 5.5.4",
+    " leptonica-1.82.0"
+   ]
+  },
+  "5.3.4": {
+   "path": "/usr/bin/tesseract",
+   "version": [
+    "tesseract 5.3.4",
+    " leptonica-1.82.0"
+   ]
+  }
+ },
+ "models": {
+  "fast": {
+   "path": "/opt/tessdata/tessdata_fast",
+   "commit": "87416418657359cb625c412a48b6e1d6d41c29bd"
+  },
+  "standard": {
+   "path": "/opt/tessdata/tessdata",
+   "commit": "ced78752cc61322fb554c280d13360b35b8684e4"
+  },
+  "best": {
+   "path": "/opt/tessdata/tessdata_best",
+   "commit": "e12c65a915945e4c28e237a9b52bc4a8f39a0cec"
+  }
+ },
+ "repo_git_sha": "0f7e2f47f32d0c1562fc715b248e30e232d5d213",
+ "corpus_manifest": "corpus/manifest.json",
+ "env": {
+  "OMP_THREAD_LIMIT": "1"
+ },
+ "metrics": "tools/metrics.py (CER/WER after NFC + whitespace collapse; case and punctuation kept)",
+ "commands": {
+  "browser": "node bench/ocr-online/run.js (see browser_runs.json)",
+  "native": "/opt/tess555/bin/tesseract <image> stdout --tessdata-dir /opt/tessdata/tessdata -l <lang> --oem 1 --psm 3  (and tessdata_best)"
+ },
+ "tesseract_js": "5.1.1 (tesseract.js-core v5.1.1, simd-lstm build)",
+ "tesseract_js_core_embedded_version_string": "5.1.0-280-ge20b (found in the wasm binary of https://cdn.jsdelivr.net/npm/tesseract.js-core@v5.1.1/tesseract-core-simd-lstm.wasm.js, sha256 ce20eda9533cbed1e6c2b4276fbae1e0adc61b6754b5513084be601787b457cf)",
+ "browser_models": "@tesseract.js-data/<lang>/4.0.0_best_int (jsdelivr)"
+}

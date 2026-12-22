@@ -1,0 +1,12 @@
+[32mrunner@sat12-bq154-1896b8c6-c071-4a5f-be24-9a4d4209a155-164D655A326F[39m [34m~[39m % tesseract samples/receipt.png - -l fra
+Error opening data file /opt/homebrew/share/tessdata/fra.traineddata
+Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory.
+Failed loading language 'fra'
+Tesseract couldn't load any languages!
+Could not initialize tesseract.
+[32mrunner@sat12-bq154-1896b8c6-c071-4a5f-be24-9a4d4209a155-164D655A326F[39m [34m~[39m % tesseract samples/receipt.png - -l xyz
+Error opening data file /opt/homebrew/share/tessdata/xyz.traineddata
+Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory.
+Failed loading language 'xyz'
+Tesseract couldn't load any languages!
+Could not initialize tesseract.

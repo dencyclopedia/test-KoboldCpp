@@ -1,0 +1,17 @@
+label,id,lang,browser_status,browser_cer,browser_wer,browser_word_recall_unordered,native_standard_cer,native_standard_wer,native_standard_word_recall_unordered,native_best_cer,native_best_wer,native_best_word_recall_unordered
+receipt,receipt/receipt01_dejavu-mono,eng,ok,0.0,0.0,1.0,0.00284,0.01562,0.98438,0.00284,0.01562,0.98438
+receipt-faded,receipt/receipt02_courier10_faded,eng,ok,0.01084,0.07576,0.92424,0.00271,0.01515,0.98485,0.00271,0.01515,0.98485
+receipt-phone,receipt/receipt05_carlito_phone1,eng,ok,0.26559,0.38554,0.61446,0.37182,0.53012,0.80723,0.37182,0.53012,0.80723
+page,clean/austen_dejavu-serif_300,eng,ok,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0
+page-lowres-150dpi,clean/doyle_carlito_150,eng,ok,0.00175,0.00971,0.99029,0.00175,0.00971,0.99029,0.00175,0.00971,0.99029
+phone-sim,degraded/doyle_carlito_phone1,eng,ok,0.00355,0.01905,0.98095,0.00355,0.01905,0.98095,0.00355,0.01905,0.98095
+phone-sim-strong,degraded/austen_dejavu-serif_phone2,eng,ok,0.0,0.0,1.0,0.00769,0.05051,0.9798,0.00769,0.05051,0.9798
+skew-5deg,degraded/carroll_inter_skew5,eng,ok,0.00169,0.00893,0.99107,0.01014,0.04464,0.95536,0.00845,0.03571,0.96429
+sideways-90,layout/rotated90_doyle_caladea,eng,ok,0.0,0.0,1.0,0.84397,1.0,0.0,0.84574,1.0,0.00952
+upside-down-180,layout/rotated180_austen_carlito,eng,ok,0.0,0.0,1.0,0.84423,1.0,0.0,0.84231,1.0,0.0
+two-column,layout/twocolumn01_dejavu-serif,eng,ok,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0
+screenshot-dark,screenshot/settings_dark_1x,eng,ok,0.07494,0.07692,0.92308,0.0801,0.09231,0.92308,0.0801,0.09231,0.92308
+screenshot-light,screenshot/dashboard_light_1x,eng,ok,0.61518,0.76786,1.0,0.61518,0.76786,0.98214,0.61518,0.76786,1.0
+non-latin-rus,multilingual/rus_p1_dejavu-serif,rus,ok,0.00354,0.00826,0.99174,0.00354,0.00826,0.99174,0.00354,0.00826,0.99174
+non-latin-chi_sim,multilingual/chi_sim_p1_noto-sans-sc,chi_sim,ok,0.05085,0.66667,0.53333,0.88814,17.46667,0.33333,0.72881,14.2,0.4
+non-latin-ara,multilingual/ara_p1_noto-naskh-arabic,ara,ok,0.16,0.33333,0.67407,0.01875,0.03704,0.97037,0.01375,0.08889,0.94074

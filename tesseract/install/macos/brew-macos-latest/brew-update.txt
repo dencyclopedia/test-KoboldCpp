@@ -1,0 +1,53 @@
+[34m==>[0m [1mUpdating Homebrew...[0m
+[34m==>[0m [1mHomebrew's analytics have entirely moved to our InfluxDB instance in the EU.[0m
+We gather less data than before and have destroyed all Google Analytics data:
+  [4mhttps://docs.brew.sh/Analytics[24m[0m
+Please reconsider re-enabling analytics to help our volunteer maintainers with:
+  brew analytics on
+[34m==>[0m [1mHomebrew is run entirely by unpaid volunteers. Please consider donating:[0m
+  [4mhttps://github.com/Homebrew/brew#-donations[24m
+
+Updated 3 taps (hashicorp/tap, homebrew/core and homebrew/cask).
+[34m==>[0m [1mNew Formulae[0m
+agent-deck: Terminal command center for AI coding agents
+discordchatexporter: Saves Discord chat logs to a file
+gemini-api-cli: CLI for Gemini models, media generation, and managed agents
+ikea-availability-checker: Check availability of IKEA products in stores and countries
+jotter: Jupyter notebook TUI with Vim keys, inline plots and rendered LaTeX
+lan-orangutan: Self-hosted network scanner and device inventory with a web dashboard
+libxml++@2: C++ wrapper for libxml
+meow: High-performance, rule-based tunneling proxy kernel
+[34m==>[0m [1mNew Casks[0m
+anomaly-spaceman: Tiling window manager
+chapar: Native API client
+codeql-bundle: Semantic code analysis engine with precompiled standard query packs
+dimble: Menu bar manager
+insta360-wave-controller: Controller for Insta360 Wave devices
+ladybird: Web browser
+layout-department: Imposition software for laying out books, zines and booklets from PDFs
+passenger-ide: IDE for C# and .NET
+stablebar: Configurable menu bar
+tactile: System-wide haptic feedback for Force Touch trackpads
+velaterm: Terminal multiplexer and agentic development environment for AI coding agents
+[34m==>[0m [1mOutdated Formulae[0m
+aws-c-mqtt
+aws-sam-cli
+bazelisk
+gh
+glib
+libyaml
+node@24
+packer
+pipx
+selenium-server
+simdjson
+xcodes
+zstd
+[34m==>[0m [1mOutdated Casks[0m
+firefox
+google-chrome
+microsoft-edge
+
+You have [1m13[0m outdated formulae and [1m3[0m outdated casks installed.
+You can upgrade them with [1mbrew upgrade[0m
+or list them with [1mbrew outdated[0m.

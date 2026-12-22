@@ -1,0 +1,5 @@
+numpy==2.5.5
+packaging==26.4
+pillow==13.0.0
+pytesseract==0.3.13
+tesserocr==2.13.0

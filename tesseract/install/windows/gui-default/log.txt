@@ -1,0 +1,99 @@
+[05:17:28 UTC +    1.7s] installer started C:\Users\RUNNER~1\AppData\Local\Temp\tesseract-ocr-w64-setup-5.5.3.20260724.exe
+[05:17:33 UTC +    7.0s] screenshot windows-installer-01-language-desktop.png, windows-installer-01-language.png
+[05:17:33 UTC +    7.0s] language combobox items: 9
+[05:17:35 UTC +    8.3s] page: 'Welcome to Tesseract-OCR Setup' | button1='&Next >' enabled=True | window title='Tesseract-OCR 5.5.3.20260724'
+[05:17:35 UTC +    9.0s] screenshot windows-installer-02-welcome-to-tesseract-ocr-setup-desktop.png, windows-installer-02-welcome-to-tesseract-ocr-setup.png
+[05:17:37 UTC +   10.4s] page: 'License Agreement' | button1='I &Agree' enabled=True | window title='Tesseract-OCR 5.5.3.20260724 '
+[05:17:37 UTC +   11.0s] screenshot windows-installer-03-license-agreement-desktop.png, windows-installer-03-license-agreement.png
+[05:17:39 UTC +   12.4s] page: 'Choose Users' | button1='&Next >' enabled=True | window title='Tesseract-OCR 5.5.3.20260724 '
+[05:17:39 UTC +   13.1s] screenshot windows-installer-04-choose-users-desktop.png, windows-installer-04-choose-users.png
+[05:17:41 UTC +   14.4s] page: 'Choose Components' | button1='&Next >' enabled=True | window title='Tesseract-OCR 5.5.3.20260724 '
+[05:17:41 UTC +   14.4s] space text (default selection): Space required: 96.9 MB
+[05:17:41 UTC +   15.1s] screenshot windows-installer-05-components-desktop.png, windows-installer-05-components.png
+[05:17:41 UTC +   15.2s] component tree items: 167
+[05:17:42 UTC +   15.8s] expanded 'Additional script data (download)': 37 children
+[05:17:43 UTC +   16.5s] screenshot windows-installer-06-components-additional-script-data-desktop.png, windows-installer-06-components-additional-script-data.png
+[05:17:43 UTC +   17.1s] expanded 'Additional language data (download)': 122 children
+[05:17:44 UTC +   17.8s] screenshot windows-installer-07-components-additional-language-data-desktop.png, windows-installer-07-components-additional-language-data.png
+[05:17:44 UTC +   17.8s] space text (final selection): Space required: 96.9 MB
+[05:17:45 UTC +   19.1s] page: 'Choose Install Location' | button1='&Next >' enabled=True | window title='Tesseract-OCR 5.5.3.20260724 '
+[05:17:46 UTC +   19.8s] screenshot windows-installer-08-choose-install-location-desktop.png, windows-installer-08-choose-install-location.png
+[05:17:47 UTC +   21.1s] page: 'Choose Start Menu Folder' | button1='&Install' enabled=True | window title='Tesseract-OCR 5.5.3.20260724 '
+[05:17:48 UTC +   21.8s] screenshot windows-installer-09-choose-start-menu-folder-desktop.png, windows-installer-09-choose-start-menu-folder.png
+[05:17:49 UTC +   23.1s] page: 'Installing' | button1='&Next >' enabled=False | window title='Tesseract-OCR 5.5.3.20260724 '
+[05:17:50 UTC +   23.8s] screenshot windows-installer-10-installing-desktop.png, windows-installer-10-installing.png
+[05:17:52 UTC +   25.8s] installing finished after 4.0 s since Install click
+[05:17:53 UTC +   27.0s] page: 'Installation Complete' | button1='&Next >' enabled=True | window title='Tesseract-OCR 5.5.3.20260724 '
+[05:17:54 UTC +   27.6s] screenshot windows-installer-11-installation-complete-desktop.png, windows-installer-11-installation-complete.png
+[05:17:55 UTC +   29.0s] page: 'Completing Tesseract-OCR Setup' | button1='&Finish' enabled=True | window title='Tesseract-OCR 5.5.3.20260724 '
+[05:17:56 UTC +   29.6s] screenshot windows-installer-12-completing-tesseract-ocr-setup-desktop.png, windows-installer-12-completing-tesseract-ocr-setup.png
+[05:17:56 UTC +   29.6s] finish page option: View Tesseract on GitHub checked= 0
+[05:17:56 UTC +   29.8s] {
+ "mode": "default",
+ "installer": "tesseract-ocr-w64-setup-5.5.3.20260724.exe",
+ "language_choices_count": 9,
+ "space_required_default": "Space required: 96.9 MB",
+ "groups": {
+  "Additional script data (download)": 37,
+  "Additional language data (download)": 122
+ },
+ "space_required_selected": "Space required: 96.9 MB",
+ "installing_seconds": 4.0,
+ "wizard_total_seconds_incl_screenshots": 28.1,
+ "pages": [
+  "Welcome to Tesseract-OCR Setup",
+  "License Agreement",
+  "Choose Users",
+  "Choose Components",
+  "Choose Install Location",
+  "Choose Start Menu Folder",
+  "Installing",
+  "Installation Complete",
+  "Completing Tesseract-OCR Setup"
+ ],
+ "install_dir": "C:\\Program Files\\Tesseract-OCR",
+ "installed_bytes": 116376959,
+ "installed_files": 133,
+ "tessdata_bytes": 15109185
+}
+[05:17:56 UTC +   29.8s] traineddata count: 2
+[05:17:57 UTC +    0.0s] registry PATH contains Tesseract-OCR after GUI install: {'machine': False, 'user': False}
+[05:17:59 UTC +    2.0s] console windows-path-01-cmd-not-recognized: finished=True launcher=explorer
+[05:18:03 UTC +    6.2s] screenshot windows-path-01-cmd-not-recognized-desktop.png, windows-path-01-cmd-not-recognized.png
+[05:18:04 UTC +    7.3s] windows-path-01-cmd-not-recognized: exit 1
+[05:18:09 UTC +   12.3s] ps console windows-path-02-powershell-not-recognized: finished=True
+[05:18:13 UTC +   16.5s] screenshot windows-path-02-powershell-not-recognized-desktop.png, windows-path-02-powershell-not-recognized.png
+[05:18:15 UTC +   18.0s] windows-path-02-powershell-not-recognized: exit 1
+[05:18:15 UTC +   18.7s] windows-path-02-pwsh7-not-recognized: exit 1
+[05:18:17 UTC +   20.7s] console windows-error-pytesseract-not-found: finished=True launcher=explorer
+[05:18:21 UTC +   24.9s] screenshot windows-error-pytesseract-not-found-desktop.png, windows-error-pytesseract-not-found.png
+[05:18:23 UTC +   26.1s] windows-error-pytesseract-not-found: exit 1
+[05:18:23 UTC +   26.1s] system Path length: 2516 user Path length: 103
+[05:18:25 UTC +   28.4s] screenshot windows-path-03-environment-variables-desktop.png, windows-path-03-environment-variables.png
+[05:18:26 UTC +   29.8s] screenshot windows-path-04-system-path-a-path-selected-desktop.png, windows-path-04-system-path-a-path-selected.png
+[05:18:27 UTC +   30.4s] [windows-path-04-system-path] edit dialog: Edit environment variable
+[05:18:28 UTC +   31.1s] screenshot windows-path-04-system-path-b-edit-before-desktop.png, windows-path-04-system-path-b-edit-before.png
+[05:18:30 UTC +   33.4s] screenshot windows-path-04-system-path-c-edit-added-desktop.png, windows-path-04-system-path-c-edit-added.png
+[05:18:32 UTC +   35.0s] [windows-path-04-system-path] message box 'System Properties': ['OK', 'This environment variable is too large. This dialog allows setting values up to 2047 characters long.']
+[05:18:32 UTC +   35.7s] screenshot windows-path-04-system-path-d-message-box-desktop.png, windows-path-04-system-path-d-message-box.png
+[05:18:34 UTC +   37.0s] [windows-path-04-system-path] edit dialog still open -> Cancel
+[05:18:35 UTC +   38.2s] system Path accepted by dialog: False
+[05:18:36 UTC +   39.5s] screenshot windows-path-05-user-path-a-path-selected-desktop.png, windows-path-05-user-path-a-path-selected.png
+[05:18:37 UTC +   40.2s] [windows-path-05-user-path] edit dialog: Edit environment variable
+[05:18:37 UTC +   40.9s] screenshot windows-path-05-user-path-b-edit-before-desktop.png, windows-path-05-user-path-b-edit-before.png
+[05:18:40 UTC +   43.2s] screenshot windows-path-05-user-path-c-edit-added-desktop.png, windows-path-05-user-path-c-edit-added.png
+[05:18:42 UTC +   45.3s] user Path accepted by dialog: True
+[05:18:42 UTC +   46.0s] screenshot windows-path-06-environment-variables-after-desktop.png, windows-path-06-environment-variables-after.png
+[05:18:46 UTC +   49.1s] fixed by: Environment Variables dialog (user Path), driven with pywinauto {'machine': False, 'user': True}
+[05:18:48 UTC +   51.1s] console windows-path-07-cmd-working: finished=True launcher=explorer
+[05:18:52 UTC +   55.3s] screenshot windows-path-07-cmd-working-desktop.png, windows-path-07-cmd-working.png
+[05:18:55 UTC +   58.3s] console windows-path-08-cmd-ocr-receipt: finished=True launcher=explorer
+[05:18:59 UTC +   62.5s] screenshot windows-path-08-cmd-ocr-receipt-desktop.png, windows-path-08-cmd-ocr-receipt.png
+[05:19:03 UTC +   66.7s] ps console windows-path-09-powershell-working: finished=True
+[05:19:07 UTC +   70.9s] screenshot windows-path-09-powershell-working-desktop.png, windows-path-09-powershell-working.png
+[05:19:10 UTC +   73.9s] console windows-path-10-pytesseract-working: finished=True launcher=explorer
+[05:19:15 UTC +   78.1s] screenshot windows-path-10-pytesseract-working-desktop.png, windows-path-10-pytesseract-working.png
+[05:19:18 UTC +   81.1s] console windows-error-01-tessdata-and-language: finished=True launcher=explorer
+[05:19:22 UTC +   85.3s] screenshot windows-error-01-tessdata-and-language-desktop.png, windows-error-01-tessdata-and-language.png
+[05:19:23 UTC +   86.5s] path demo done
+[05:19:24 UTC +    0.7s] screenshot windows-final-desktop.png

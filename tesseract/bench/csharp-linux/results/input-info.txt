@@ -1,0 +1,2 @@
+work/clean.png (1400, 300) L
+work/receipt.jpg (600, 960) RGB

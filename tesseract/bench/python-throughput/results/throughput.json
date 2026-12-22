@@ -1,0 +1,180 @@
+[
+  {
+    "strategy": "pytesseract per call (loop)",
+    "omp_thread_limit": "1",
+    "images": 30,
+    "median_s": 17.302,
+    "min_s": 17.29,
+    "max_s": 17.32,
+    "images_per_s": 1.734,
+    "cer_mean_first10": 0.00631,
+    "all_s": [
+      17.32,
+      17.302,
+      17.29,
+      17.304,
+      17.297
+    ]
+  },
+  {
+    "strategy": "pytesseract + multiprocessing.Pool(1)",
+    "omp_thread_limit": "1",
+    "images": 30,
+    "median_s": 17.227,
+    "min_s": 17.209,
+    "max_s": 17.242,
+    "images_per_s": 1.741,
+    "cer_mean_first10": 0.00631,
+    "all_s": [
+      17.227,
+      17.232,
+      17.242,
+      17.209,
+      17.218
+    ]
+  },
+  {
+    "strategy": "pytesseract + multiprocessing.Pool(2)",
+    "omp_thread_limit": "1",
+    "images": 30,
+    "median_s": 9.151,
+    "min_s": 9.133,
+    "max_s": 9.193,
+    "images_per_s": 3.278,
+    "cer_mean_first10": 0.00631,
+    "all_s": [
+      9.151,
+      9.15,
+      9.133,
+      9.184,
+      9.193
+    ]
+  },
+  {
+    "strategy": "pytesseract + multiprocessing.Pool(4)",
+    "omp_thread_limit": "1",
+    "images": 30,
+    "median_s": 6.245,
+    "min_s": 6.199,
+    "max_s": 6.291,
+    "images_per_s": 4.804,
+    "cer_mean_first10": 0.00631,
+    "all_s": [
+      6.234,
+      6.199,
+      6.291,
+      6.245,
+      6.259
+    ]
+  },
+  {
+    "strategy": "tesserocr, one PyTessBaseAPI reused",
+    "omp_thread_limit": "1",
+    "images": 30,
+    "median_s": 9.812,
+    "min_s": 9.787,
+    "max_s": 9.869,
+    "images_per_s": 3.057,
+    "cer_mean_first10": 0.00861,
+    "all_s": [
+      9.795,
+      9.869,
+      9.812,
+      9.827,
+      9.787
+    ]
+  },
+  {
+    "strategy": "tesserocr, Pool(4), one API per worker",
+    "omp_thread_limit": "1",
+    "images": 30,
+    "median_s": 3.927,
+    "min_s": 3.884,
+    "max_s": 3.961,
+    "images_per_s": 7.64,
+    "cer_mean_first10": 0.00861,
+    "all_s": [
+      3.884,
+      3.89,
+      3.927,
+      3.961,
+      3.94
+    ]
+  },
+  {
+    "strategy": "pytesseract on one multi-page TIFF (single call)",
+    "omp_thread_limit": "1",
+    "images": 30,
+    "median_s": 9.388,
+    "min_s": 9.318,
+    "max_s": 9.427,
+    "images_per_s": 3.196,
+    "cer_mean_first10": 0.00566,
+    "all_s": [
+      9.388,
+      9.427,
+      9.406,
+      9.351,
+      9.318
+    ]
+  },
+  {
+    "strategy": "tesseract CLI on one multi-page TIFF (single call)",
+    "omp_thread_limit": "1",
+    "images": 30,
+    "median_s": 9.308,
+    "min_s": 9.293,
+    "max_s": 9.322,
+    "images_per_s": 3.223,
+    "cer_mean_first10": 0.00566,
+    "all_s": [
+      9.293,
+      9.322,
+      9.302,
+      9.308,
+      9.317
+    ]
+  },
+  {
+    "strategy": "tesseract CLI on an image list (single call)",
+    "omp_thread_limit": "1",
+    "images": 30,
+    "median_s": 9.88,
+    "min_s": 9.865,
+    "max_s": 9.895,
+    "images_per_s": 3.037,
+    "cer_mean_first10": 0.00566,
+    "all_s": [
+      9.865,
+      9.88,
+      9.866,
+      9.895,
+      9.888
+    ]
+  },
+  {
+    "strategy": "pytesseract per call (loop), OMP_THREAD_LIMIT unset",
+    "omp_thread_limit": "unset",
+    "images": 30,
+    "median_s": 18.027,
+    "min_s": 17.98,
+    "max_s": 18.068,
+    "images_per_s": 1.664,
+    "cer_mean_first10": 0.00631,
+    "all_s": [
+      17.982,
+      18.056,
+      17.98,
+      18.068,
+      18.027
+    ]
+  },
+  {
+    "strategy": "pytesseract + Pool(4), OMP_THREAD_LIMIT unset",
+    "omp_thread_limit": "unset",
+    "images": 30,
+    "status": "stopped after 600 s budget",
+    "completed_timed_runs_s": [],
+    "elapsed_s": 600.0
+  }
+]

@@ -1,0 +1,39 @@
+tessdata: /home/user/tesseract/lab/bench/csharp-linux/project/bin/Debug/net8.0/tessdata/eng.traineddata
+=== work/clean.png
+mean_confidence 0.95
+--- text
+The quick brown fox jumps over the lazy dog.
+
+Invoice 20481 total 1,234.56 EUR due 2026-12-31
+--- end
+=== work/receipt.jpg
+mean_confidence 0.73
+--- text
+CORNER MARKET
+
+12 Harbour
+
+96 88 88 94
+Oat] milk 2.49)
+Sourdough 8.80
+Free- Fange e005 kd 2.95
+Bananas a. 2kg| 1.38
+bark chocolate 3 f.20
+Coffea beans 250 qd 6.50
+97 96
+
+BIOTAL 19.32
+96 97 96
+VAT] B% 0.97
+(TOTAL 20.29
+93 89 94
+(CARD) F***4821] [APPROVED
+
+96
+
+(Than
+
+vou for
+
+shopping!
+--- end

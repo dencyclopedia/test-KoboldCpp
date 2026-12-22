@@ -1,0 +1,6 @@
+image	hub_pull_count	tag_last_pushed	compressed_bytes	uncompressed_bytes	pull_seconds	tesseract_version_line	leptonica
+sleeck/tesseract:latest	1137929	2021-07-06T03:48:09.334887Z	642357489	1360170186	26.7	tesseract 4.0.0	leptonica-1.76.0
+minidocks/tesseract:latest	221569	2026-11-27T20:31:27.595765Z	38450315	93738208	3.1	tesseract 5.5.2	leptonica-1.87.0
+franky1/tesseract:latest	98354	2026-11-26T12:21:40.860433Z	183183304	496943662	7.6	tesseract 5.5.4	leptonica-1.82.0
+jitesoft/tesseract-ocr:latest	247971	2026-11-26T04:21:18.373459Z	130002537	266943029	4.7	tesseract 5.5.4	leptonica-1.87.0
+tesseractshadow/tesseract4re:latest	161271	2020-01-06T22:44:59.156879Z	441752034	912623410	15.4	tesseract 4.1.1-rc2-21-gf4ef	leptonica-1.78.0

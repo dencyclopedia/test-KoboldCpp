@@ -1,0 +1,5 @@
+$ /opt/tess555/bin/tesseract line.png - --tessdata-dir /opt/tessdata/tessdata_fast -psm 7
+# exit code: 1
+--- stdout ---
+--- stderr ---
+Error, unknown command line argument '-psm'

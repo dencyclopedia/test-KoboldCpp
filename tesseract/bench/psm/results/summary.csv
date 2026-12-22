@@ -1,0 +1,71 @@
+psm,psm_name,kind,n,empty_outputs,errors,cer_mean,cer_median,wer_mean,word_recall_unordered_mean,example_stderr
+0,Orientation and script detection (OSD) only,line,8,8,8,1.0,1.0,1.0,0.0,"Warning, detects only orientation with -l eng | Error, OSD requires a model for the legacy engine"
+0,Orientation and script detection (OSD) only,page,3,3,3,1.0,1.0,1.0,0.0,"Warning, detects only orientation with -l eng | Error, OSD requires a model for the legacy engine"
+0,Orientation and script detection (OSD) only,receipt,4,4,4,1.0,1.0,1.0,0.0,"Warning, detects only orientation with -l eng | Error, OSD requires a model for the legacy engine"
+0,Orientation and script detection (OSD) only,sparse,9,9,9,1.0,1.0,1.0,0.0,"Warning, detects only orientation with -l eng | Error, OSD requires a model for the legacy engine"
+0,Orientation and script detection (OSD) only,word,10,10,10,1.0,1.0,1.0,0.0,"Warning, detects only orientation with -l eng | Error, OSD requires a model for the legacy engine"
+1,Automatic page segmentation with OSD,line,8,0,0,0.00616,0.0,0.05357,0.94643,"OSD: Weak margin (3.09) for 35 blob text block, but using orientation anyway: 0"
+1,Automatic page segmentation with OSD,page,3,0,0,0.0,0.0,0.0,1.0,
+1,Automatic page segmentation with OSD,receipt,4,0,0,0.08871,0.00554,0.14235,0.93677,
+1,Automatic page segmentation with OSD,sparse,9,0,0,0.19183,0.04428,0.23929,0.95576,Estimating resolution as 128
+1,Automatic page segmentation with OSD,word,10,0,0,0.01667,0.0,0.1,0.9,"Too few characters. Skipping this page | OSD: Weak margin (0.00) for 9 blob text block, but using orientation anyway: 0"
+2,"Automatic page segmentation, but no OSD, or OCR (not implemented)",line,8,8,0,1.0,1.0,1.0,0.0,Orientation: 0 | WritingDirection: 0 | TextlineOrder: 2 | Deskew angle: 0.0000
+2,"Automatic page segmentation, but no OSD, or OCR (not implemented)",page,3,3,0,1.0,1.0,1.0,0.0,Orientation: 0 | WritingDirection: 0 | TextlineOrder: 2 | Deskew angle: 0.0013
+2,"Automatic page segmentation, but no OSD, or OCR (not implemented)",receipt,4,4,0,1.0,1.0,1.0,0.0,Orientation: 0 | WritingDirection: 0 | TextlineOrder: 2 | Deskew angle: -0.0007
+2,"Automatic page segmentation, but no OSD, or OCR (not implemented)",sparse,9,9,0,1.0,1.0,1.0,0.0,Estimating resolution as 128 | Orientation: 0 | WritingDirection: 0 | TextlineOrder: 2 | Deskew angle: 0.0000
+2,"Automatic page segmentation, but no OSD, or OCR (not implemented)",word,10,10,0,1.0,1.0,1.0,0.0,Orientation: 0 | WritingDirection: 0 | TextlineOrder: 2 | Deskew angle: 0.0000
+3,"Fully automatic page segmentation, but no OSD (default)",line,8,0,0,0.00616,0.0,0.05357,0.94643,
+3,"Fully automatic page segmentation, but no OSD (default)",page,3,0,0,0.0,0.0,0.0,1.0,
+3,"Fully automatic page segmentation, but no OSD (default)",receipt,4,0,0,0.08871,0.00554,0.14235,0.93677,
+3,"Fully automatic page segmentation, but no OSD (default)",sparse,9,0,0,0.19183,0.04428,0.23929,0.95576,Estimating resolution as 128
+3,"Fully automatic page segmentation, but no OSD (default)",word,10,0,0,0.01667,0.0,0.1,0.9,
+4,Assume a single column of text of variable sizes,line,8,0,0,0.00616,0.0,0.05357,0.94643,
+4,Assume a single column of text of variable sizes,page,3,0,0,0.0,0.0,0.0,1.0,
+4,Assume a single column of text of variable sizes,receipt,4,0,0,0.00345,0.00278,0.01893,0.98107,
+4,Assume a single column of text of variable sizes,sparse,9,0,0,0.04701,0.0,0.08701,0.95234,Estimating resolution as 128
+4,Assume a single column of text of variable sizes,word,10,0,0,0.01667,0.0,0.1,0.9,
+5,Assume a single uniform block of vertically aligned text,line,8,0,0,1.6542,1.60526,4.33745,0.01786,
+5,Assume a single uniform block of vertically aligned text,page,3,0,0,0.81115,0.78959,1.14129,0.02725,
+5,Assume a single uniform block of vertically aligned text,receipt,4,0,0,1.27088,1.29522,3.11874,0.08786,
+5,Assume a single uniform block of vertically aligned text,sparse,9,0,0,0.92632,0.89406,2.53219,0.02491,
+5,Assume a single uniform block of vertically aligned text,word,10,0,0,2.08251,2.13889,7.5,0.0,
+6,Assume a single uniform block of text,line,8,0,0,0.00616,0.0,0.05357,0.94643,
+6,Assume a single uniform block of text,page,3,0,0,0.0,0.0,0.0,1.0,
+6,Assume a single uniform block of text,receipt,4,0,0,0.00242,0.00278,0.01331,0.98669,
+6,Assume a single uniform block of text,sparse,9,0,0,0.04948,0.0,0.08465,0.95641,
+6,Assume a single uniform block of text,word,10,0,0,0.01667,0.0,0.1,0.9,
+7,Treat the image as a single text line,line,8,0,0,0.00616,0.0,0.05357,0.94643,
+7,Treat the image as a single text line,page,3,2,0,0.9995,1.0,1.0,0.0,
+7,Treat the image as a single text line,receipt,4,4,0,1.0,1.0,1.0,0.0,
+7,Treat the image as a single text line,sparse,9,2,0,0.95522,0.98168,0.95714,0.04286,Image too small to scale!! (2x36 vs min width of 3) | Line cannot be recognized!! | Image too small to scale!! (2x36 vs min width of 3) | Line cannot be recognized!!
+7,Treat the image as a single text line,word,10,0,0,0.01667,0.0,0.1,0.9,
+8,Treat the image as a single word,line,8,0,0,0.02268,0.02247,0.14901,0.86488,
+8,Treat the image as a single word,page,3,0,0,0.99972,1.0,1.0,0.0,
+8,Treat the image as a single word,receipt,4,0,0,0.99664,0.99613,0.99684,0.00316,
+8,Treat the image as a single word,sparse,9,0,0,0.99296,0.99631,1.0,0.0,
+8,Treat the image as a single word,word,10,0,0,0.06909,0.0,0.4,0.6,
+9,Treat the image as a single word in a circle,line,8,0,0,0.23439,0.03246,0.39722,0.61667,"Bottom=0, top=136, base=0, x=0 |  | Total count=0 | Min=0.00 Really=0 | Lower quartile=0.00 | Median=0.00, ile(0.5)=0.00 | Upper quartile=0.00 | Max=0.00 Really=0 | Range=1 | Mean= 0.00 | SD= 0.00"
+9,Treat the image as a single word in a circle,page,3,0,0,1.0,1.0,1.0,0.0,"Bottom=0, top=1778, base=0, x=0 |  | Total count=0 | Min=0.00 Really=0 | Lower quartile=0.00 | Median=0.00, ile(0.5)=0.00 | Upper quartile=0.00 | Max=0.00 Really=0 | Range=1 | Mean= 0.00 | SD= 0.00"
+9,Treat the image as a single word in a circle,receipt,4,0,0,0.98728,0.99012,1.0,0.0,
+9,Treat the image as a single word in a circle,sparse,9,0,0,0.99066,0.99306,1.0,0.0,"Bottom=0, top=600, base=0, x=0 |  | Total count=0 | Min=0.00 Really=0 | Lower quartile=0.00 | Median=0.00, ile(0.5)=0.00 | Upper quartile=0.00 | Max=0.00 Really=0 | Range=1 | Mean= 0.00 | SD= 0.00"
+9,Treat the image as a single word in a circle,word,10,0,0,0.37814,0.09545,0.9,0.4,"Bottom=0, top=138, base=0, x=0 |  | Total count=0 | Min=0.00 Really=0 | Lower quartile=0.00 | Median=0.00, ile(0.5)=0.00 | Upper quartile=0.00 | Max=0.00 Really=0 | Range=1 | Mean= 0.00 | SD= 0.00"
+10,Treat the image as a single character,line,8,0,0,0.00616,0.0,0.05357,0.94643,
+10,Treat the image as a single character,page,3,1,0,0.9995,1.0,1.0,0.0,
+10,Treat the image as a single character,receipt,4,0,0,0.99891,0.99897,0.99403,0.00597,
+10,Treat the image as a single character,sparse,9,0,0,0.99387,1.0,1.0,0.0,
+10,Treat the image as a single character,word,10,0,0,0.01667,0.0,0.1,0.9,
+11,Sparse text. Find as much text as possible in no particular order,line,8,0,0,0.00616,0.0,0.05357,0.94643,
+11,Sparse text. Find as much text as possible in no particular order,page,3,0,0,0.0,0.0,0.0,1.0,
+11,Sparse text. Find as much text as possible in no particular order,receipt,4,0,0,0.05377,0.05978,0.20339,0.87252,
+11,Sparse text. Find as much text as possible in no particular order,sparse,9,0,0,0.07954,0.00725,0.11107,0.95717,Estimating resolution as 128
+11,Sparse text. Find as much text as possible in no particular order,word,10,0,0,0.01667,0.0,0.1,0.9,
+12,Sparse text with OSD,line,8,0,0,0.00616,0.0,0.05357,0.94643,"OSD: Weak margin (3.09) for 35 blob text block, but using orientation anyway: 0"
+12,Sparse text with OSD,page,3,0,0,0.0,0.0,0.0,1.0,
+12,Sparse text with OSD,receipt,4,0,0,0.06576,0.06755,0.223,0.86545,
+12,Sparse text with OSD,sparse,9,0,0,0.07954,0.00725,0.11107,0.95717,Estimating resolution as 128
+12,Sparse text with OSD,word,10,0,0,0.01667,0.0,0.1,0.9,"Too few characters. Skipping this page | OSD: Weak margin (0.00) for 9 blob text block, but using orientation anyway: 0"
+13,"Raw line. Treat the image as a single text line, bypassing Tesseract-specific hacks",line,8,0,0,0.02268,0.02247,0.14901,0.86488,
+13,"Raw line. Treat the image as a single text line, bypassing Tesseract-specific hacks",page,3,0,0,0.99972,1.0,1.0,0.0,
+13,"Raw line. Treat the image as a single text line, bypassing Tesseract-specific hacks",receipt,4,0,0,0.99664,0.99613,0.99684,0.00316,
+13,"Raw line. Treat the image as a single text line, bypassing Tesseract-specific hacks",sparse,9,0,0,0.99296,0.99631,1.0,0.0,
+13,"Raw line. Treat the image as a single text line, bypassing Tesseract-specific hacks",word,10,0,0,0.06909,0.0,0.4,0.6,

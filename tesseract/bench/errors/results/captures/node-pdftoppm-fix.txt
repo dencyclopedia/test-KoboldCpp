@@ -1,0 +1,6 @@
+$ node /home/user/test/bench/errors/node/pdftoppm-missing.js node-pdftoppm /tmp/tmp.LaDmDRnE9L/line.pdf
+# env PATH=/opt/node22/bin:/tmp/tmp.LaDmDRnE9L/wh:/usr/bin
+# exit code: 0
+--- stdout ---
+result [ { name: 'hello-1.ppm', path: '/tmp/hello-1.ppm' } ]
+--- stderr ---

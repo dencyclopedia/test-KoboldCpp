@@ -1,0 +1,7 @@
+comparison,images,identical,different
+"5.5.6 vs 5.5.5, tessdata standard eng",269,260,9
+"5.5.6 vs 5.5.4, tessdata standard eng",269,223,46
+"5.5.6 vs 5.3.4, tessdata standard eng",269,207,62
+"5.5.5 vs 5.5.4, tessdata standard eng",269,223,46
+"5.5.5 vs 5.3.4, tessdata standard eng",269,207,62
+"5.5.4 vs 5.3.4, tessdata standard eng",269,204,65

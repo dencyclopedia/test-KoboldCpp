@@ -1,0 +1,19 @@
+group,psm,option,n,cer_mean,wer_mean
+single-column control (corpus clean 300 DPI),3,auto_columns=1,3,0.0,0.0
+single-column control (corpus clean 300 DPI),3,default,3,0.0,0.0
+single-column control (corpus clean 300 DPI),4,auto_columns=1,3,0.0,0.0
+single-column control (corpus clean 300 DPI),4,default,3,0.0,0.0
+single-column control (corpus clean 300 DPI),6,auto_columns=1,3,0.0,0.0
+single-column control (corpus clean 300 DPI),6,default,3,0.0,0.0
+three-column (synthetic),3,auto_columns=1,3,0.00163,0.00889
+three-column (synthetic),3,default,3,0.00163,0.00889
+three-column (synthetic),4,auto_columns=1,3,0.74629,0.95333
+three-column (synthetic),4,default,3,0.74629,0.95333
+three-column (synthetic),6,auto_columns=1,3,0.74629,0.95333
+three-column (synthetic),6,default,3,0.74629,0.95333
+two-column (corpus),3,auto_columns=1,2,0.0027,0.00711
+two-column (corpus),3,default,2,0.0,0.0
+two-column (corpus),4,auto_columns=1,2,0.63408,0.76171
+two-column (corpus),4,default,2,0.63408,0.76171
+two-column (corpus),6,auto_columns=1,2,0.70506,0.87782
+two-column (corpus),6,default,2,0.70506,0.87782

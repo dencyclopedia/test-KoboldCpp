@@ -1,0 +1,3 @@
+pull_seconds=1.88
+image_id=sha256:dbc435ed273df681cdd3453cb33e00a95b9b31617ec2c97f925b7fb0bfe619f3 image_size_bytes=112317536 created=2026-06-22T15:25:24Z digest=opensuse/tumbleweed@sha256:e2e21eb6f551a3e5682538530facc198aa9fa753dc84a4f9845b3134777afd8d
+container_exit=0

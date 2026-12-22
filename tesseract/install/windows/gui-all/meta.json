@@ -1,0 +1,12 @@
+{
+  "os": "Microsoft Windows Server 2025 Datacenter",
+  "version": "10.0.26100",
+  "build": "26100",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "cores": 4,
+  "runner_image": "win25-vs2026 20261123.321.1",
+  "screen": "1024x768",
+  "date_utc": "2026-11-28T05:16:56Z",
+  "run": "GitHub Actions run 46111322857",
+  "git_sha": "a6fa865540abd61fa98e77ec279920788a6ea746"
+}

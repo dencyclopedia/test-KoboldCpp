@@ -1,0 +1,3 @@
+pull_seconds=1.33
+image_id=sha256:4c738ec33362ed21d54f5e6ca4eadc9f2707fd6516cd7eb5be2a772dfdfaa938 image_size_bytes=78410041 created=2026-11-17T09:18:27.522347875Z digest=ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb
+container_exit=0

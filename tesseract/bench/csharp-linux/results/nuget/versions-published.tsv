@@ -1,0 +1,74 @@
+package	version	published_utc	authors
+TesseractOCR	5.0.0	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.0.1	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.0.2	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.0.3	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.0.4	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.0.5	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.1.0	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.1.1	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.1.2	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.1.3	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.1.4	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.1.5	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.1.6	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.1.7	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.1.8	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.1.9	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.1.10	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.2.10	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.2.11	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.2.12	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.2.13	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.2.14	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.2.15	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.2.16	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.3.0	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.3.1	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.3.2	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.3.3	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.3.4	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.3.5	2023-08-15T05:59:38.557+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.4.1	1900-01-01T00:00:00+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.4.2	2024-10-23T06:52:32.28+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.5.0	2025-04-13T12:01:36.717+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.5.1	2025-04-25T06:27:22.577+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.5.2	2026-03-05T07:16:20.31+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.5.4	2026-11-24T14:44:30.733+00:00	Charles Weld & Kees van Spelde
+TesseractOCR	5.5.5	2026-11-29T10:26:53.41+00:00	Kees van Spelde
+TesseractOCR	5.5.6	2026-12-04T07:30:15.67+00:00	Kees van Spelde
+TesseractOCR	5.5.7	2026-12-12T10:43:39.377+00:00	Kees van Spelde
+TesseractOCR	5.5.8	2026-12-12T13:59:09.03+00:00	Kees van Spelde
+TesseractOCR	5.5.9	2026-12-17T10:06:25.263+00:00	Kees van Spelde
+TesseractOCR	5.5.10	2026-12-19T07:54:56.497+00:00	Kees van Spelde
+TesseractOCR	5.5.11	2026-12-20T08:07:26.633+00:00	Kees van Spelde
+Tesseract	1.0.0-alpha1	2013-10-04T07:52:59.897+00:00	Charles Weld
+Tesseract	1.0.0-alpha2	2013-10-04T08:46:52.543+00:00	Charles Weld
+Tesseract	1.0.4	2013-12-10T11:57:56.887+00:00	Charles Weld
+Tesseract	1.0.5	2013-12-20T22:56:23.823+00:00	Charles Weld
+Tesseract	1.0.6	2013-12-24T11:16:03.05+00:00	Charles Weld
+Tesseract	1.0.7	2014-01-03T08:43:22.127+00:00	Charles Weld
+Tesseract	1.0.8	2014-01-06T07:54:57.19+00:00	Charles Weld
+Tesseract	1.0.9	2014-01-24T11:36:11.497+00:00	Charles Weld
+Tesseract	1.0.10	2014-01-27T21:56:07.5+00:00	Charles Weld
+Tesseract	1.0.11	2014-06-22T03:09:45.51+00:00	Charles Weld
+Tesseract	1.0.12	2014-06-28T03:15:56.37+00:00	Charles Weld
+Tesseract	2.0.0.1	2014-09-21T05:21:59.797+00:00	Charles Weld
+Tesseract	2.1.0.1	2014-11-01T00:56:19.493+00:00	Charles Weld
+Tesseract	2.1.1.1	2014-12-02T09:56:41.857+00:00	Charles Weld
+Tesseract	2.2.0	2015-01-26T04:50:42.337+00:00	Charles Weld
+Tesseract	2.3.0	2015-03-29T04:40:46.767+00:00	Charles Weld
+Tesseract	2.4.0	2015-07-25T04:35:49.227+00:00	Charles Weld
+Tesseract	2.4.1	2015-10-25T09:07:47.947+00:00	Charles Weld
+Tesseract	3.0.0	2015-12-19T02:02:28.107+00:00	Charles Weld
+Tesseract	3.0.1	2015-12-23T23:39:11.063+00:00	Charles Weld
+Tesseract	3.0.2-alpha1	2016-02-08T15:37:20.13+00:00	Charles Weld
+Tesseract	3.0.2	2016-02-13T07:22:28.603+00:00	Charles Weld
+Tesseract	3.2.0-alpha1	2016-08-30T07:26:04.8+00:00	Charles Weld
+Tesseract	3.2.0-alpha2	2016-10-16T11:10:56.823+00:00	Charles Weld
+Tesseract	3.2.0-alpha3	2017-07-04T11:14:48.01+00:00	Charles Weld
+Tesseract	3.2.0-alpha4	2017-08-23T08:53:01.99+00:00	Charles Weld
+Tesseract	3.3.0	2018-12-16T09:14:40.197+00:00	Charles Weld
+Tesseract	4.1.0-beta1	2019-10-12T07:58:55.963+00:00	Charles Weld
+Tesseract	4.1.1	2020-11-15T04:07:52.343+00:00	Charles Weld
+Tesseract	5.2.0	2022-11-30T09:06:39.837+00:00	Charles Weld

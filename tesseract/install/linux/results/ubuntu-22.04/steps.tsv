@@ -1,0 +1,21 @@
+step	seconds	exit	command
+os	0.00	0	cat /etc/os-release | head -4
+which-before	0.00	0	command -v tesseract || echo 'tesseract: not installed'
+run-before	0.00	127	tesseract --version
+update	3.26	0	apt-get update
+policy	0.75	0	apt-cache policy tesseract-ocr
+install	6.37	0	apt-get install -y tesseract-ocr
+clean	0.00	0	apt-get clean
+pkgs	0.00	0	dpkg-query -W -f='${Package} ${Version} ${Installed-Size}KiB\n' | grep -Ei 'tesseract|lept|libarchive|libtiff|libwebp|libgif|libpng|libjpeg|libopenjp|libicu|libpango|libcairo'
+langs-search	0.80	0	apt-cache search --names-only '^tesseract-ocr-' | sort
+langs-count	0.80	0	apt-cache search --names-only '^tesseract-ocr-' | grep -vE '^tesseract-ocr-(all|script-|osd|dev)' | wc -l
+size-dev	1.12	1	apt-get install --assume-no libtesseract-dev
+size-all	1.30	1	apt-get install --assume-no tesseract-ocr-all
+version	0.01	0	tesseract --version
+list-langs	0.06	0	tesseract --list-langs
+ocr	0.19	0	tesseract /samples/receipt.png -
+where	0.00	0	command -v tesseract
+err-lang	0.00	1	tesseract /samples/receipt.png - -l xyz
+err-tessdata	0.00	1	tesseract /samples/receipt.png - --tessdata-dir /nonexistent
+err-prefix	0.01	1	TESSDATA_PREFIX=/tmp tesseract /samples/receipt.png -
+err-noimage	0.05	1	tesseract /samples/missing.png -

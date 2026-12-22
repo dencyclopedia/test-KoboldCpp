@@ -1,0 +1,8 @@
+$ /opt/tess555/bin/tesseract line.png - --tessdata-dir /opt/tessdata/tessdata_fast --oem 2
+# exit code: 1
+--- stdout ---
+--- stderr ---
+Error: Tesseract (legacy) engine requested, but components are not present in /opt/tessdata/tessdata_fast/eng.traineddata!!
+Failed loading language 'eng'
+Tesseract couldn't load any languages!
+Could not initialize tesseract.

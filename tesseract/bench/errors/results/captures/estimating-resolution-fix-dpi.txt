@@ -1,0 +1,5 @@
+$ /opt/tess555/bin/tesseract line-nodpi.png - --tessdata-dir /opt/tessdata/tessdata_fast --dpi 300
+# exit code: 0
+--- stdout ---
+It is a truth universally acknowledged
+--- stderr ---

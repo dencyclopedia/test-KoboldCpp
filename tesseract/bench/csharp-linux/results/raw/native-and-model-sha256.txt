@@ -1,0 +1,3 @@
+039a1797be65cc6c83966ca90c275d63837261ecba6a3c940158454c7d79e1dc  project/bin/Debug/net8.0/runtimes/linux-x64/native/libleptonica.so.6
+ceb7a53be4c4f85d8e0c68ebcbe59cd667be82652dca6659d835fa868153c9bf  project/bin/Debug/net8.0/runtimes/linux-x64/native/libtesseract.so.5
+7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2  project/bin/Debug/net8.0/tessdata/eng.traineddata

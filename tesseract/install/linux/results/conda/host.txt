@@ -1,0 +1,3 @@
+pull_seconds=11.02
+image_id=sha256:fb552a4fb5a255bc1454caa7a82d07e65286328667d3334b5c4104f9ac5d897f image_size_bytes=562260967 created=2026-11-22T20:02:00.094440414Z digest=condaforge/miniforge3@sha256:006e761a6dcdb6e19e885c54616cad054c960a1191ce92fdf6fbbb9b34e9a279
+container_exit=0
