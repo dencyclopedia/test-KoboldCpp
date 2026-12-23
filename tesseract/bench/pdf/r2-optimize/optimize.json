@@ -1,0 +1,126 @@
+[
+  {
+    "optimize": 0,
+    "command": "ocrmypdf --optimize 0 -l eng in.pdf out.pdf",
+    "rc": 0,
+    "stderr_tail": "Starting processing with 4 workers concurrently\n    4 [tesseract] lots of diacritics - possibly poor OCR\n   15 [tesseract] lots of diacritics - possibly poor OCR\nParsing 20 pages with HocrParser\nPostprocessing...\nSpeculative PDF/A conversion succeeded - skipping Ghostscript\nImage optimization ratio: 1.00 savings: 0.0%\nTotal file size ratio: 0.99 savings: -0.6%\nOutput file is a PDF/A-2b (auto mode achieved PDF/A)\n",
+    "median_s": 15.943,
+    "min_s": 15.532,
+    "max_s": 16.086,
+    "runs": 5,
+    "all_s": [
+      15.96,
+      15.532,
+      15.765,
+      15.943,
+      16.086
+    ],
+    "output_bytes": 20688337,
+    "size_ratio": 1.006,
+    "cer_doc": 0.00147,
+    "wer_doc": 0.00832,
+    "cer_page_mean": 0.00157,
+    "cer_page_max": 0.00332,
+    "pdf_pages": "20",
+    "pdf_page_size": "595.44 x 841.68 pts (A4)",
+    "pdf_producer": "pikepdf 10.18.5",
+    "pdf_pdf_version": "1.5",
+    "pdf_image_encodings": [
+      "jpeg"
+    ],
+    "pdf_images": 20
+  },
+  {
+    "optimize": 1,
+    "command": "ocrmypdf --optimize 1 -l eng in.pdf out.pdf",
+    "rc": 0,
+    "stderr_tail": "Starting processing with 4 workers concurrently\n    4 [tesseract] lots of diacritics - possibly poor OCR\n   15 [tesseract] lots of diacritics - possibly poor OCR\nParsing 20 pages with HocrParser\nPostprocessing...\nSpeculative PDF/A conversion succeeded - skipping Ghostscript\nImage optimization ratio: 1.01 savings: 1.1%\nTotal file size ratio: 1.01 savings: 0.5%\nOutput file is a PDF/A-2b (auto mode achieved PDF/A)\n",
+    "median_s": 16.299,
+    "min_s": 15.921,
+    "max_s": 16.43,
+    "runs": 5,
+    "all_s": [
+      16.43,
+      16.325,
+      16.22,
+      15.921,
+      16.299
+    ],
+    "output_bytes": 20454278,
+    "size_ratio": 0.995,
+    "cer_doc": 0.00147,
+    "wer_doc": 0.00832,
+    "cer_page_mean": 0.00157,
+    "cer_page_max": 0.00332,
+    "pdf_pages": "20",
+    "pdf_page_size": "595.44 x 841.68 pts (A4)",
+    "pdf_producer": "pikepdf 10.18.5",
+    "pdf_pdf_version": "1.5",
+    "pdf_image_encodings": [
+      "jpeg"
+    ],
+    "pdf_images": 20
+  },
+  {
+    "optimize": 2,
+    "command": "ocrmypdf --optimize 2 -l eng in.pdf out.pdf",
+    "rc": 0,
+    "stderr_tail": "Starting processing with 4 workers concurrently\n    4 [tesseract] lots of diacritics - possibly poor OCR\n   15 [tesseract] lots of diacritics - possibly poor OCR\nParsing 20 pages with HocrParser\nPostprocessing...\nSpeculative PDF/A conversion succeeded - skipping Ghostscript\nImage optimization ratio: 1.06 savings: 5.4%\nTotal file size ratio: 1.05 savings: 4.9%\nOutput file is a PDF/A-2b (auto mode achieved PDF/A)\n",
+    "median_s": 17.013,
+    "min_s": 16.156,
+    "max_s": 17.156,
+    "runs": 5,
+    "all_s": [
+      16.611,
+      17.156,
+      17.013,
+      16.156,
+      17.148
+    ],
+    "output_bytes": 19558992,
+    "size_ratio": 0.951,
+    "cer_doc": 0.00147,
+    "wer_doc": 0.00832,
+    "cer_page_mean": 0.00157,
+    "cer_page_max": 0.00332,
+    "pdf_pages": "20",
+    "pdf_page_size": "595.44 x 841.68 pts (A4)",
+    "pdf_producer": "pikepdf 10.18.5",
+    "pdf_pdf_version": "1.5",
+    "pdf_image_encodings": [
+      "jpeg"
+    ],
+    "pdf_images": 20
+  },
+  {
+    "optimize": 3,
+    "command": "ocrmypdf --optimize 3 -l eng in.pdf out.pdf",
+    "rc": 0,
+    "stderr_tail": "Starting processing with 4 workers concurrently\n    4 [tesseract] lots of diacritics - possibly poor OCR\n   15 [tesseract] lots of diacritics - possibly poor OCR\nParsing 20 pages with HocrParser\nPostprocessing...\nSpeculative PDF/A conversion succeeded - skipping Ghostscript\nImage optimization ratio: 2.64 savings: 62.1%\nTotal file size ratio: 2.62 savings: 61.9%\nOutput file is a PDF/A-2b (auto mode achieved PDF/A)\n",
+    "median_s": 16.429,
+    "min_s": 16.167,
+    "max_s": 16.755,
+    "runs": 5,
+    "all_s": [
+      16.755,
+      16.167,
+      16.726,
+      16.429,
+      16.233
+    ],
+    "output_bytes": 7834866,
+    "size_ratio": 0.381,
+    "cer_doc": 0.00147,
+    "wer_doc": 0.00832,
+    "cer_page_mean": 0.00157,
+    "cer_page_max": 0.00332,
+    "pdf_pages": "20",
+    "pdf_page_size": "595.44 x 841.68 pts (A4)",
+    "pdf_producer": "pikepdf 10.18.5",
+    "pdf_pdf_version": "1.5",
+    "pdf_image_encodings": [
+      "jpeg"
+    ],
+    "pdf_images": 20
+  }
+]

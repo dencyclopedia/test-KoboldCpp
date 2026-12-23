@@ -1,0 +1,62 @@
+--- preinstalled before apt (runner image):
+gs: MISSING
+pdftoppm: MISSING
+qpdf: MISSING
+pngquant: MISSING
+jbig2: MISSING
+pdfsandwich: MISSING
+unpaper: MISSING
+convert: MISSING
+tesseract: MISSING
+--- versions
+tesseract 5.5.6
+17.15.1
+pdftoppm version 24.02.0
+10.02.1
+qpdf version 11.9.0
+2.18.0 (January 2023)
+jbig2enc 0.28
+ghostscript	10.02.1~dfsg1-0ubuntu7.10
+imagemagick	8:6.9.12.98+dfsg1-5.2build2
+jbig2	0.29-2.1build1
+pdfsandwich	0.1.7-2build6
+pngquant	2.18.0-1build2
+poppler-utils	24.02.0-1ubuntu9.11
+qpdf	11.9.0-1.1ubuntu0.1
+tesseract-ocr	5.3.4-1build5
+unpaper	7.0.0-3build1
+annotated-types==0.8.0
+attrs==26.1.0
+cffi==2.1.1
+charset-normalizer==3.5.3
+cryptography==51.0.1
+fonttools==4.69.1
+fpdf2==2.9.0
+img2pdf==0.6.3
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+lxml==6.2.1
+markdown-it-py==4.4.0
+mdurl==0.1.2
+numpy==2.5.5
+ocrmypdf==17.15.1
+packaging==26.4
+pdf2image==1.17.1
+pdfminer.six==20260107
+pdfplumber==0.11.11
+pikepdf==10.18.5
+pillow==13.0.0
+pluggy==1.7.0
+pycparser==3.12
+pydantic==2.14.4
+pydantic_core==2.50.5
+Pygments==2.21.1
+pypdf==7.4.2
+pypdfium2==5.16.0
+pytesseract==0.3.13
+referencing==0.37.0
+rich==15.0.0
+rpds-py==2026.9.1
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+uharfbuzz==0.57.0
