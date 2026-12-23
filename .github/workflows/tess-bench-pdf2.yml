@@ -1,0 +1,82 @@
+name: tess-bench-pdf2
+on:
+  push:
+    branches: [tesseract-556]
+    paths: ['.github/workflows/tess-bench-pdf2.yml']
+permissions:
+  contents: write
+defaults:
+  run:
+    working-directory: tesseract
+jobs:
+  pdf:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [methods, optimize, dpi]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    env:
+      RUNS: ${{ '5' }}
+      TESSDATA_PREFIX: /opt/tessdata/tessdata_fast
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare engine dir
+        run: sudo mkdir -p /opt/tess556 /opt/tessdata && sudo chown -R "$(id -u)" /opt/tess556 /opt/tessdata
+      - name: Restore Tesseract 5.5.6 build
+        id: cache
+        uses: actions/cache/restore@v4
+        with:
+          path: /opt/tess556
+          key: tess556-training-${{ runner.os }}-${{ hashFiles('tesseract/bench/train/build-tesseract.sh') }}
+      - name: Build Tesseract 5.5.6 (with training tools) + fetch pinned models
+        run: bash bench/train/build-tesseract.sh
+      - name: Save Tesseract build
+        if: steps.cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: /opt/tess556
+          key: tess556-training-${{ runner.os }}-${{ hashFiles('tesseract/bench/train/build-tesseract.sh') }}
+      - name: Install PDF tools
+        run: |
+          echo "--- preinstalled before apt (runner image):" | tee preinstalled.txt
+          for b in gs pdftoppm qpdf pngquant jbig2 pdfsandwich unpaper convert tesseract; do printf '%s: %s\n' "$b" "$(command -v $b || echo MISSING)"; done | tee -a preinstalled.txt
+          sudo apt-get install -y -qq --no-install-recommends poppler-utils qpdf ghostscript pngquant jbig2 pdfsandwich unpaper imagemagick fonts-liberation fonts-dejavu-core >/dev/null
+          python3 -m venv ~/venv
+          ~/venv/bin/pip install -q ocrmypdf pdf2image pytesseract pypdf pdfplumber img2pdf numpy pillow
+          echo "$HOME/venv/bin" >> "$GITHUB_PATH"
+          echo "/opt/tess556/bin" >> "$GITHUB_PATH"
+      - name: Build synthetic 20-page scan
+        run: python bench/pdf/make_pdf.py "$RUNNER_TEMP/pdf" 20
+      - name: Measure ${{ matrix.part }}
+        timeout-minutes: 140
+        run: |
+          mkdir -p "bench/pdf/r2-${{ matrix.part }}"; lscpu > "bench/pdf/r2-${{ matrix.part }}/lscpu.txt"
+          for p in $PARTS; do python bench/pdf/run_pdf.py "$RUNNER_TEMP/pdf" "bench/pdf/r2-${{ matrix.part }}" --runs "$RUNS" --part $p; done
+        env:
+          PARTS: ${{ matrix.part == 'dpi' && 'dpi native' || matrix.part }}
+      - name: meta.json + tool versions
+        if: always()
+        run: |
+          mkdir -p bench/pdf/r2-${{ matrix.part }}
+          {
+            cat preinstalled.txt
+            echo "--- versions"
+            tesseract --version 2>&1 | head -1; ocrmypdf --version; pdftoppm -v 2>&1 | head -1; gs --version
+            qpdf --version | head -1; pngquant --version; jbig2 --version 2>&1 | head -1
+            dpkg-query -W pdfsandwich unpaper imagemagick poppler-utils ghostscript qpdf pngquant jbig2 tesseract-ocr 2>/dev/null
+            ~/venv/bin/pip freeze
+          } > bench/pdf/r2-${{ matrix.part }}/tool-versions.txt 2>&1
+          python bench/train/meta.py bench/pdf/r2-${{ matrix.part }}/meta.json \
+            input='"synthetic: 20 A4 pages, Pride and Prejudice ch.1-12 rendered with Liberation Serif 11pt at 300 DPI, seeded scan degradation, JPEG q75, img2pdf"' \
+            model='"eng from tessdata_fast (TESSDATA_PREFIX=/opt/tessdata/tessdata_fast)"' \
+            omp_thread_limit='"1 for every command (OCRmyPDF still runs pages in parallel with its default -j)"' \
+            runs="$RUNS"
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bench/pdf/r2-${{ matrix.part }}
+          git commit -q -m "bench/pdf: ${{ matrix.part }} from run ${{ github.run_id }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i*7)); done
