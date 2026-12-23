@@ -1,0 +1,112 @@
+[
+  {
+    "rasterize_dpi": 150,
+    "pages": 5,
+    "source": "300-DPI JPEG scan, re-rasterised with pdftoppm",
+    "ocr_s_per_page_median": 0.58,
+    "median_s": 2.9,
+    "min_s": 2.896,
+    "max_s": 2.911,
+    "runs": 5,
+    "all_s": [
+      2.9,
+      2.897,
+      2.901,
+      2.896,
+      2.911
+    ],
+    "png_bytes_total": 8782139,
+    "output_pdf_bytes": 8800139,
+    "cer": 0.00085,
+    "wer": 0.00501,
+    "cer_text_layer": 0.00092
+  },
+  {
+    "rasterize_dpi": 200,
+    "pages": 5,
+    "source": "300-DPI JPEG scan, re-rasterised with pdftoppm",
+    "ocr_s_per_page_median": 0.692,
+    "median_s": 3.459,
+    "min_s": 3.425,
+    "max_s": 3.476,
+    "runs": 5,
+    "all_s": [
+      3.425,
+      3.459,
+      3.455,
+      3.475,
+      3.476
+    ],
+    "png_bytes_total": 15017631,
+    "output_pdf_bytes": 15026407,
+    "cer": 0.00163,
+    "wer": 0.00809,
+    "cer_text_layer": 0.00156
+  },
+  {
+    "rasterize_dpi": 300,
+    "pages": 5,
+    "source": "300-DPI JPEG scan, re-rasterised with pdftoppm",
+    "ocr_s_per_page_median": 1.013,
+    "median_s": 5.065,
+    "min_s": 5.05,
+    "max_s": 5.096,
+    "runs": 5,
+    "all_s": [
+      5.065,
+      5.096,
+      5.05,
+      5.056,
+      5.089
+    ],
+    "png_bytes_total": 26885265,
+    "output_pdf_bytes": 26877321,
+    "cer": 0.00141,
+    "wer": 0.00655,
+    "cer_text_layer": 0.00149
+  },
+  {
+    "rasterize_dpi": 400,
+    "pages": 5,
+    "source": "300-DPI JPEG scan, re-rasterised with pdftoppm",
+    "ocr_s_per_page_median": 1.406,
+    "median_s": 7.03,
+    "min_s": 6.922,
+    "max_s": 7.06,
+    "runs": 5,
+    "all_s": [
+      7.03,
+      7.06,
+      7.03,
+      6.922,
+      7.03
+    ],
+    "png_bytes_total": 40493350,
+    "output_pdf_bytes": 40466353,
+    "cer": 0.00191,
+    "wer": 0.00848,
+    "cer_text_layer": 0.00205
+  },
+  {
+    "rasterize_dpi": 600,
+    "pages": 5,
+    "source": "300-DPI JPEG scan, re-rasterised with pdftoppm",
+    "ocr_s_per_page_median": 2.598,
+    "median_s": 12.99,
+    "min_s": 12.871,
+    "max_s": 13.168,
+    "runs": 5,
+    "all_s": [
+      12.99,
+      13.023,
+      12.928,
+      13.168,
+      12.871
+    ],
+    "png_bytes_total": 66439293,
+    "output_pdf_bytes": 66374626,
+    "cer": 0.00226,
+    "wer": 0.00925,
+    "cer_text_layer": 0.00248
+  }
+]
