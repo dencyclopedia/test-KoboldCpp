@@ -14,8 +14,11 @@ Get-ChildItem $W -Recurse -File | Unblock-File
 $r.release = $rel.tag_name
 function Copilots { @(Get-AppxPackage -AllUsers | Where-Object { $_.Name -match 'Copilot|OfficeHub' } | ForEach-Object { "$($_.Name) $($_.Version) $(@($_.PackageUserInformation | ForEach-Object { $_.InstallState }) -join '/')" } | Sort-Object -Unique) }
 $r.start = Copilots
-for ($i = 1; $i -le 4; $i++) { Start-Sleep 30; $r["idle$($i*30)s"] = Copilots }
+for ($i = 1; $i -le 2; $i++) { Start-Sleep 30; $r["idle$($i*30)s"] = Copilots }
 function WG($a) { try { @(& winget @a --accept-source-agreements --disable-interactivity 2>&1 | ForEach-Object { "$_".Trim() } | Where-Object { $_ -match '[A-Za-z]{3}|^v?\d' }) } catch { "error: $_" } }
+Add-AppxPackage -RegisterByFamilyName -MainPackage Microsoft.DesktopAppInstaller_8wekyb3d8bbwe -ErrorAction SilentlyContinue
+$env:PATH += ";$env:LOCALAPPDATA\Microsoft\WindowsApps"
+for ($i = 0; $i -lt 12 -and -not (Get-Command winget -ErrorAction SilentlyContinue); $i++) { Start-Sleep 10 }
 $r.wingetVersion = WG @('--version')
 $r.wingetListStoreId = WG @('list', '--id', 'XP9CXNGPPJ97XX')
 $r.wingetListCopilot = WG @('list', 'Copilot')
