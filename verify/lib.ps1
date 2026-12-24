@@ -158,9 +158,11 @@ function Get-TopWindows {
   return @($rows)
 }
 function Dismiss-Oobe {
-  # Runner images also open a "System Properties" paging-file notice; close it too.
-  foreach ($e in $UIA::RootElement.FindAll([System.Windows.Automation.TreeScope]::Children, (New-Object System.Windows.Automation.PropertyCondition($UIA::NameProperty, 'System Properties')))) {
-    try { $e.GetCurrentPattern([System.Windows.Automation.WindowPattern]::Pattern).Close(); Log 'closed System Properties notice' } catch { }
+  # Runner images also open a "System Properties" paging-file notice, which opens "Performance Options"; close both.
+  foreach ($t in 'System Properties', 'Virtual Memory', 'Performance Options', 'System Properties') {
+    foreach ($e in $UIA::RootElement.FindAll([System.Windows.Automation.TreeScope]::Children, (New-Object System.Windows.Automation.PropertyCondition($UIA::NameProperty, $t)))) {
+      try { $e.GetCurrentPattern([System.Windows.Automation.WindowPattern]::Pattern).Close(); Log "closed $t window"; Start-Sleep 1 } catch { }
+    }
   }
   # And a "Windows Subsystem for Linux must be updated" prompt in Windows Terminal.
   # Only that window: on Windows Server the runner's own console lives in Windows Terminal.

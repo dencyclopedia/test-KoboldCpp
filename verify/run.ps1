@@ -103,7 +103,8 @@ if ($gui.win) {
   # Wait until the app list has loaded (the search box is enabled late on slow machines).
   Start-Sleep 8
   Shot 'g01-home' $h; Dump-Names $gui.win 'names-g01-home.txt'
-  Press 'Custom Setup' | Out-Null; Start-Sleep 6
+  # Renamed from 'Custom Setup' in release 2026.12.09.
+  if (-not (Press 'Custom Mode' 8)) { Press 'Custom Setup' 8 | Out-Null }; Start-Sleep 6
   Shot 'g02-apps' $h; Dump-Names $gui.win 'names-g02-apps.txt'
   Press 'Only show installed apps' | Out-Null; Start-Sleep 10
   Shot 'g03-apps-installed' $h
