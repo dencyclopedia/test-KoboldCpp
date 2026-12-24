@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - 'verify/security.ps1'
+      - 'verify/clean.ps1'
       - '.github/workflows/verify-security.yml'
 permissions:
   contents: write

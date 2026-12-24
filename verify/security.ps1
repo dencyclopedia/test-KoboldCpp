@@ -5,6 +5,7 @@
 # harmless EICAR test file in each state. Output: verify/<VERIFY_OUT>/.
 $OutName = if ($env:VERIFY_OUT) { $env:VERIFY_OUT } else { 'security' }
 . (Join-Path (Split-Path -Parent $MyInvocation.MyCommand.Path) 'lib.ps1')
+. (Join-Path (Split-Path -Parent $MyInvocation.MyCommand.Path) 'clean.ps1')
 $W = 'C:\W11D'
 
 $os = Get-CimInstance Win32_OperatingSystem
@@ -14,7 +15,7 @@ $facts.machine = [ordered]@{
   arch = $env:PROCESSOR_ARCHITECTURE; psVersion = $PSVersionTable.PSVersion.ToString(); image = $env:ImageOS; imageVersion = $env:ImageVersion
 }
 Log ($facts.machine | ConvertTo-Json -Compress)
-Set-Screen; Dismiss-Oobe; Hide-Consoles
+Set-Screen; Dismiss-Oobe; Clean-Desktop
 Set-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize' -Name AppsUseLightTheme -Value 1 -Type DWord -ErrorAction SilentlyContinue
 
 $rel = Invoke-RestMethod 'https://api.github.com/repos/Raphire/Win11Debloat/releases/latest' -Headers @{ 'User-Agent' = 'win11debloat.dev-verify' }
@@ -31,8 +32,8 @@ $eicar = 'X5O!P%@AP[4\PZX54(P^)7CC)7}' + '$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H
 
 function Read-Security {
   $s = [ordered]@{}
-  try { $m = Get-MpPreference -ErrorAction Stop; $s.defenderPreference = [ordered]@{ SubmitSamplesConsent = "$($m.SubmitSamplesConsent)"; MAPSReporting = "$($m.MAPSReporting)"; DisableRealtimeMonitoring = "$($m.DisableRealtimeMonitoring)"; DisableBehaviorMonitoring = "$($m.DisableBehaviorMonitoring)"; PUAProtection = "$($m.PUAProtection)" } } catch { $s.defenderPreference = "error: $_" }
-  try { $c = Get-MpComputerStatus -ErrorAction Stop; $s.defenderStatus = [ordered]@{ AMServiceEnabled = $c.AMServiceEnabled; AntivirusEnabled = $c.AntivirusEnabled; RealTimeProtectionEnabled = $c.RealTimeProtectionEnabled; AMRunningMode = "$($c.AMRunningMode)"; IsTamperProtected = $c.IsTamperProtected } } catch { $s.defenderStatus = "error: $_" }
+  try { $m = Get-MpPreference -ErrorAction Stop; $s.defenderPreference = [ordered]@{ SubmitSamplesConsent = "$($m.SubmitSamplesConsent)"; MAPSReporting = "$($m.MAPSReporting)"; DisableRealtimeMonitoring = "$($m.DisableRealtimeMonitoring)"; DisableBehaviorMonitoring = "$($m.DisableBehaviorMonitoring)"; ExclusionPath = @($m.ExclusionPath); PUAProtection = "$($m.PUAProtection)" } } catch { $s.defenderPreference = "error: $_" }
+  try { $c = Get-MpComputerStatus -ErrorAction Stop; $s.defenderStatus = [ordered]@{ AMServiceEnabled = $c.AMServiceEnabled; AntivirusEnabled = $c.AntivirusEnabled; RealTimeProtectionEnabled = $c.RealTimeProtectionEnabled; AMRunningMode = "$($c.AMRunningMode)"; SignatureVersion = $c.AntivirusSignatureVersion; IsTamperProtected = $c.IsTamperProtected } } catch { $s.defenderStatus = "error: $_" }
   $s.defenderPolicy = [ordered]@{}
   foreach ($n in 'SubmitSamplesConsent', 'SpynetReporting') { $s.defenderPolicy[$n] = Read-RegValue 'HKLM' 'SOFTWARE\Policies\Microsoft\Windows Defender\Spynet' $n }
   $s.services = [ordered]@{}
@@ -69,13 +70,14 @@ Start-Sleep 60
 '@ | Set-Content $show -Encoding UTF8
 
 function Shoot($p, $phase) {
-  Hide-Consoles
+  Clean-Desktop
   $env:PHASE = $phase
   $c = Start-Process conhost.exe -ArgumentList "powershell.exe -NoProfile -ExecutionPolicy Bypass -File `"$show`"" -PassThru
   $win = FindTopWindow 'Security readings' 25; Start-Sleep 7
   if ($win) { $h = $win.Current.NativeWindowHandle; [N]::SetForegroundWindow($h) | Out-Null; Start-Sleep 1; Shot "$p-readings" $h } else { Log 'readings window not found'; Shot "$p-readings" }
   Stop-Process -Id $c.Id -Force -ErrorAction SilentlyContinue
 
+  Clean-Desktop
   Start-Process 'windowsdefender://threatsettings'; Start-Sleep 12
   $sw = FindTopWindow 'Windows Security' 10
   if ($sw) {
@@ -88,6 +90,7 @@ function Shoot($p, $phase) {
   } else { Log 'Windows Security window not found'; Shot "$p-defender" }
   Get-Process SecHealthUI, ApplicationFrameHost -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
 
+  Clean-Desktop
   $mmc = Start-Process mmc.exe -ArgumentList 'services.msc' -PassThru
   $sv = FindTopWindow 'Services' 30; Start-Sleep 4
   if ($sv) {
@@ -101,6 +104,22 @@ function Shoot($p, $phase) {
 }
 
 $result = [ordered]@{ machine = $facts.machine; release = $facts.release }
+# The runner image ships with sample submission, cloud protection and DiagTrack
+# off and drives excluded from scans. Record that, then go to Windows' defaults
+# so that "before" looks like an ordinary PC.
+$result.runnerImage = Read-Security
+foreach ($x in @((Get-MpPreference).ExclusionPath)) { if ($x) { Remove-MpPreference -ExclusionPath $x -ErrorAction SilentlyContinue } }
+Set-MpPreference -SubmitSamplesConsent 1 -MAPSReporting 2 -DisableRealtimeMonitoring $false -DisableBehaviorMonitoring $false -ErrorAction SilentlyContinue
+Set-Service DiagTrack -StartupType Automatic; Start-Service DiagTrack -ErrorAction SilentlyContinue
+Start-Sleep 6
+# Defender's own opinion of the release, with real-time and cloud protection as set above.
+$mpc = @(Get-ChildItem "$env:ProgramData\Microsoft\Windows Defender\Platform\*\MpCmdRun.exe" -ErrorAction SilentlyContinue | ForEach-Object FullName) + @("$env:ProgramFiles\Windows Defender\MpCmdRun.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1
+& $mpc -SignatureUpdate 2>&1 | Out-Null
+$t0 = Get-Date
+$scan = & $mpc -Scan -ScanType 3 -File $W -DisableRemediation 2>&1 | ForEach-Object { "$_" }
+$result.releaseScan = [ordered]@{ path = $W; files = @(Get-ChildItem $W -Recurse -File).Count; exitCode = $LASTEXITCODE; seconds = [math]::Round(((Get-Date) - $t0).TotalSeconds, 1); signatures = (Get-MpComputerStatus).AntivirusSignatureVersion; output = @($scan | Where-Object { $_.Trim() }) }
+$scan | Set-Content (Join-Path $out 'defender-scan-of-release.txt') -Encoding UTF8
+Log ($result.releaseScan | ConvertTo-Json -Compress)
 $result.before = Read-Security; Save 'security.json' $result; Shoot '1-before' "Before Win11Debloat $($rel.tag_name)"
 Log 'apply -DisableTelemetry'
 $t0 = Get-Date
@@ -114,3 +133,4 @@ $result.undoExitCode = $p.ExitCode; Start-Sleep 5
 $result.undone = Read-Security; Save 'security.json' $result; Shoot '3-undone' 'After importing Enable_Telemetry.reg'
 Save 'facts.json' $facts
 Log 'done'
+exit 0
