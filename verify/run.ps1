@@ -5,6 +5,7 @@
 # backups and the network hosts it contacted. Output: verify/<VERIFY_OUT>/.
 $OutName = if ($env:VERIFY_OUT) { $env:VERIFY_OUT } else { 'results' }
 . (Join-Path (Split-Path -Parent $MyInvocation.MyCommand.Path) 'lib.ps1')
+. (Join-Path (Split-Path -Parent $MyInvocation.MyCommand.Path) 'clean.ps1')
 $W = 'C:\W11D'
 
 # ── 1. Machine ───────────────────────────────────────────────────────────
@@ -21,7 +22,7 @@ $facts.machine = [ordered]@{
 Log ($facts.machine | ConvertTo-Json -Compress)
 Set-Screen
 Dismiss-Oobe
-Hide-Consoles
+Clean-Desktop
 Set-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize' -Name AppsUseLightTheme -Value 1 -Type DWord -ErrorAction SilentlyContinue
 
 # ── 2. Download chain (what the one-liner fetches) ───────────────────────
@@ -69,6 +70,7 @@ Log ($facts.whatIf | ConvertTo-Json -Compress)
 
 # ── 4. GUI tour (no changes applied) ─────────────────────────────────────
 function Start-Gui([string[]]$extra = @()) {
+  Clean-Desktop
   $argList = @('-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', "$W\Win11Debloat.ps1") + $extra
   $p = Start-Process powershell.exe -ArgumentList $argList -PassThru
   $win = FindTopWindow 'Win11Debloat' 40
@@ -143,7 +145,7 @@ if ($gui.win) {
   $pressed = Press 'Apply Changes'
   $apply.pressed = $pressed
   Start-Sleep 3; Shot 'g10-applying'
-  $doneTexts = @('Your system is ready. Thanks for using Win11Debloat!', 'A reboot is required for these changes to take effect:', 'Changes Applied with Errors', 'Cancelled')
+  $doneTexts = @('Changes Applied', 'Your system is ready. Thanks for using Win11Debloat!', 'A reboot is required for these changes to take effect:', 'Changes Applied with Errors', 'Cancelled')
   $done = $null; $mid = $false; $answered = @()
   while (((Get-Date) - $t0).TotalMinutes -lt 25 -and -not $done) {
     # Questions the apply flow can ask: answer like a user who wants to go on.
@@ -174,7 +176,7 @@ Log ($apply | ConvertTo-Json -Compress)
 
 # ── 6. After ─────────────────────────────────────────────────────────────
 Start-Sleep 15
-Hide-Consoles
+Clean-Desktop
 Shot 'a01-desktop'
 Key @(0x5B); Start-Sleep 3; Shot 'a02-start-menu'; Key @(0x1B); Start-Sleep 1
 Start-Process 'ms-settings:privacy-feedback'; Start-Sleep 8; Shot 'a03-settings-diagnostics'
