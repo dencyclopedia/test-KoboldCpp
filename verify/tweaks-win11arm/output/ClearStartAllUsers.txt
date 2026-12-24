@@ -1,0 +1,39 @@
+﻿
+
+                         ^
+                        / \
+                       /   \
+                      /     \
+                     / ===== \
+                     |  ---  |
+                     | ( O ) |
+                     |  ---  |
+                     |       |
+                    /|       |\
+                   / |       | \
+                     |  '''  |    *
+                       (''')    *  *
+                       ( ' )   *
+
+             Win11Debloat is launching...
+                Keep this window open
+
+
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Removing all pinned apps from the start menu for all users...
+Replaced start menu for user installer
+Replaced start menu for user runneradmin
+Created LocalState folder for default user profile
+Unable to find original start2.bin file for user Default, no backup was created for this user
+Replaced start menu for user Default
+Replaced start menu for the default user profile
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+Transcript stopped, output file is C:\Users\runneradmin\AppData\Local\Win11Debloat\Logs\Win11Debloat.log

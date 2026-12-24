@@ -1,0 +1,34 @@
+﻿
+
+                         ^
+                        / \
+                       /   \
+                      /     \
+                     / ===== \
+                     |  ---  |
+                     | ( O ) |
+                     |  ---  |
+                     |       |
+                    /|       |\
+                   / |       | \
+                     |  '''  |    *
+                       (''')    *  *
+                       ( ' )   *
+
+             Win11Debloat is launching...
+                Keep this window open
+
+
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling Game Bar integration...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+Transcript stopped, output file is C:\Users\runneradmin\AppData\Local\Win11Debloat\Logs\Win11Debloat.log

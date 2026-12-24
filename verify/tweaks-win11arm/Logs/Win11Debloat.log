@@ -1,0 +1,3248 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261223200148
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableTelemetry -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 7912
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling telemetry and diagnostic data collection...
+The operation completed successfully.
+> Disabling telemetry scheduled tasks...
+**********************
+Command start time: 20261223200150
+**********************
+PS>TerminatingError(Get-ScheduledTask): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: No matching MSFT_ScheduledTask objects found by CIM query for instances of the Root/Microsoft/Windows/TaskScheduler/MSFT_ScheduledTask class on the  CIM server: SELECT * FROM MSFT_ScheduledTask  WHERE ((TaskName LIKE 'Microsoft Compatibility Appraiser')) AND ((TaskPath LIKE '\\Microsoft\\Windows\\Application Experience\\')). Verify query parameters and retry."
+Scheduled Task \Microsoft\Windows\Application Experience\Microsoft Compatibility Appraiser not found
+Scheduled Task \Microsoft\Windows\Application Experience\Microsoft Compatibility Appraiser Exp is already disabled
+**********************
+Command start time: 20261223200150
+**********************
+PS>TerminatingError(Get-ScheduledTask): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: No matching MSFT_ScheduledTask objects found by CIM query for instances of the Root/Microsoft/Windows/TaskScheduler/MSFT_ScheduledTask class on the  CIM server: SELECT * FROM MSFT_ScheduledTask  WHERE ((TaskName LIKE 'ProgramDataUpdater')) AND ((TaskPath LIKE '\\Microsoft\\Windows\\Application Experience\\')). Verify query parameters and retry."
+Scheduled Task \Microsoft\Windows\Application Experience\ProgramDataUpdater not found
+Scheduled Task \Microsoft\Windows\Application Experience\StartupAppTask is already disabled
+Scheduled Task \Microsoft\Windows\Customer Experience Improvement Program\Consolidator is already disabled
+Scheduled Task \Microsoft\Windows\Customer Experience Improvement Program\UsbCeip is already disabled
+Scheduled Task \Microsoft\Windows\DiskDiagnostic\Microsoft-Windows-DiskDiagnosticDataCollector is already disabled
+Scheduled Task \Microsoft\Windows\Autochk\Proxy is already disabled
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200152
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200154
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableSuggestions -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 4904
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling tips, tricks, suggestions and ads throughout Windows...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200155
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200157
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableNotifications -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 6080
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling Windows notifications and reminders...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200158
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200201
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableLocationServices -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 9112
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling Windows location services and app location access...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200201
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200204
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableFindMyDevice -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 1548
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling Find My Device location tracking...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200204
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200207
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableLockscreenTips -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 4472
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling tips & tricks on the lock screen...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200207
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200210
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -EnableDesktopSpotlight -Silent -SkipRegistryBackup
+Process ID: 9332
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Restoring the Windows spotlight desktop background and shortcut...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200210
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200218
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableDesktopSpotlight -Silent -SkipRegistryBackup
+Process ID: 2648
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling the Windows spotlight desktop background...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200218
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200235
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -HideDesktopSpotlightIcon -Silent -SkipRegistryBackup
+Process ID: 9416
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Hiding the Windows spotlight 'Learn about this picture' desktop shortcut...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200236
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200253
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableEdgeAds -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 1412
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling ads, suggestions and the MSN news feed in Microsoft Edge...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200254
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200256
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableCopilot -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 2052
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling Microsoft Copilot...
+The operation completed successfully.
+Removing Microsoft.Copilot
+Removing XP9CXNGPPJ97XX
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200305
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200307
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableRecall -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 7164
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling Windows Recall...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200308
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200310
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableAISvcAutoStart -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 11084
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Preventing AI service from starting automatically...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200311
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200313
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableDVR -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 2964
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling Xbox game/screen recording...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200314
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200317
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableGameBarIntegration -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 9840
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling Game Bar integration...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200317
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200320
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -ClearStart -Silent -SkipRegistryBackup
+Process ID: 9660
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Removing all pinned apps from the start menu for user runneradmin...
+Replaced start menu for user runneradmin
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200321
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200332
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -ClearStartAllUsers -Silent -SkipRegistryBackup
+Process ID: 9564
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Removing all pinned apps from the start menu for all users...
+Replaced start menu for user installer
+Replaced start menu for user runneradmin
+Created LocalState folder for default user profile
+Unable to find original start2.bin file for user Default, no backup was created for this user
+Replaced start menu for user Default
+Replaced start menu for the default user profile
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200333
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200345
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableStartRecommended -Silent -SkipRegistryBackup
+Process ID: 9412
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling the start menu recommended section...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200346
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200407
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableStartAllApps -Silent -SkipRegistryBackup
+Process ID: 5900
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling the 'All Apps' section in the start menu...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200408
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200428
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableStartPhoneLink -Silent -SkipRegistryBackup
+Process ID: 10492
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling the Phone Link mobile devices integration in the start menu...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200429
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200450
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableBing -Silent -SkipRegistryBackup
+Process ID: 9552
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling Bing web search & Copilot integration in Windows search...
+The operation completed successfully.
+Removing Microsoft.BingSearch
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200452
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200513
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableStoreSearchSuggestions -Silent -SkipRegistryBackup
+Process ID: 10780
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling Microsoft Store search suggestions for user runneradmin...
+Unable to find Store app database for user runneradmin, creating it now to prevent Windows from creating it later...
+Disabled Microsoft Store search suggestions for user runneradmin
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200513
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200525
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableStartWebView2 -Silent -SkipRegistryBackup
+Process ID: 5184
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling WebView2 in Windows search...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Warning: 'Optimize Windows search memory usage by disabling WebView2' requires a reboot to take full effect
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200526
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200547
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableSettings365Ads -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 11416
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling Microsoft 365 Copilot ads in Settings Home...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200547
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200550
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableSettingsHome -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 11944
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling the Settings Home page...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200550
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200553
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableEdgeAI -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 12164
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling AI features in Microsoft Edge...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200554
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200556
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableChromeAI -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 11904
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling AI features in Google Chrome...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200557
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200559
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisablePaintAI -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 6596
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling AI features in Paint...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200600
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200602
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableNotepadAI -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 12148
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling AI features in Notepad...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200603
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200605
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -EnableDarkMode -Silent -SkipRegistryBackup
+Process ID: 11928
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Enabling dark mode for system and apps...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200606
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200624
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -RevertContextMenu -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 8668
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Restoring the classic Windows 10 style context menu...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200624
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200627
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableMouseAcceleration -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 6176
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Turning off Enhanced Pointer Precision...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200628
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200630
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableStickyKeys -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 4332
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling the Sticky Keys keyboard shortcut...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200631
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200633
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableWindowSnapping -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 12852
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling window snapping...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200634
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200637
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableSnapAssist -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 10108
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling the Snap Assist suggestions...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200640
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200642
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableSnapLayouts -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 6176
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Hiding snap layouts when dragging windows to top of the screen and on maximize button...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200643
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200645
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -HideTabsInAltTab -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 13020
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disable showing tabs from apps when snapping or pressing Alt+Tab...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200646
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200648
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -Show3TabsInAltTab -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 11792
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Enable showing 3 tabs from apps when snapping or pressing Alt+Tab...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200648
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200650
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -Show5TabsInAltTab -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 12792
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Enable showing 5 tabs from apps when snapping or pressing Alt+Tab...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200650
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200652
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -Show20TabsInAltTab -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 8064
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Enable showing 20 tabs from apps when snapping or pressing Alt+Tab...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200653
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200654
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -TaskbarAlignLeft -Silent -SkipRegistryBackup
+Process ID: 8668
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Aligning taskbar buttons to the left...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200655
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200712
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -HideSearchTb -Silent -SkipRegistryBackup
+Process ID: 12732
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Hiding the search icon from the taskbar...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200713
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200730
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -ShowSearchIconTb -Silent -SkipRegistryBackup
+Process ID: 6300
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Changing taskbar search to icon only...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200730
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200747
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -ShowSearchLabelTb -Silent -SkipRegistryBackup
+Process ID: 10348
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Changing taskbar search to icon with label...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200748
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200805
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -ShowSearchBoxTb -Silent -SkipRegistryBackup
+Process ID: 12736
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Changing taskbar search to search box...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200806
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200814
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -HideTaskview -Silent -SkipRegistryBackup
+Process ID: 12748
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Hiding the taskview button from the taskbar...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200815
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200832
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableWidgets -Silent -SkipRegistryBackup
+Process ID: 13048
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling widgets on the taskbar & lock screen...
+Removing Microsoft.StartExperiencesApp
+Removing MicrosoftWindows.Client.WebExperience
+Removing Microsoft.WidgetsPlatformRuntime
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200837
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200845
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -HideChat -Silent -SkipRegistryBackup
+Process ID: 9520
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+WARNING: Skipping HideChat: it is only supported on Windows build 22621 or older, this system runs build 26200.
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200845
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200903
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableStorageSense -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 1344
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling Storage Sense automatic disk cleanup...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200903
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200906
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableStartupDelay -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 7944
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling startup app delay...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200907
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200909
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableFastStartup -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 5224
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling Fast Start-up...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200910
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200912
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableBitlockerAutoEncryption -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 5600
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling BitLocker automatic device encryption...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200913
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200915
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableModernStandbyNetworking -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 12820
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling network connectivity during Modern Standby...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200916
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200919
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -EnableEndTask -Silent -SkipRegistryBackup
+Process ID: 1632
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Enabling the 'End Task' option in the taskbar right click menu...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200919
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200936
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -EnableLastActiveClick -Silent -SkipRegistryBackup
+Process ID: 9572
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Enabling the 'Last Active Click' behavior in the taskbar app area...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200937
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223200954
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -CombineTaskbarAlways -Silent -SkipRegistryBackup
+Process ID: 7308
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Setting the taskbar on the main display to always combine buttons and hide labels...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223200955
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201003
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -CombineMMTaskbarAlways -Silent -SkipRegistryBackup
+Process ID: 11368
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Setting the taskbar on secondary displays to always combine buttons and hide labels...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201004
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201012
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -CombineTaskbarWhenFull -Silent -SkipRegistryBackup
+Process ID: 10484
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Setting the taskbar on the main display to only combine buttons and hide labels when the taskbar is full...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201013
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201030
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -CombineMMTaskbarWhenFull -Silent -SkipRegistryBackup
+Process ID: 12680
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Setting the taskbar on secondary displays to only combine buttons and hide labels when the taskbar is full...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201031
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201049
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -CombineTaskbarNever -Silent -SkipRegistryBackup
+Process ID: 13372
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Setting the taskbar on the main display to never combine buttons or hide labels...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201049
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201107
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -CombineMMTaskbarNever -Silent -SkipRegistryBackup
+Process ID: 13504
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Setting the taskbar on secondary displays to never combine buttons or hide labels...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201107
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201125
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -MMTaskbarModeAll -Silent -SkipRegistryBackup
+Process ID: 10336
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Setting the taskbar to show app icons on all taskbars...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201127
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201136
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -MMTaskbarModeMainActive -Silent -SkipRegistryBackup
+Process ID: 5468
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Setting the taskbar to show app icons on main taskbar and on taskbar where the window is open...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201137
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201155
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -MMTaskbarModeActive -Silent -SkipRegistryBackup
+Process ID: 14100
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Setting the taskbar to only show app icons on the taskbar where the window is open...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201155
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201214
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -ExplorerToHome -Silent -SkipRegistryBackup
+Process ID: 13808
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Changing the default location that File Explorer opens to, to 'Home'...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201215
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201235
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -ExplorerToThisPC -Silent -SkipRegistryBackup
+Process ID: 14816
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Changing the default location that File Explorer opens to, to 'This PC'...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201237
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201300
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -ExplorerToDownloads -Silent -SkipRegistryBackup
+Process ID: 15340
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Changing the default location that File Explorer opens to, to 'Downloads'...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201301
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201324
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -ExplorerToOneDrive -Silent -SkipRegistryBackup
+Process ID: 14532
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Changing the default location that File Explorer opens to, to 'OneDrive'...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201324
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201348
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -ShowKnownFileExt -Silent -SkipRegistryBackup
+Process ID: 13396
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Enabling file extensions for known file types...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201349
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201413
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -ShowHiddenFolders -Silent -SkipRegistryBackup
+Process ID: 11572
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Unhiding hidden files, folders and drives...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201414
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201438
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -HideDupliDrive -Silent -SkipRegistryBackup
+Process ID: 11620
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Hiding duplicate removable drive entries from the File Explorer navigation pane...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201438
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201502
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -HideHome -Silent -SkipRegistryBackup
+Process ID: 15636
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Hiding the 'Home' section from the File Explorer navigation pane...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201503
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201527
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -HideGallery -Silent -SkipRegistryBackup
+Process ID: 12044
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Hiding the 'Gallery' section from the File Explorer navigation pane...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201528
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201551
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableTransparency -Silent -SkipRegistryBackup
+Process ID: 15684
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling transparency effects...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201552
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201611
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableAnimations -Silent -SkipRegistryBackup
+Process ID: 8604
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling animations and visual effects...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Warning: 'Disable animations and visual effects' requires a reboot to take full effect
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201612
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201631
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableUpdateASAP -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 15152
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Preventing Windows from getting updates as soon as they are available...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201631
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201634
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -PreventUpdateAutoReboot -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 3708
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Preventing automatic restarts after updates while signed in...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201635
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201637
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableDriverUpdates -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 7760
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling driver updates through Windows Update...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201638
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201640
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableDeliveryOptimization -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 14064
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling sharing of downloaded updates with other PCs...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201641
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201643
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableDeviceAutoAppDownload -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 11216
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Preventing automatic installation of device & manufacturer apps...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201644
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201646
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -HideOnedrive -Silent -SkipRegistryBackup
+Process ID: 15264
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Hiding the 'OneDrive' section from the File Explorer navigation pane...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201647
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201702
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -Hide3dObjects -Silent -SkipRegistryBackup
+Process ID: 15424
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+WARNING: Skipping Hide3dObjects: it is only supported on Windows build 21999 or older, this system runs build 26200.
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201703
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201727
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -HideMusic -Silent -SkipRegistryBackup
+Process ID: 13428
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+WARNING: Skipping HideMusic: it is only supported on Windows build 21999 or older, this system runs build 26200.
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201728
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201752
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -AddFoldersToThisPC -Silent -SkipRegistryBackup
+Process ID: 6792
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Adding all common folders (Desktop, Downloads, etc.) back to 'This PC' in File Explorer...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201753
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201817
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -HideIncludeInLibrary -Silent -SkipRegistryBackup
+Process ID: 16780
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+WARNING: Skipping HideIncludeInLibrary: it is only supported on Windows build 21999 or older, this system runs build 26200.
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201818
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201842
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -HideGiveAccessTo -Silent -SkipRegistryBackup
+Process ID: 16756
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+WARNING: Skipping HideGiveAccessTo: it is only supported on Windows build 21999 or older, this system runs build 26200.
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201843
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201906
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -HideShare -Silent -SkipRegistryBackup
+Process ID: 16772
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+WARNING: Skipping HideShare: it is only supported on Windows build 21999 or older, this system runs build 26200.
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201906
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201930
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -DisableBraveBloat -Silent -SkipRegistryBackup -SkipExplorerRestart
+Process ID: 14016
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling Brave AI, Crypto, News, Rewards, Talk and VPN in Brave browser...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201931
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223201934
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -ShowDriveLettersFirst -Silent -SkipRegistryBackup
+Process ID: 3720
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Showing drive letters before drive label...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223201935
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223202000
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -ShowDriveLettersLast -Silent -SkipRegistryBackup
+Process ID: 15696
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Showing drive letters after drive label...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223202001
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223202015
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -ShowNetworkDriveLettersFirst -Silent -SkipRegistryBackup
+Process ID: 17808
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Showing network drive letters before drive label...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223202016
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223202040
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -HideDriveLetters -Silent -SkipRegistryBackup
+Process ID: 17896
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Hiding all drive letters...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223202041
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223202104
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -StartAllAppsCategory -Silent -SkipRegistryBackup
+Process ID: 1360
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Setting All Apps view to Category...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223202105
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223202119
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -StartAllAppsGrid -Silent -SkipRegistryBackup
+Process ID: 11644
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Setting All Apps view to Grid...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223202120
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261223202143
+Username: runnervm6bgbx\runneradmin
+RunAs User: runnervm6bgbx\runneradmin
+Configuration Name: 
+Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1 -StartAllAppsList -Silent -SkipRegistryBackup
+Process ID: 17428
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Setting All Apps view to List...
+The operation completed successfully.
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Restarting the Windows Explorer process... (This may cause your screen to flicker)
+
+
+
+Script completed! Please check above for any errors.
+**********************
+Windows PowerShell transcript end
+End time: 20261223202144
+**********************

@@ -1,0 +1,43 @@
+﻿
+
+                         ^
+                        / \
+                       /   \
+                      /     \
+                     / ===== \
+                     |  ---  |
+                     | ( O ) |
+                     |  ---  |
+                     |       |
+                    /|       |\
+                   / |       | \
+                     |  '''  |    *
+                       (''')    *  *
+                       ( ' )   *
+
+             Win11Debloat is launching...
+                Keep this window open
+
+
+-------------------------------------------------------------------------------------------
+ Win11Debloat Script - Configuration (User: runneradmin)
+-------------------------------------------------------------------------------------------
+> Disabling telemetry and diagnostic data collection...
+The operation completed successfully.
+> Disabling telemetry scheduled tasks...
+Scheduled Task \Microsoft\Windows\Application Experience\Microsoft Compatibility Appraiser not found
+Scheduled Task \Microsoft\Windows\Application Experience\Microsoft Compatibility Appraiser Exp is already disabled
+Scheduled Task \Microsoft\Windows\Application Experience\ProgramDataUpdater not found
+Scheduled Task \Microsoft\Windows\Application Experience\StartupAppTask is already disabled
+Scheduled Task \Microsoft\Windows\Customer Experience Improvement Program\Consolidator is already disabled
+Scheduled Task \Microsoft\Windows\Customer Experience Improvement Program\UsbCeip is already disabled
+Scheduled Task \Microsoft\Windows\DiskDiagnostic\Microsoft-Windows-DiskDiagnosticDataCollector is already disabled
+Scheduled Task \Microsoft\Windows\Autochk\Proxy is already disabled
+
+> Attempting to restart the Windows Explorer process to apply all changes...
+Explorer process restart was skipped, please manually reboot your PC to apply all changes
+
+
+
+Script completed! Please check above for any errors.
+Transcript stopped, output file is C:\Users\runneradmin\AppData\Local\Win11Debloat\Logs\Win11Debloat.log
