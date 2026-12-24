@@ -1,0 +1,35 @@
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'verify/copilot.ps1'
+      - '.github/workflows/verify-copilot.yml'
+permissions:
+  contents: write
+concurrency:
+  group: verify-copilot-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-11-arm, out: copilot-win11arm }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    env:
+      VERIFY_OUT: ${{ matrix.out }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run the check
+        shell: powershell
+        run: |
+          Remove-Item -Recurse -Force verify/${{ matrix.out }} -ErrorAction SilentlyContinue
+          & ./verify/copilot.ps1
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.out }}
+          path: verify/${{ matrix.out }}
