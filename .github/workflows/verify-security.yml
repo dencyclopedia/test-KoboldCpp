@@ -1,0 +1,39 @@
+# Measures what the telemetry tweak changes for security (Defender, services,
+# tasks, firewall) before, after and after undo. See verify/security.ps1.
+name: Verify security settings
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'verify/security.ps1'
+      - '.github/workflows/verify-security.yml'
+permissions:
+  contents: write
+concurrency:
+  group: verify-security-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-11-arm, out: security-win11arm }
+          - { os: windows-2025, out: security-win2025 }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    env:
+      VERIFY_OUT: ${{ matrix.out }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run the security readings
+        shell: powershell
+        run: |
+          Remove-Item -Recurse -Force verify/${{ matrix.out }} -ErrorAction SilentlyContinue
+          & ./verify/security.ps1
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.out }}
+          path: verify/${{ matrix.out }}
