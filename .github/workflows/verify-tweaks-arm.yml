@@ -1,0 +1,43 @@
+# Applies every Win11Debloat tweak on its own on Windows 11 Arm64, records what
+# each one changed and whether its undo file restores it, and commits the
+# results to verify/tweaks-win11arm/. See verify/tweaks.ps1.
+name: Verify each tweak on Windows 11 Arm64
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'verify/tweaks.ps1'
+      - '.github/workflows/verify-tweaks-arm.yml'
+permissions:
+  contents: write
+concurrency:
+  group: verify-tweaks-arm-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: windows-11-arm
+    timeout-minutes: 150
+    env:
+      VERIFY_OUT: tweaks-win11arm
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run per-tweak verification
+        shell: powershell
+        run: |
+          Remove-Item -Recurse -Force verify/tweaks-win11arm -ErrorAction SilentlyContinue
+          & ./verify/tweaks.ps1
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tweaks-win11arm
+          path: verify/tweaks-win11arm
+      - name: Commit results
+        if: always()
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f verify/tweaks-win11arm
+          git commit -m "Per-tweak verification on Windows 11 Arm64 (run ${{ github.run_id }}) [skip ci]" || exit 0
+          ok=0; for i in 1 2 3 4; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && ok=1 && break; git rebase --abort 2>/dev/null; sleep 7; done; if [ "$ok" != 1 ]; then echo "::error::Could not push the results. They are in the uploaded artifact."; exit 1; fi

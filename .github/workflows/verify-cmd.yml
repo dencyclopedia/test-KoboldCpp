@@ -1,0 +1,38 @@
+# Checks the Command Prompt form of the one-liner documented on /cli/#cmd:
+# cmd.exe hands the one-liner to PowerShell, Get.ps1 downloads the release and
+# starts Win11Debloat with one harmless tweak on this throwaway runner
+# (-ShowKnownFileExt -Silent). Passes when Win11Debloat's log shows the step and
+# the registry value is set. (-WhatIf cannot be used: it also stops Start-Transcript,
+# so a dry run leaves no log to check.)
+name: Verify the Command Prompt one-liner
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/verify-cmd.yml'
+permissions:
+  contents: read
+jobs:
+  cmd:
+    runs-on: windows-2025
+    timeout-minutes: 20
+    steps:
+      - name: Run the documented command from cmd.exe
+        shell: cmd
+        run: powershell -NoProfile -ExecutionPolicy Bypass -Command "& ([scriptblock]::Create((irm 'https://debloat.raphi.re/'))) -ShowKnownFileExt -Silent"
+      - name: Wait for the Win11Debloat log
+        shell: powershell
+        run: |
+          # 2026.10.30 and later: %LOCALAPPDATA%\Win11Debloat\Logs. Older releases: %TEMP%\Win11Debloat\Logs.
+          $log = @((Join-Path $env:LOCALAPPDATA 'Win11Debloat\Logs\Win11Debloat.log'), (Join-Path $env:TEMP 'Win11Debloat\Logs\Win11Debloat.log')) | Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (-not $log) { $log = Join-Path $env:LOCALAPPDATA 'Win11Debloat\Logs\Win11Debloat.log' }
+          for ($i = 0; $i -lt 90; $i++) {
+            if ((Test-Path $log) -and (Select-String -Path $log -Pattern 'transcript end' -Quiet)) { break }
+            Start-Sleep -Seconds 5
+          }
+          if (-not (Test-Path $log)) { throw "No log at $log" }
+          Get-Content $log
+          if (-not (Select-String -Path $log -Pattern 'Enabling file extensions' -Quiet)) { throw 'The tweak step is not in the log' }
+          $v = Get-ItemPropertyValue 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced' HideFileExt
+          Write-Host "HideFileExt = $v"
+          if ($v -ne 0) { throw 'The registry value was not set' }
