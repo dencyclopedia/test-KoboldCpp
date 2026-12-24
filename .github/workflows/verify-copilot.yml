@@ -1,3 +1,4 @@
+name: Check the Copilot tweak
 on:
   workflow_dispatch:
   push:
