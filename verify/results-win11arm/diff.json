@@ -61,9 +61,9 @@
 
                            ],
     "processesBefore":  169,
-    "processesAfter":  152,
-    "memoryBeforeMB":  3394,
-    "memoryAfterMB":  3421,
+    "processesAfter":  158,
+    "memoryBeforeMB":  3528,
+    "memoryAfterMB":  3480,
     "windowsAppsMBBefore":  3885,
     "windowsAppsMBAfter":  3417,
     "registryChanged":  {
@@ -979,40 +979,6 @@
                                                                                                                                 "exists":  true
                                                                                                                             }
                                                                                                               },
-                            "HKEY_CLASSES_ROOT\\ms-gamebar\\(Default)":  {
-                                                                             "before":  {
-                                                                                            "key":  false,
-                                                                                            "exists":  false
-                                                                                        },
-                                                                             "after":  {
-                                                                                           "kind":  "String",
-                                                                                           "key":  true,
-                                                                                           "data":  "URL:ms-gamebar",
-                                                                                           "exists":  true
-                                                                                       }
-                                                                         },
-                            "HKEY_CLASSES_ROOT\\ms-gamebar\\URL Protocol":  {
-                                                                                "before":  {
-                                                                                               "key":  false,
-                                                                                               "exists":  false
-                                                                                           },
-                                                                                "after":  {
-                                                                                              "kind":  "String",
-                                                                                              "key":  true,
-                                                                                              "data":  "",
-                                                                                              "exists":  true
-                                                                                          }
-                                                                            },
-                            "HKEY_CLASSES_ROOT\\ms-gamebar\\NoOpenWith":  {
-                                                                              "before":  {
-                                                                                             "key":  false,
-                                                                                             "exists":  false
-                                                                                         },
-                                                                              "after":  {
-                                                                                            "key":  true,
-                                                                                            "exists":  false
-                                                                                        }
-                                                                          },
                             "HKEY_CURRENT_USER\\Software\\Policies\\Microsoft\\Windows\\Explorer\\DisableSearchBoxSuggestions":  {
                                                                                                                                      "before":  {
                                                                                                                                                     "key":  true,
@@ -1218,5 +1184,5 @@
                                                                                                                                                                   }
                                                                                                                                                     }
                         },
-    "registryChangedCount":  96
+    "registryChangedCount":  93
 }

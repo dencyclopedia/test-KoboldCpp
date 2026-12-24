@@ -7,8 +7,7 @@ ControlType.Button | TaskViewButton | Task View
 ControlType.Button | Appid: Microsoft.Windows.Explorer | File Explorer pinned
 ControlType.Button | Appid: MSEdge | Microsoft Edge pinned
 ControlType.Button | Appid: Microsoft.WindowsStore_8wekyb3d8bbwe!App | Microsoft Store pinned
-ControlType.Button | Appid: *PID00000ee8 | C:\ProgramData\GitHub\HostedComputeAgent\hosted-compute-agent - 1 running window
-ControlType.Button | Appid: {1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\SystemPropertiesPerformance.exe | Change Computer Performance Settings - 1 running window
+ControlType.Button | Appid: *PID00001910 | C:\ProgramData\GitHub\HostedComputeAgent\hosted-compute-agent - 1 running window
 ControlType.Button | Appid: Microsoft.WindowsTerminal_8wekyb3d8bbwe!App | Terminal - 2 running windows
 ControlType.Button | Appid: {1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\WindowsPowerShell\v1.0\powershell.exe | Windows PowerShell 5.1 - 1 running window
 ControlType.Button | SystemTrayIcon | Show Hidden Icons
@@ -20,7 +19,7 @@ Internet access
 Ethernet 6
 No internet access
 ControlType.Button | SystemTrayIcon | Volume No audio device is installed
-ControlType.Button | SystemTrayIcon | Clock 8:30 PM
+ControlType.Button | SystemTrayIcon | Clock 8:40 PM
 ‎12/‎23/‎2026
 ControlType.Button | SystemTrayIcon | Notifications 1 new notification (Do not disturb on)
 ControlType.Button | SystemTrayIcon | Show Desktop
@@ -105,21 +104,6 @@ ControlType.Text |  | Next
 ControlType.Text |  | 
 ControlType.Window | Console Window | C:\ProgramData\GitHub\HostedComputeAgent\hosted-compute-agent
 ControlType.Document | Text Area | Text Area
-ControlType.Window |  | Performance Options
-ControlType.Pane |  | Advanced
-ControlType.Pane | 203 | Processor scheduling
-ControlType.Pane | 208 | Choose how to allocate processor resources.
-ControlType.Pane | 210 | Adjust for best performance of:
-ControlType.Pane | 204 | Programs
-ControlType.Pane | 205 | Background services
-ControlType.Pane | 206 | Virtual memory
-ControlType.Pane | 209 | A paging file is an area on the hard disk that Windows uses as if it were RAM.
-ControlType.Pane | 207 | Total paging file size for all drives:
-ControlType.Pane | 202 | 2944 MB
-ControlType.Pane | 201 | Change...
-ControlType.Pane | 1 | OK
-ControlType.Pane | 2 | Cancel
-ControlType.Pane | 12321 | Apply
 ControlType.Window |  | Administrator: Windows PowerShell 5.1
 ControlType.TabItem |  | Administrator: Windows PowerShell 5.1
 ControlType.Text | HeaderTextBlock | Administrator: Windows PowerShell 5.1

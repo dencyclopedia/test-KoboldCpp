@@ -1,6 +1,6 @@
 ﻿{
     "label":  "after",
-    "time":  "2026-12-23T20:31:20.0450598-08:00",
+    "time":  "2026-12-23T20:41:21.3330026-08:00",
     "appxCurrentUser":  [
                             "1527c705-839a-4832-9118-54d4Bd6a0c89",
                             "c5e2524a-ea46-4f67-841f-6a9465d9d515",
@@ -25,7 +25,6 @@
                             "Microsoft.MPEG2VideoExtension",
                             "Microsoft.NET.Native.Framework.2.2",
                             "Microsoft.NET.Native.Framework.2.2",
-                            "Microsoft.NET.Native.Framework.2.2",
                             "Microsoft.NET.Native.Runtime.2.2",
                             "Microsoft.NET.Native.Runtime.2.2",
                             "Microsoft.OneDrive.Photos",
@@ -38,7 +37,6 @@
                             "Microsoft.UI.Xaml.2.8",
                             "Microsoft.UI.Xaml.2.8",
                             "Microsoft.UI.Xaml.CBS",
-                            "Microsoft.VCLibs.140.00",
                             "Microsoft.VCLibs.140.00",
                             "Microsoft.VCLibs.140.00",
                             "Microsoft.VCLibs.140.00.UWPDesktop",
@@ -65,8 +63,6 @@
                             "Microsoft.Windows.ShellExperienceHost",
                             "Microsoft.Windows.StartMenuExperienceHost",
                             "Microsoft.Windows.XGpuEjectDialog",
-                            "Microsoft.WindowsAppRuntime.1.7",
-                            "Microsoft.WindowsAppRuntime.1.7",
                             "Microsoft.WindowsAppRuntime.1.8",
                             "Microsoft.WindowsAppRuntime.1.8",
                             "Microsoft.WindowsAppRuntime.2",
@@ -226,7 +222,7 @@
                          "BFE",
                          "BrokerInfrastructure",
                          "camsvc",
-                         "cbdhsvc_d552e",
+                         "cbdhsvc_d423e",
                          "CDPSvc",
                          "CoreMessagingRegistrar",
                          "CryptSvc",
@@ -272,19 +268,19 @@
                          "vmms",
                          "W32Time",
                          "Wcmsvc",
-                         "webthreatdefusersvc_d552e",
+                         "webthreatdefusersvc_d423e",
                          "whesvc",
                          "WinDefend",
                          "WindowsAzureGuestAgent",
                          "winmgmt",
                          "WinRM",
                          "WpnService",
-                         "WpnUserService_d552e",
+                         "WpnUserService_d423e",
                          "wscsvc",
                          "WSearch",
                          "XtaCache"
                      ],
-    "servicesRunning":  95,
+    "servicesRunning":  103,
     "service_WSAIFabricSvc":  "Running/Manual",
     "tasksReady":  181,
     "tasksDisabled":  [
@@ -366,11 +362,10 @@
                           "\\Microsoft\\Windows\\Workplace Join\\Recovery-Check",
                           "\\Microsoft\\XblGameSave\\XblGameSaveTask"
                       ],
-    "processes":  152,
+    "processes":  158,
     "processNames":  [
                          "AppActions",
                          "ApplicationFrameHost",
-                         "backgroundTaskHost",
                          "conhost",
                          "CrossDeviceResume",
                          "csrss",
@@ -386,7 +381,6 @@
                          "LsaIso",
                          "lsass",
                          "Memory Compression",
-                         "MoUsoCoreWorker",
                          "MpDefenderCoreService",
                          "msedgewebview2",
                          "MsMpEng",
@@ -395,7 +389,7 @@
                          "OneDrive.Sync.Service",
                          "OpenConsole",
                          "powershell",
-                         "provjobd.exe3279673223",
+                         "provjobd.exe2765195324",
                          "Registry",
                          "Runner.Listener",
                          "Runner.Worker",
@@ -409,21 +403,21 @@
                          "ShellExperienceHost",
                          "ShellHost",
                          "sihost",
+                         "smartscreen",
                          "smss",
                          "spoolsv",
                          "sqlwriter",
                          "StartMenuExperienceHost",
                          "svchost",
                          "System",
-                         "SystemPropertiesPerformance",
                          "taskhostw",
                          "UserOOBEBroker",
                          "vmcompute",
                          "vmms",
+                         "VSSVC",
                          "WaAppAgent",
                          "WaSecAgentProv",
                          "WindowsAzureGuestAgent",
-                         "WindowsPackageManagerServer",
                          "WindowsTerminal",
                          "wininit",
                          "winlogon",
@@ -440,18 +434,18 @@
                 ],
     "windowsApps":  3417,
     "memory":  {
-                   "medianMB":  3421,
-                   "minMB":  3354,
-                   "maxMB":  3438,
+                   "medianMB":  3480,
+                   "minMB":  3472,
+                   "maxMB":  3501,
                    "samples":  [
-                                   3438,
-                                   3430,
-                                   3421,
-                                   3423,
-                                   3421,
-                                   3421,
-                                   3357,
-                                   3354
+                                   3501,
+                                   3490,
+                                   3484,
+                                   3477,
+                                   3477,
+                                   3480,
+                                   3474,
+                                   3472
                                ]
                },
     "registry":  {
@@ -954,19 +948,15 @@
                                                                                                         "exists":  false
                                                                                                     },
                      "HKEY_CLASSES_ROOT\\ms-gamebar\\(Default)":  {
-                                                                      "kind":  "String",
-                                                                      "key":  true,
-                                                                      "data":  "URL:ms-gamebar",
-                                                                      "exists":  true
+                                                                      "key":  false,
+                                                                      "exists":  false
                                                                   },
                      "HKEY_CLASSES_ROOT\\ms-gamebar\\URL Protocol":  {
-                                                                         "kind":  "String",
-                                                                         "key":  true,
-                                                                         "data":  "",
-                                                                         "exists":  true
+                                                                         "key":  false,
+                                                                         "exists":  false
                                                                      },
                      "HKEY_CLASSES_ROOT\\ms-gamebar\\NoOpenWith":  {
-                                                                       "key":  true,
+                                                                       "key":  false,
                                                                        "exists":  false
                                                                    },
                      "HKEY_CLASSES_ROOT\\ms-gamebar\\shell\\open\\command\\(Default)":  {

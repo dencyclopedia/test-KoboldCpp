@@ -1,12 +1,12 @@
 ﻿**********************
 Windows PowerShell transcript start
-Start time: 20261223200216
+Start time: 20261223203552
 Username: runnervm6bgbx\runneradmin
 RunAs User: runnervm6bgbx\runneradmin
 Configuration Name: 
 Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
 Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1
-Process ID: 8644
+Process ID: 12052
 PSVersion: 5.1.26100.10248
 PSEdition: Desktop
 PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
@@ -16,15 +16,16 @@ WSManStackVersion: 3.0
 PSRemotingProtocolVersion: 2.3
 SerializationVersion: 1.1.0.1
 **********************
+Retrieving installed apps via winget...
 **********************
 Windows PowerShell transcript start
-Start time: 20261223200446
+Start time: 20261223203724
 Username: runnervm6bgbx\runneradmin
 RunAs User: runnervm6bgbx\runneradmin
 Configuration Name: 
 Machine: runnervm6bgbx (Microsoft Windows NT 10.0.26200.0)
 Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1
-Process ID: 8588
+Process ID: 8144
 PSVersion: 5.1.26100.10248
 PSEdition: Desktop
 PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
@@ -36,7 +37,7 @@ SerializationVersion: 1.1.0.1
 **********************
 Selected user mode: current user (runneradmin)
 > Creating registry backup...
-Backup successfully created: C:\Users\runneradmin\AppData\Local\Win11Debloat\Backups\Win11Debloat-RegistryBackup-20261223_200522.json
+Backup successfully created: C:\Users\runneradmin\AppData\Local\Win11Debloat\Backups\Win11Debloat-RegistryBackup-20261223_203801.json
 
 > Creating a system restore point...
 System restore point created successfully
@@ -182,5 +183,5 @@ Disabled Microsoft Store search suggestions for user runneradmin
 All changes have been applied successfully!
 **********************
 Windows PowerShell transcript end
-End time: 20261223203037
+End time: 20261223204035
 **********************

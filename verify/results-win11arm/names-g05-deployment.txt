@@ -864,6 +864,24 @@ ControlType.Text |  | Hide Settings 'Home' page
 ControlType.CheckBox | Feature_DisableBraveBloat_Combo | Disable bloat in Brave browser (AI, Crypto, etc.)
 ControlType.Text |  | Disable bloat in Brave browser (AI, Crypto, etc.)
 ControlType.TabItem | DeploymentSettingsTab | Deployment Settings
+ControlType.Text |  | Deployment Settings
+ControlType.Text |  | Configure how the selected changes will be applied to your system
+ControlType.Text |  | Changes will be applied to
+ControlType.Text | UserSelectionDescription | The current user: runneradmin
+ControlType.Text |  | Apps will be removed for
+ControlType.ComboBox | AppRemovalScopeCombo | App Removal Scope
+ControlType.Text | AppRemovalScopeDescription | Apps will be removed for all users and from the Windows image to prevent reinstallation for new users.
+ControlType.Text |  | Options
+ControlType.CheckBox | RegistryBackupCheckBox | Create a registry backup (Recommended)
+ControlType.Text |  | Create a registry backup (Recommended)
+ControlType.CheckBox | RestorePointCheckBox | Create a system restore point (Recommended)
+ControlType.Text |  | Create a system restore point (Recommended)
+ControlType.CheckBox | RestartExplorerCheckBox | Restart the Windows Explorer process to apply most changes immediately
+ControlType.Text |  | Restart the Windows Explorer process to apply most changes immediately
+ControlType.Button | ReviewChangesBtn | Review selected changes
+ControlType.Button | DeploymentApplyBtn | Apply Changes
+ControlType.Text |  | 
+ControlType.Text |  | Apply Changes
 ControlType.Button | PreviousBtn | Back
 ControlType.Text |  | 
 ControlType.Text |  | Back

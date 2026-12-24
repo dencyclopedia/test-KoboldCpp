@@ -695,6 +695,174 @@ ControlType.Text |  | Recommended
 ControlType.Text |  | Optional
 ControlType.Text |  | Not Recommended
 ControlType.TabItem |  | Tweaks
+ControlType.Text |  | System Tweaks
+ControlType.Text |  | Select what changes you want to make, you can hover over settings for more information
+ControlType.Button | TweaksPresetsBtn | Tweak Presets
+ControlType.Text | TweaksPresetsArrow | 
+ControlType.Button | ClearAllTweaksBtn | Clear Selection
+ControlType.CheckBox | ShowCurrentlyAppliedTweaksCheckBox | Detect applied tweaks
+ControlType.Text |  | Detect applied tweaks
+ControlType.Text | TweakSearchPlaceholder | Search tweaks...
+ControlType.Edit | TweakSearchBox | Search tweaks
+ControlType.Text |  | 
+ControlType.Text |  | Privacy & Suggested Content
+ControlType.Button |  | (?)
+ControlType.Text |  | (?)
+ControlType.CheckBox | Feature_DisableTelemetry_Combo | Disable telemetry, tracking & targeted ads
+ControlType.Text |  | Disable telemetry, tracking & targeted ads
+ControlType.CheckBox | Feature_DisableSuggestions_Combo | Disable tips, tricks & suggested content throughout Windows
+ControlType.Text |  | Disable tips, tricks & suggested content throughout Windows
+ControlType.CheckBox | Feature_DisableLocationServices_Combo | Disable Windows location services & app location access
+ControlType.Text |  | Disable Windows location services & app location access
+ControlType.CheckBox | Feature_DisableFindMyDevice_Combo | Disable Find My Device location tracking
+ControlType.Text |  | Disable Find My Device location tracking
+ControlType.CheckBox | Feature_DisableLockscreenTips_Combo | Disable tips & tricks on the lock screen
+ControlType.Text |  | Disable tips & tricks on the lock screen
+ControlType.CheckBox | Feature_DisableEdgeAds_Combo | Disable ads, suggestions and newsfeed in Edge
+ControlType.Text |  | Disable ads, suggestions and newsfeed in Edge
+ControlType.CheckBox | Feature_DisableSettings365Ads_Combo | Hide Microsoft 365 Copilot ads in Settings Home
+ControlType.Text |  | Hide Microsoft 365 Copilot ads in Settings Home
+ControlType.Text |  | 
+ControlType.Text |  | AI
+ControlType.CheckBox | Feature_DisableCopilot_Combo | Disable Microsoft Copilot
+ControlType.Text |  | Disable Microsoft Copilot
+ControlType.CheckBox | Feature_DisableRecall_Combo | Disable Windows Recall
+ControlType.Text |  | Disable Windows Recall
+ControlType.CheckBox | Feature_DisableAISvcAutoStart_Combo | Prevent AI service from starting automatically
+ControlType.Text |  | Prevent AI service from starting automatically
+ControlType.CheckBox | Feature_DisableEdgeAI_Combo | Disable AI features in Microsoft Edge
+ControlType.Text |  | Disable AI features in Microsoft Edge
+ControlType.CheckBox | Feature_DisableChromeAI_Combo | Disable AI features in Google Chrome
+ControlType.Text |  | Disable AI features in Google Chrome
+ControlType.CheckBox | Feature_DisablePaintAI_Combo | Disable AI features in Paint
+ControlType.Text |  | Disable AI features in Paint
+ControlType.CheckBox | Feature_DisableNotepadAI_Combo | Disable AI features in Notepad
+ControlType.Text |  | Disable AI features in Notepad
+ControlType.Text |  | 
+ControlType.Text |  | Appearance
+ControlType.CheckBox | Feature_EnableDarkMode_Combo | Enable dark theme for system and apps
+ControlType.Text |  | Enable dark theme for system and apps
+ControlType.CheckBox | Feature_DisableTransparency_Combo | Disable transparency effects
+ControlType.Text |  | Disable transparency effects
+ControlType.CheckBox | Feature_DisableAnimations_Combo | Disable animations and visual effects
+ControlType.Text |  | Disable animations and visual effects
+ControlType.Text | Group_DesktopSpotlightCombo_Label | Windows spotlight on the desktop
+ControlType.ComboBox | Group_DesktopSpotlightCombo | Windows spotlight on the desktop
+ControlType.Text |  | 
+ControlType.Text |  | Multi-tasking
+ControlType.CheckBox | Feature_DisableWindowSnapping_Combo | Disable window snapping
+ControlType.Text |  | Disable window snapping
+ControlType.CheckBox | Feature_DisableSnapAssist_Combo | Disable showing app suggestions when snapping windows
+ControlType.Text |  | Disable showing app suggestions when snapping windows
+ControlType.CheckBox | Feature_DisableSnapLayouts_Combo | Hide snap layout flyout at top of screen and on maximize button
+ControlType.Text |  | Hide snap layout flyout at top of screen and on maximize button
+ControlType.Text | Group_ShowTabsInAltTabCombo_Label | Show tabs from apps when snapping or pressing Alt+Tab
+ControlType.ComboBox | Group_ShowTabsInAltTabCombo | Show tabs from apps when snapping or pressing Alt+Tab
+ControlType.Text |  | 
+ControlType.Text |  | System
+ControlType.CheckBox | Feature_DisableNotifications_Combo | Disable Windows system and app notifications
+ControlType.Text |  | Disable Windows system and app notifications
+ControlType.CheckBox | Feature_RevertContextMenu_Combo | Use classic Windows 10 context menu style
+ControlType.Text |  | Use classic Windows 10 context menu style
+ControlType.CheckBox | Feature_DisableMouseAcceleration_Combo | Disable Enhance Pointer Precision (mouse acceleration)
+ControlType.Text |  | Disable Enhance Pointer Precision (mouse acceleration)
+ControlType.CheckBox | Feature_DisableStickyKeys_Combo | Disable Sticky Keys keyboard shortcut (5x shift)
+ControlType.Text |  | Disable Sticky Keys keyboard shortcut (5x shift)
+ControlType.CheckBox | Feature_DisableStorageSense_Combo | Disable Storage Sense automatic disk cleanup
+ControlType.Text |  | Disable Storage Sense automatic disk cleanup
+ControlType.CheckBox | Feature_DisableStartupDelay_Combo | Disable delayed launch of startup apps
+ControlType.Text |  | Disable delayed launch of startup apps
+ControlType.CheckBox | Feature_DisableFastStartup_Combo | Disable fast start-up
+ControlType.Text |  | Disable fast start-up
+ControlType.CheckBox | Feature_DisableBitlockerAutoEncryption_Combo | Disable BitLocker automatic device encryption
+ControlType.Text |  | Disable BitLocker automatic device encryption
+ControlType.CheckBox | Feature_DisableModernStandbyNetworking_Combo | Disable Modern Standby network connectivity
+ControlType.Text |  | Disable Modern Standby network connectivity
+ControlType.Text |  | 
+ControlType.Text |  | Windows Update
+ControlType.CheckBox | Feature_DisableUpdateASAP_Combo | Prevent getting updates as soon as they're available
+ControlType.Text |  | Prevent getting updates as soon as they're available
+ControlType.CheckBox | Feature_PreventUpdateAutoReboot_Combo | Prevent automatic restarts after updates while signed in
+ControlType.Text |  | Prevent automatic restarts after updates while signed in
+ControlType.CheckBox | Feature_DisableDriverUpdates_Combo | Disable driver updates through Windows Update
+ControlType.Text |  | Disable driver updates through Windows Update
+ControlType.CheckBox | Feature_DisableDeliveryOptimization_Combo | Disable sharing downloaded updates with other PCs
+ControlType.Text |  | Disable sharing downloaded updates with other PCs
+ControlType.CheckBox | Feature_DisableDeviceAutoAppDownload_Combo | Prevent automatic installation of device & manufacturer apps
+ControlType.Text |  | Prevent automatic installation of device & manufacturer apps
+ControlType.Text |  | 
+ControlType.Text |  | File Explorer
+ControlType.Text | Group_ExplorerLocationCombo_Label | Open File Explorer to
+ControlType.ComboBox | Group_ExplorerLocationCombo | Open File Explorer to
+ControlType.CheckBox | Feature_ShowKnownFileExt_Combo | Show file extensions for known file types
+ControlType.Text |  | Show file extensions for known file types
+ControlType.CheckBox | Feature_ShowHiddenFolders_Combo | Show hidden files, folders and drives
+ControlType.Text |  | Show hidden files, folders and drives
+ControlType.CheckBox | Feature_HideDupliDrive_Combo | Hide duplicate removable drive entries
+ControlType.Text |  | Hide duplicate removable drive entries
+ControlType.CheckBox | Feature_HideHome_Combo | Hide 'Home' from navigation pane
+ControlType.Text |  | Hide 'Home' from navigation pane
+ControlType.CheckBox | Feature_HideGallery_Combo | Hide 'Gallery' from navigation pane
+ControlType.Text |  | Hide 'Gallery' from navigation pane
+ControlType.CheckBox | Feature_HideOnedrive_Combo | Hide 'OneDrive' from navigation pane
+ControlType.Text |  | Hide 'OneDrive' from navigation pane
+ControlType.CheckBox | Feature_AddFoldersToThisPC_Combo | Add common folders back to 'This PC' page
+ControlType.Text |  | Add common folders back to 'This PC' page
+ControlType.Text | Group_DriveLetterPositionCombo_Label | Drive letter position
+ControlType.ComboBox | Group_DriveLetterPositionCombo | Drive letter position
+ControlType.Text |  | 
+ControlType.Text |  | Optional Windows Features
+ControlType.CheckBox | Feature_EnableWindowsSandbox_Combo | Enable Windows Sandbox
+ControlType.Text |  | Enable Windows Sandbox
+ControlType.CheckBox | Feature_EnableWindowsSubsystemForLinux_Combo | Enable Windows Subsystem for Linux
+ControlType.Text |  | Enable Windows Subsystem for Linux
+ControlType.Text |  | 
+ControlType.Text |  | Start Menu & Search
+ControlType.Text | Group_ClearStartCombo_Label | Remove pinned apps from the start menu
+ControlType.ComboBox | Group_ClearStartCombo | Remove pinned apps from the start menu
+ControlType.Text | Group_StartAllAppsViewCombo_Label | Start menu 'All Apps' view
+ControlType.ComboBox | Group_StartAllAppsViewCombo | Start menu 'All Apps' view
+ControlType.CheckBox | Feature_DisableStartRecommended_Combo | Hide recommended section in the start menu
+ControlType.Text |  | Hide recommended section in the start menu
+ControlType.CheckBox | Feature_DisableStartPhoneLink_Combo | Disable Phone Link integration in the start menu
+ControlType.Text |  | Disable Phone Link integration in the start menu
+ControlType.CheckBox | Feature_DisableBing_Combo | Disable Bing web search & Copilot integration in search
+ControlType.Text |  | Disable Bing web search & Copilot integration in search
+ControlType.CheckBox | Feature_DisableStoreSearchSuggestions_Combo | Disable Microsoft Store app suggestions in search
+ControlType.Text |  | Disable Microsoft Store app suggestions in search
+ControlType.CheckBox | Feature_DisableStartWebView2_Combo | Optimize Windows search memory usage by disabling WebView2
+ControlType.Text |  | Optimize Windows search memory usage by disabling WebView2
+ControlType.Text |  | 
+ControlType.Text |  | Taskbar
+ControlType.CheckBox | Feature_TaskbarAlignLeft_Combo | Align taskbar to the left
+ControlType.Text |  | Align taskbar to the left
+ControlType.Text | Group_SearchIconCombo_Label | Taskbar search style
+ControlType.ComboBox | Group_SearchIconCombo | Taskbar search style
+ControlType.CheckBox | Feature_HideTaskview_Combo | Hide 'Task view' button on the taskbar
+ControlType.Text |  | Hide 'Task view' button on the taskbar
+ControlType.CheckBox | Feature_DisableWidgets_Combo | Disable widgets on the taskbar & lock screen
+ControlType.Text |  | Disable widgets on the taskbar & lock screen
+ControlType.CheckBox | Feature_EnableEndTask_Combo | Show 'End Task' option in taskbar context menu
+ControlType.Text |  | Show 'End Task' option in taskbar context menu
+ControlType.CheckBox | Feature_EnableLastActiveClick_Combo | Enable 'Last Active Click' behavior for taskbar apps
+ControlType.Text |  | Enable 'Last Active Click' behavior for taskbar apps
+ControlType.Text | Group_MultiMonCombo_Label | Show taskbar apps on
+ControlType.ComboBox | Group_MultiMonCombo | Show taskbar apps on
+ControlType.Text | Group_CombineButtonsCombo_Label | Combine taskbar buttons on the main display
+ControlType.ComboBox | Group_CombineButtonsCombo | Combine taskbar buttons on the main display
+ControlType.Text | Group_CombineMMButtonsCombo_Label | Combine taskbar buttons on secondary displays
+ControlType.ComboBox | Group_CombineMMButtonsCombo | Combine taskbar buttons on secondary displays
+ControlType.Text |  | 
+ControlType.Text |  | Gaming
+ControlType.CheckBox | Feature_DisableDVR_Combo | Disable Xbox game/screen recording
+ControlType.Text |  | Disable Xbox game/screen recording
+ControlType.CheckBox | Feature_DisableGameBarIntegration_Combo | Disable Game Bar integration
+ControlType.Text |  | Disable Game Bar integration
+ControlType.Text |  | Other
+ControlType.CheckBox | Feature_DisableSettingsHome_Combo | Hide Settings 'Home' page
+ControlType.Text |  | Hide Settings 'Home' page
+ControlType.CheckBox | Feature_DisableBraveBloat_Combo | Disable bloat in Brave browser (AI, Crypto, etc.)
+ControlType.Text |  | Disable bloat in Brave browser (AI, Crypto, etc.)
 ControlType.TabItem | DeploymentSettingsTab | Deployment Settings
 ControlType.Button | PreviousBtn | Back
 ControlType.Text |  | 

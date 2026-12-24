@@ -15,7 +15,7 @@
                                              2
                                          ],
                     "executionPolicy":  "Unrestricted",
-                    "runner":  "GitHub Actions 1000003143",
+                    "runner":  "GitHub Actions 1000003160",
                     "image":  "win11-vs2026-arm64",
                     "imageVersion":  "20261213.244.1"
                 },
@@ -40,18 +40,18 @@
                },
     "gui":  {
                 "windowFound":  true,
-                "tourSeconds":  126
+                "tourSeconds":  70
             },
     "apply":  {
                   "path":  "gui",
                   "pressed":  true,
-                  "seconds":  1508,
-                  "result":  null
+                  "seconds":  148,
+                  "result":  "Changes Applied"
               },
     "userDataFiles":  [
                           "%LOCALAPPDATA%\\Win11Debloat\\LastUsedSettings.json (4093 bytes)",
-                          "%LOCALAPPDATA%\\Win11Debloat\\Backups\\Win11Debloat-RegistryBackup-20261223_200522.json (47153 bytes)",
-                          "%LOCALAPPDATA%\\Win11Debloat\\Logs\\Win11Debloat.log (6913 bytes)"
+                          "%LOCALAPPDATA%\\Win11Debloat\\Backups\\Win11Debloat-RegistryBackup-20261223_203801.json (47153 bytes)",
+                          "%LOCALAPPDATA%\\Win11Debloat\\Logs\\Win11Debloat.log (6955 bytes)"
                       ],
     "writtenFiles":  [
 
@@ -60,7 +60,7 @@
                           "2 Restore point created by Win11Debloat"
                       ],
     "oneLiner":  {
-                     "seconds":  15,
+                     "seconds":  14,
                      "exited":  true,
                      "dns":  [
                                  "api.github.com",
@@ -69,6 +69,7 @@
                                  "config-prod-weightedww.trafficmanager.net",
                                  "debloat.raphi.re",
                                  "discovery-prod-weightedww.trafficmanager.net",
+                                 "europe.odcsm1.live.com.akadns.net",
                                  "github.com",
                                  "odc.officeapps.live.com",
                                  "officeclient.microsoft.com",
@@ -77,10 +78,9 @@
                                  "prod.odcsm1.live.com.akadns.net",
                                  "release-assets.githubusercontent.com",
                                  "runnervm6bgbx",
+                                 "runnervm6bgbx.cg4laoknygsudps1int3w0xlaa.ex.internal.cloudapp.net",
                                  "runnervm6bgbx.mshome.net",
-                                 "runnervm6bgbx.yo04riw0pr2eddefe4moxo14ef.ex.internal.cloudapp.net",
-                                 "us.configsvc1.live.com.akadns.net",
-                                 "us1.odcsm1.live.com.akadns.net"
+                                 "us.configsvc1.live.com.akadns.net"
                              ],
                      "tempFolder":  [
 
