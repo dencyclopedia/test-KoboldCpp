@@ -1,0 +1,74 @@
+﻿ControlType.Window | TitleBar | Settings
+ControlType.MenuBar | SystemMenuBar | System
+ControlType.MenuItem |  | System
+ControlType.Button | Minimize | Minimize Settings
+ControlType.Button | Maximize | Maximize Settings
+ControlType.Button | Close | Close Settings
+ControlType.Window |  | Settings
+ControlType.Text | SettingsLabel | Settings
+ControlType.Edit | CommandSearchTextBox | Search box, Find a setting
+ControlType.Button | NavigationViewBackButton | Back
+ControlType.Button | UserProfileControlButton | runneradmin Local Account
+ControlType.Image |  | User profile picture
+ControlType.Text | UserName | runneradmin
+ControlType.Text | UserAccount | Local Account
+ControlType.ListItem |  | Home
+ControlType.ListItem |  | System
+ControlType.ListItem |  | Bluetooth & devices
+ControlType.ListItem |  | Network & internet
+ControlType.ListItem |  | Personalization
+ControlType.ListItem |  | Apps
+ControlType.ListItem |  | Accounts
+ControlType.ListItem |  | Time & language
+ControlType.ListItem |  | Gaming
+ControlType.ListItem |  | Accessibility
+ControlType.ListItem |  | Privacy & security
+ControlType.ListItem |  | Windows Update
+ControlType.Button |  | Privacy & security
+ControlType.Text |  | Privacy & security
+ControlType.Button |  | Diagnostics & feedback
+ControlType.Text |  | Diagnostics & feedback
+ControlType.Text | StandardIcon | Informational icon
+ControlType.Text | Message | Some of these settings are managed by your organization.
+ControlType.Group |  | Diagnostic data, Off
+ControlType.Text |  | Diagnostic data
+ControlType.Text |  | Helps to improve Windows and keep it secure, up to date, and working as expected
+ControlType.Text |  | Off
+ControlType.Button | EntityItemButton | Show more settings
+ControlType.Text | Message | Your organization prevents sending diagnostic data to Microsoft.
+ControlType.Text |  | You’re sending required diagnostic data
+ControlType.Text |  | As a part of using Windows, your device sends Microsoft a limited set of data that is necessary to keep your device and operating system secure, up to date, and working as expected.
+ControlType.Text |  | Send optional diagnostic data
+ControlType.Text |  | Help Microsoft improve your Windows experience and fix problems more quickly by sending us additional diagnostic data. This includes data about websites you browse, how you use apps and features, and enhanced error reporting.
+
+Your device will be equally secure and will operate normally even if you choose not to send optional diagnostic data.
+ControlType.Button | SystemSettings_Privacy_Diagnostic_Data_Toggle_2_ToggleSwitch | Send optional diagnostic data
+ControlType.Group |  | Improve inking and typing, Off
+ControlType.Text |  | Improve inking and typing
+ControlType.Text |  | Send optional inking and typing diagnostic data to Microsoft
+ControlType.Group |  | View diagnostic data, Off
+ControlType.Text |  | View diagnostic data
+ControlType.Text |  | View your data in the Diagnostic Data Viewer
+ControlType.Text | SystemSettings_Privacy_Telemetry_Viewer_Header_ValueTextBlock | Off
+ControlType.Text |  | Turn on the Diagnostic Data Viewer (uses up to 1 GB of hard drive space)
+ControlType.Button | SystemSettings_Privacy_Telemetry_Viewer_Toggle_2_ToggleSwitch | Turn on the Diagnostic Data Viewer (uses up to 1 GB of hard drive space)
+ControlType.Group | SystemSettings_Privacy_Telemetry_Viewer_Button_EntityItem | View my data in the Diagnostic Data Viewer
+ControlType.Text |  | View my data in the Diagnostic Data Viewer
+ControlType.Button | SystemSettings_Privacy_Telemetry_Viewer_Button_Button | Open Diagnostic Data Viewer
+ControlType.Group |  | Delete diagnostic data
+ControlType.Text |  | Delete diagnostic data
+ControlType.Text | SystemSettings_Privacy_Device_Delete_Header_SubtitleTextBlock | Clear diagnostic data that Microsoft has collected about this device
+ControlType.Group |  | Feedback
+ControlType.Text |  | Feedback
+ControlType.Group |  | Privacy resources
+ControlType.Text |  | Privacy resources
+ControlType.Hyperlink | PrivacyOptionsHyperlinkButton | About these settings and your privacy
+ControlType.Text |  | About these settings and your privacy
+ControlType.Hyperlink | PrivacyDashboardHyperlinkButton | Privacy dashboard
+ControlType.Text |  | Privacy dashboard
+ControlType.Hyperlink | PrivacyStatementHyperlinkButton | Privacy Statement
+ControlType.Text |  | Privacy Statement
+ControlType.Group | BonusBarEntityContactSupportGroup | Get help
+ControlType.Hyperlink |  | Get help
+ControlType.Text | BonusBarContactSupportLink | Get help
+ControlType.ScrollBar | VerticalScrollBar | Vertical

@@ -1,0 +1,94 @@
+﻿{
+    "machine":  {
+                    "os":  "Microsoft Windows 11 Enterprise",
+                    "edition":  "Enterprise",
+                    "build":  "26200.10251",
+                    "displayVersion":  "25H2",
+                    "arch":  "ARM64",
+                    "ramGB":  16,
+                    "cpus":  4,
+                    "psVersion":  "5.1.26100.10248",
+                    "user":  "runnervm6bgbx\\runneradmin",
+                    "isAdmin":  true,
+                    "session":  2,
+                    "explorerSessions":  [
+                                             2
+                                         ],
+                    "executionPolicy":  "Unrestricted",
+                    "runner":  "GitHub Actions 1000003143",
+                    "image":  "win11-vs2026-arm64",
+                    "imageVersion":  "20261213.244.1"
+                },
+    "download":  {
+                     "firstStatus":  301,
+                     "firstLocation":  "https://github.com/Raphire/Win11Debloat/releases/latest/download/Get.ps1",
+                     "server":  "cloudflare",
+                     "getPs1Sha256":  "E0803C7B3E47D54E9C58552C320FE37187703A007C4A3017F042592826BAB188",
+                     "getPs1Bytes":  11100,
+                     "releaseTag":  "2026.12.09",
+                     "zipballUrl":  "https://api.github.com/repos/Raphire/Win11Debloat/zipball/2026.12.09",
+                     "zipSha256":  "115626DFDCD676A4ADF2E63E4BC19E1C9269DFBF721A13F6325E645FA2AF3B96",
+                     "zipBytes":  965092,
+                     "zipTopFolder":  "Raphire-Win11Debloat-3e508dc",
+                     "files":  496,
+                     "ps1Sha256":  "6D6624732E3D8B0BCC88107BCA07AD8AE6F20012AFF86C02EE6EDC31D6E121DA"
+                 },
+    "whatIf":  {
+                   "seconds":  3,
+                   "lines":  112,
+                   "registryUnchanged":  true
+               },
+    "gui":  {
+                "windowFound":  true,
+                "tourSeconds":  126
+            },
+    "apply":  {
+                  "path":  "gui",
+                  "pressed":  true,
+                  "seconds":  1508,
+                  "result":  null
+              },
+    "userDataFiles":  [
+                          "%LOCALAPPDATA%\\Win11Debloat\\LastUsedSettings.json (4093 bytes)",
+                          "%LOCALAPPDATA%\\Win11Debloat\\Backups\\Win11Debloat-RegistryBackup-20261223_200522.json (47153 bytes)",
+                          "%LOCALAPPDATA%\\Win11Debloat\\Logs\\Win11Debloat.log (6913 bytes)"
+                      ],
+    "writtenFiles":  [
+
+                     ],
+    "restorePoints":  [
+                          "2 Restore point created by Win11Debloat"
+                      ],
+    "oneLiner":  {
+                     "seconds":  15,
+                     "exited":  true,
+                     "dns":  [
+                                 "api.github.com",
+                                 "atm.office.mira.tm.svc.cloud.microsoft",
+                                 "config.officeapps.live.com",
+                                 "config-prod-weightedww.trafficmanager.net",
+                                 "debloat.raphi.re",
+                                 "discovery-prod-weightedww.trafficmanager.net",
+                                 "github.com",
+                                 "odc.officeapps.live.com",
+                                 "officeclient.microsoft.com",
+                                 "pkrvmrh6s5i37t6.mshome.net",
+                                 "prod.configsvc1.live.com.akadns.net",
+                                 "prod.odcsm1.live.com.akadns.net",
+                                 "release-assets.githubusercontent.com",
+                                 "runnervm6bgbx",
+                                 "runnervm6bgbx.mshome.net",
+                                 "runnervm6bgbx.yo04riw0pr2eddefe4moxo14ef.ex.internal.cloudapp.net",
+                                 "us.configsvc1.live.com.akadns.net",
+                                 "us1.odcsm1.live.com.akadns.net"
+                             ],
+                     "tempFolder":  [
+
+                                    ],
+                     "localAppDataFolder":  [
+                                                "Backups",
+                                                "Logs",
+                                                "LastUsedSettings.json"
+                                            ]
+                 }
+}

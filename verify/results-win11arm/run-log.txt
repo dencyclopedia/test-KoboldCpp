@@ -1,0 +1,55 @@
+[20:01:02] Machine info
+[20:01:06] {"os":"Microsoft Windows 11 Enterprise","edition":"Enterprise","build":"26200.10251","displayVersion":"25H2","arch":"ARM64","ramGB":16,"cpus":4,"psVersion":"5.1.26100.10248","user":"runnervm6bgbx\\runneradmin","isAdmin":true,"session":2,"explorerSessions":[2],"executionPolicy":"Unrestricted","runner":"GitHub Actions 1000003143","image":"win11-vs2026-arm64","imageVersion":"20261213.244.1"}
+[20:01:06] ChangeDisplaySettings 1600x900 -> 0
+[20:01:09] screen now 1600x900
+[20:01:10] closed System Properties notice
+[20:01:10] top windows: Shell_TrayWnd |  | explorer ;; ConsoleWindowClass | C:\ProgramData\GitHub\HostedComputeAgent\hosted-compute-agent | conhost ;; Shell_OOBEProxy | Microsoft account | explorer ;; #32770 | Performance Options | SystemPropertiesPerformance ;; Progman | Program Manager | explorer
+[20:01:10] closing WWAHost (8296)
+[20:01:13] top windows after: ConsoleWindowClass | C:\ProgramData\GitHub\HostedComputeAgent\hosted-compute-agent | conhost ;; #32770 | Performance Options | SystemPropertiesPerformance ;; Progman | Program Manager | explorer
+[20:01:14] Download chain
+[20:01:37] {"firstStatus":301,"firstLocation":"https://github.com/Raphire/Win11Debloat/releases/latest/download/Get.ps1","server":"cloudflare","getPs1Sha256":"E0803C7B3E47D54E9C58552C320FE37187703A007C4A3017F042592826BAB188","getPs1Bytes":11100,"releaseTag":"2026.12.09","zipballUrl":"https://api.github.com/repos/Raphire/Win11Debloat/zipball/2026.12.09","zipSha256":"115626DFDCD676A4ADF2E63E4BC19E1C9269DFBF721A13F6325E645FA2AF3B96","zipBytes":965092,"zipTopFolder":"Raphire-Win11Debloat-3e508dc","files":496,"ps1Sha256":"6D6624732E3D8B0BCC88107BCA07AD8AE6F20012AFF86C02EE6EDC31D6E121DA"}
+[20:01:37] snapshot: before
+[20:02:07] screenshot b01-desktop
+[20:02:11] screenshot b02-start-menu
+[20:02:12] WhatIf dry run
+[20:02:15] {"seconds":3,"lines":112,"registryUnchanged":true}
+[20:02:35] GUI started (pid 8644) window found: True
+[20:02:44] screenshot g01-home
+[20:02:59] press 'Custom Setup' -> False
+[20:03:06] screenshot g02-apps
+[20:03:22] press 'Only show installed apps' -> False
+[20:03:32] screenshot g03-apps-installed
+[20:03:47] press 'Only show installed apps' -> False
+[20:03:51] press 'Next' -> True
+[20:03:55] screenshot g04-tweaks
+[20:04:01] screenshot g04b-tweaks-scrolled
+[20:04:02] press 'Next' -> True
+[20:04:06] screenshot g05-deployment
+[20:04:25] press 'Review selected changes' -> False
+[20:04:30] screenshot g06-review
+[20:04:38] press 'Options' -> True
+[20:04:40] screenshot g07-options-menu
+[20:04:44] Default mode via GUI
+[20:04:55] GUI started (pid 8588) window found: True
+[20:05:03] press 'Default Mode' -> True
+[20:05:09] screenshot g08-default-mode
+[20:05:10] press 'Review selected changes' -> True
+[20:05:14] screenshot g09-default-review
+[20:05:22] press 'Apply Changes' -> True
+[20:05:25] screenshot g10-applying
+[20:06:14] screenshot g11-applying-later
+[20:30:33] screenshot g12-done
+[20:30:36] press 'Close' -> True
+[20:30:41] {"path":"gui","pressed":true,"seconds":1508,"result":null}
+[20:30:57] screenshot a01-desktop
+[20:31:01] screenshot a02-start-menu
+[20:31:12] screenshot a03-settings-diagnostics
+[20:31:20] screenshot a04-settings-taskbar
+[20:31:20] snapshot: after
+[20:31:40] diff: 96 registry values changed, 17 packages removed (all users)
+[20:31:40] CLI menu
+[20:31:56] screenshot c01-cli-menu
+[20:31:56] One-liner
+[20:32:12] screenshot l01-oneliner
+[20:32:12] {"seconds":15,"exited":true,"dns":["api.github.com","atm.office.mira.tm.svc.cloud.microsoft","config.officeapps.live.com","config-prod-weightedww.trafficmanager.net","debloat.raphi.re","discovery-prod-weightedww.trafficmanager.net","github.com","odc.officeapps.live.com","officeclient.microsoft.com","pkrvmrh6s5i37t6.mshome.net","prod.configsvc1.live.com.akadns.net","prod.odcsm1.live.com.akadns.net","release-assets.githubusercontent.com","runnervm6bgbx","runnervm6bgbx.mshome.net","runnervm6bgbx.yo04riw0pr2eddefe4moxo14ef.ex.internal.cloudapp.net","us.configsvc1.live.com.akadns.net","us1.odcsm1.live.com.akadns.net"],"tempFolder":[],"localAppDataFolder":["Backups","Logs","LastUsedSettings.json"]}
+[20:32:12] done

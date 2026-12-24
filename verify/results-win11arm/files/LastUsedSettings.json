@@ -1,0 +1,65 @@
+﻿{
+    "Version":  "1.0",
+    "Settings":  [
+                     {
+                         "Value":  true,
+                         "Name":  "RemoveApps"
+                     },
+                     {
+                         "Value":  "Microsoft.3DBuilder,Microsoft.Microsoft3DViewer,ACGMediaPlayer,ActiproSoftwareLLC,AdobeSystemsIncorporated.AdobePhotoshopExpress,Amazon.com.Amazon,Asphalt8Airborne,AutodeskSketchBook,king.com.BubbleWitch3Saga,CaesarsSlotsFreeCasino,king.com.CandyCrushSaga,king.com.CandyCrushSodaSaga,Microsoft.WindowsAlarms,COOKINGFEVER,Microsoft.Windows.AIHub,Microsoft.549981C3F5F10,CyberLinkMediaSuiteEssentials,Microsoft.Windows.DevHome,DisneyMagicKingdoms,Disney.37853FC22B2CE,DrawboardPDF,Duolingo-LearnLanguagesforFree,FACEBOOK.FACEBOOK,MicrosoftCorporationII.MicrosoftFamily,FarmVille2CountryEscape,Microsoft.WindowsFeedbackHub,Flipboard,HiddenCity,HULULLC.HULUPLUS,iHeartRadio,Facebook.Instagram,Microsoft.MicrosoftJournal,LinkedInforWindows,Microsoft.WindowsMaps,MarchofEmpires,Microsoft.MicrosoftOfficeHub,Clipchamp.Clipchamp,XP9CXNGPPJ97XX,MSTeams,MicrosoftTeams,Microsoft.Todos,Microsoft.BingTranslator,Microsoft.MixedReality.Portal,Microsoft.OneConnect,Microsoft.BingFinance,Microsoft.ZuneVideo,Microsoft.BingFoodAndDrink,Microsoft.BingHealthAndFitness,Microsoft.BingSports,Microsoft.BingTravel,4DF9E0F8.Netflix,Microsoft.NetworkSpeedTest,Microsoft.BingNews,NYTCrossword,OneCalendar,Microsoft.Office.OneNote,Microsoft.Messaging,PandoraMediaInc,Microsoft.PCManager,Microsoft.MicrosoftPCManager,PhototasticCollage,PicsArt-PhotoStudio,PolarrPhotoEditorAcademicEdition,Microsoft.PowerAutomateDesktop,Microsoft.MicrosoftPowerBIForWindows,AmazonVideo.PrimeVideo,Microsoft.Print3D,MicrosoftCorporationII.QuickAssist,flaregamesGmbH.RoyalRevolt,Sidia.LiveWallpaper,Microsoft.SkypeApp,SlingTV,Microsoft.MicrosoftSolitaireCollection,Microsoft.WindowsSoundRecorder,SpotifyAB.SpotifyMusic,Microsoft.MicrosoftStickyNotes,Microsoft.Office.Sway,BytedancePte.Ltd.TikTok,Microsoft.Getstarted,TuneInRadio,Microsoft.BingWeather,WinZipUniversal,Microsoft.XboxApp",
+                         "Name":  "Apps"
+                     },
+                     {
+                         "Value":  true,
+                         "Name":  "DisableRecall"
+                     },
+                     {
+                         "Value":  true,
+                         "Name":  "ShowKnownFileExt"
+                     },
+                     {
+                         "Value":  true,
+                         "Name":  "DisableCopilot"
+                     },
+                     {
+                         "Value":  true,
+                         "Name":  "DisableWidgets"
+                     },
+                     {
+                         "Value":  true,
+                         "Name":  "DisableBing"
+                     },
+                     {
+                         "Value":  true,
+                         "Name":  "DisableLockscreenTips"
+                     },
+                     {
+                         "Value":  true,
+                         "Name":  "DisableAISvcAutoStart"
+                     },
+                     {
+                         "Value":  true,
+                         "Name":  "DisableEdgeAds"
+                     },
+                     {
+                         "Value":  true,
+                         "Name":  "DisableTelemetry"
+                     },
+                     {
+                         "Value":  true,
+                         "Name":  "DisableSuggestions"
+                     },
+                     {
+                         "Value":  true,
+                         "Name":  "DisableModernStandbyNetworking"
+                     },
+                     {
+                         "Value":  true,
+                         "Name":  "DisableStoreSearchSuggestions"
+                     },
+                     {
+                         "Value":  true,
+                         "Name":  "CreateRestorePoint"
+                     }
+                 ]
+}

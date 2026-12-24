@@ -1,0 +1,862 @@
+﻿{
+    "RegistryKeys":  [
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Microsoft\\Input\\TIPC",
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "Enabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Notifications\\Settings\\Windows.SystemToast.BackupReminder",
+                             "OriginallyAbsent":  true,
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "Enabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Policies\\Microsoft\\Windows\\WindowsAI",
+                             "OriginallyAbsent":  true,
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "DisableAIDataAnalysis",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "DisableClickToDo",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Mobility",
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "OptedIn",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\ContentDeliveryManager",
+                             "Values":  [
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "OemPreInstalledAppsEnabled",
+                                                "Data":  1,
+                                                "Exists":  true
+                                            },
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "PreInstalledAppsEnabled",
+                                                "Data":  1,
+                                                "Exists":  true
+                                            },
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "RotatingLockScreenOverlayEnabled",
+                                                "Data":  1,
+                                                "Exists":  true
+                                            },
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "SilentInstalledAppsEnabled",
+                                                "Data":  1,
+                                                "Exists":  true
+                                            },
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "SoftLandingEnabled",
+                                                "Data":  1,
+                                                "Exists":  true
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "SubscribedContent-310093Enabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "SubscribedContent-338387Enabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "SubscribedContent-338388Enabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "SubscribedContent-338389Enabled",
+                                                "Data":  1,
+                                                "Exists":  true
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "SubscribedContent-338393Enabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "SubscribedContent-353694Enabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "SubscribedContent-353696Enabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "SubscribedContent-353698Enabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "SystemPaneSuggestionsEnabled",
+                                                "Data":  1,
+                                                "Exists":  true
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Edge",
+                             "OriginallyAbsent":  true,
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "AlternateErrorPagesEnabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "DefaultBrowserSettingEnabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "DefaultBrowserSettingsCampaignEnabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "DiagnosticData",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "EdgeShoppingAssistantEnabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "HideFirstRunExperience",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "NewTabPageContentEnabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "NewTabPageHideDefaultTopSites",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "PersonalizationReportingEnabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "ShowAcrobatSubscriptionButton",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "ShowMicrosoftRewards",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "ShowRecommendationsEnabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "SpotlightExperiencesAndRecommendationsEnabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "TabServicesEnabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "UserFeedbackAllowed",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "WalletDonationEnabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Privacy",
+                             "Values":  [
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "TailoredExperiencesWithDiagnosticDataEnabled",
+                                                "Data":  2,
+                                                "Exists":  true
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\CDP",
+                             "OriginallyAbsent":  true,
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "EnablePromotionalAppsForShare",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Microsoft\\Personalization\\Settings",
+                             "Values":  [
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "AcceptedPrivacyPolicy",
+                                                "Data":  1,
+                                                "Exists":  true
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\DataCollection",
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "DoNotShowFeedbackNotifications",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\System",
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "PublishUserActivities",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "UploadUserActivities",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Control Panel\\International\\User Profile",
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "HttpAcceptLanguageOptOut",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Notifications\\Settings\\Windows.SystemToast.Suggested",
+                             "OriginallyAbsent":  true,
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "Enabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsAI",
+                             "OriginallyAbsent":  true,
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "AllowRecallEnablement",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "DisableAIDataAnalysis",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "DisableClickToDo",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "TurnOffSavingSnapshots",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\Explorer",
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "HideRecommendedPersonalizedSites",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Shell Extensions\\Blocked",
+                             "OriginallyAbsent":  true,
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "{CB3B0003-8088-4EDE-8769-8B354AB2FF8C}",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\SystemSettings\\AccountNotifications",
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "EnableAccountNotifications",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\UserProfileEngagement",
+                             "OriginallyAbsent":  true,
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "ScoobeSystemSettingEnabled",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Microsoft\\Speech_OneCore\\Settings\\OnlineSpeechPrivacy",
+                             "OriginallyAbsent":  true,
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "HasAccepted",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Power\\PowerSettings\\f15576e8-98b7-4186-b944-eafa664402d9",
+                             "OriginallyAbsent":  true,
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "ACSettingIndex",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "DCSettingIndex",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Microsoft\\InputPersonalization\\TrainedDataStore",
+                             "Values":  [
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "HarvestContacts",
+                                                "Data":  1,
+                                                "Exists":  true
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\Windows Search",
+                             "Values":  [
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "AllowCortana",
+                                                "Data":  0,
+                                                "Exists":  true
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "CortanaConsent",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Siuf\\Rules",
+                             "OriginallyAbsent":  true,
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "NumberOfSIUFInPeriod",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "PeriodInNanoSeconds",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\AppCompat",
+                             "Values":  [
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "AITEnable",
+                                                "Data":  0,
+                                                "Exists":  true
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Policies\\Microsoft\\Windows\\Explorer",
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "DisableSearchBoxSuggestions",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\WerSvc",
+                             "Values":  [
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "Start",
+                                                "Data":  3,
+                                                "Exists":  true
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\AdvertisingInfo",
+                             "Values":  [
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "Enabled",
+                                                "Data":  0,
+                                                "Exists":  true
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\DataCollection",
+                             "Values":  [
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "AllowTelemetry",
+                                                "Data":  0,
+                                                "Exists":  true
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\DiagTrack",
+                             "Values":  [
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "Start",
+                                                "Data":  4,
+                                                "Exists":  true
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Policies\\Microsoft\\Windows\\WindowsCopilot",
+                             "OriginallyAbsent":  true,
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "TurnOffWindowsCopilot",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Microsoft\\InputPersonalization",
+                             "Values":  [
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "RestrictImplicitInkCollection",
+                                                "Data":  0,
+                                                "Exists":  true
+                                            },
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "RestrictImplicitTextCollection",
+                                                "Data":  0,
+                                                "Exists":  true
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\WSAIFabricSvc",
+                             "Values":  [
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "Start",
+                                                "Data":  2,
+                                                "Exists":  true
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\WindowsCopilot",
+                             "OriginallyAbsent":  true,
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "TurnOffWindowsCopilot",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "CopilotPWAPin",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  "DWord",
+                                                "Name":  "HideFileExt",
+                                                "Data":  1,
+                                                "Exists":  true
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "RecallPin",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "ShowCopilotButton",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "ShowCopilotNudges",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "ShowSyncProviderNotifications",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "Start_AccountNotifications",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "Start_IrisRecommendations",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "Start_TrackProgs",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "TaskbarCompanion",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Spynet",
+                             "OriginallyAbsent":  true,
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "SubmitSamplesConsent",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         },
+                         {
+                             "SubKeys":  [
+
+                                         ],
+                             "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\CloudContent",
+                             "OriginallyAbsent":  true,
+                             "Values":  [
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "DisableCopilotPinScreen",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            },
+                                            {
+                                                "Kind":  null,
+                                                "Name":  "DisableGetStarted",
+                                                "Data":  null,
+                                                "Exists":  false
+                                            }
+                                        ],
+                             "Exists":  true
+                         }
+                     ],
+    "ComputerName":  "runnervm6bgbx",
+    "BackupType":  "RegistryState",
+    "CreatedBy":  "Win11Debloat",
+    "Version":  "1.0",
+    "Target":  "CurrentUser:runneradmin",
+    "SelectedFeatures":  [
+                             "RemoveApps",
+                             "DisableRecall",
+                             "ShowKnownFileExt",
+                             "DisableCopilot",
+                             "DisableWidgets",
+                             "DisableBing",
+                             "DisableLockscreenTips",
+                             "DisableAISvcAutoStart",
+                             "DisableEdgeAds",
+                             "DisableTelemetry",
+                             "DisableSuggestions",
+                             "DisableModernStandbyNetworking",
+                             "DisableStoreSearchSuggestions"
+                         ],
+    "CreatedAt":  "2026-12-23T20:05:22.6835156-08:00"
+}
