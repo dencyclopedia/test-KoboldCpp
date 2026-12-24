@@ -1,0 +1,50 @@
+﻿ControlType.Text |  | Win11Debloat
+ControlType.Button | KofiBtn | Support the creator
+ControlType.Text | KofiIcon | 
+ControlType.Button | SettingsBtn | Settings
+ControlType.Text |  | 
+ControlType.Button | MenuBtn | Options
+ControlType.Text |  | 
+ControlType.Button | CloseBtn | Close
+ControlType.Text |  | 
+ControlType.TabItem | HomeTab | Home
+ControlType.Text |  | Welcome to Win11Debloat
+ControlType.Text |  | Your clean Windows experience is just a few clicks away!
+ControlType.Text |  | What user do you want to apply changes to?
+ControlType.ComboBox | UserSelectionCombo | Apply Changes To
+ControlType.Text | UsernameTextBoxPlaceholder | Enter username
+ControlType.Edit | OtherUsernameTextBox | Enter username
+ControlType.Text |  | 
+ControlType.Button | HomeDefaultModeBtn | Default Mode
+ControlType.Text |  | 
+ControlType.Text |  | Default Mode
+ControlType.Button | HomeStartBtn | Custom Mode
+ControlType.Text |  | 
+ControlType.Text |  | Custom Mode
+ControlType.TabItem |  | App Removal
+ControlType.TabItem |  | Tweaks
+ControlType.TabItem | DeploymentSettingsTab | Deployment Settings
+ControlType.Text |  | Deployment Settings
+ControlType.Text |  | Configure how the selected changes will be applied to your system
+ControlType.Text |  | Changes will be applied to
+ControlType.Text | UserSelectionDescription | The current user: runneradmin
+ControlType.Text |  | Apps will be removed for
+ControlType.ComboBox | AppRemovalScopeCombo | App Removal Scope
+ControlType.Text | AppRemovalScopeDescription | Apps will be removed for all users and from the Windows image to prevent reinstallation for new users.
+ControlType.Text |  | Options
+ControlType.CheckBox | RegistryBackupCheckBox | Create a registry backup (Recommended)
+ControlType.Text |  | Create a registry backup (Recommended)
+ControlType.CheckBox | RestorePointCheckBox | Create a system restore point (Recommended)
+ControlType.Text |  | Create a system restore point (Recommended)
+ControlType.CheckBox | RestartExplorerCheckBox | Restart the Windows Explorer process to apply most changes immediately
+ControlType.Text |  | Restart the Windows Explorer process to apply most changes immediately
+ControlType.Button | ReviewChangesBtn | Review selected changes
+ControlType.Button | DeploymentApplyBtn | Apply Changes
+ControlType.Text |  | 
+ControlType.Text |  | Apply Changes
+ControlType.Button | PreviousBtn | Back
+ControlType.Text |  | 
+ControlType.Text |  | Back
+ControlType.Button | NextBtn | Next
+ControlType.Text |  | Next
+ControlType.Text |  | 

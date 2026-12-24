@@ -1,0 +1,83 @@
+﻿{
+    "machine":  {
+                    "os":  "Microsoft Windows Server 2025 Datacenter",
+                    "edition":  "ServerDatacenter",
+                    "build":  "26100.34034",
+                    "displayVersion":  "24H2",
+                    "arch":  "AMD64",
+                    "ramGB":  16,
+                    "cpus":  4,
+                    "psVersion":  "5.1.26100.34029",
+                    "user":  "runnervm8z2it\\runneradmin",
+                    "isAdmin":  true,
+                    "session":  2,
+                    "explorerSessions":  [
+                                             2
+                                         ],
+                    "executionPolicy":  "Unrestricted",
+                    "runner":  "GitHub Actions 1000003142",
+                    "image":  "win25-vs2026",
+                    "imageVersion":  "20261213.340.1"
+                },
+    "download":  {
+                     "firstStatus":  301,
+                     "firstLocation":  "https://github.com/Raphire/Win11Debloat/releases/latest/download/Get.ps1",
+                     "server":  "cloudflare",
+                     "getPs1Sha256":  "E0803C7B3E47D54E9C58552C320FE37187703A007C4A3017F042592826BAB188",
+                     "getPs1Bytes":  11100,
+                     "releaseTag":  "2026.12.09",
+                     "zipballUrl":  "https://api.github.com/repos/Raphire/Win11Debloat/zipball/2026.12.09",
+                     "zipSha256":  "115626DFDCD676A4ADF2E63E4BC19E1C9269DFBF721A13F6325E645FA2AF3B96",
+                     "zipBytes":  965092,
+                     "zipTopFolder":  "Raphire-Win11Debloat-3e508dc",
+                     "files":  496,
+                     "ps1Sha256":  "6D6624732E3D8B0BCC88107BCA07AD8AE6F20012AFF86C02EE6EDC31D6E121DA"
+                 },
+    "whatIf":  {
+                   "seconds":  2,
+                   "lines":  112,
+                   "registryUnchanged":  true
+               },
+    "gui":  {
+                "windowFound":  true,
+                "tourSeconds":  124
+            },
+    "apply":  {
+                  "path":  "gui",
+                  "pressed":  true,
+                  "restorePointDialog":  "answered Yes (continue without a restore point)",
+                  "seconds":  57,
+                  "result":  "Changes Applied with Errors"
+              },
+    "userDataFiles":  [
+                          "%LOCALAPPDATA%\\Win11Debloat\\LastUsedSettings.json (4093 bytes)",
+                          "%LOCALAPPDATA%\\Win11Debloat\\Backups\\Win11Debloat-RegistryBackup-20261224_040409.json (47212 bytes)",
+                          "%LOCALAPPDATA%\\Win11Debloat\\Logs\\Win11Debloat.log (7504 bytes)"
+                      ],
+    "writtenFiles":  [
+
+                     ],
+    "restorePoints":  "unavailable: This functionality is not supported on this operating system.",
+    "oneLiner":  {
+                     "seconds":  13,
+                     "exited":  true,
+                     "dns":  [
+                                 "api.github.com",
+                                 "debloat.raphi.re",
+                                 "github.com",
+                                 "odc.officeapps.live.com",
+                                 "officeclient.microsoft.com",
+                                 "release-assets.githubusercontent.com",
+                                 "runnervm8z2it",
+                                 "runnervm8z2it.kqii2xrrqy4erebya3sugia5ma.xx.internal.cloudapp.net"
+                             ],
+                     "tempFolder":  [
+
+                                    ],
+                     "localAppDataFolder":  [
+                                                "Backups",
+                                                "Logs",
+                                                "LastUsedSettings.json"
+                                            ]
+                 }
+}

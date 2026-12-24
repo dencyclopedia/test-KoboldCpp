@@ -1,0 +1,55 @@
+[04:00:24] Machine info
+[04:00:27] {"os":"Microsoft Windows Server 2025 Datacenter","edition":"ServerDatacenter","build":"26100.34034","displayVersion":"24H2","arch":"AMD64","ramGB":16,"cpus":4,"psVersion":"5.1.26100.34029","user":"runnervm8z2it\\runneradmin","isAdmin":true,"session":2,"explorerSessions":[2],"executionPolicy":"Unrestricted","runner":"GitHub Actions 1000003142","image":"win25-vs2026","imageVersion":"20261213.340.1"}
+[04:00:27] ChangeDisplaySettings 1600x900 -> 0
+[04:00:30] screen now 1600x900
+[04:00:30] closed System Properties notice
+[04:00:30] no first-run privacy page
+[04:00:30] Download chain
+[04:00:45] {"firstStatus":301,"firstLocation":"https://github.com/Raphire/Win11Debloat/releases/latest/download/Get.ps1","server":"cloudflare","getPs1Sha256":"E0803C7B3E47D54E9C58552C320FE37187703A007C4A3017F042592826BAB188","getPs1Bytes":11100,"releaseTag":"2026.12.09","zipballUrl":"https://api.github.com/repos/Raphire/Win11Debloat/zipball/2026.12.09","zipSha256":"115626DFDCD676A4ADF2E63E4BC19E1C9269DFBF721A13F6325E645FA2AF3B96","zipBytes":965092,"zipTopFolder":"Raphire-Win11Debloat-3e508dc","files":496,"ps1Sha256":"6D6624732E3D8B0BCC88107BCA07AD8AE6F20012AFF86C02EE6EDC31D6E121DA"}
+[04:00:45] snapshot: before
+[04:01:06] screenshot b01-desktop
+[04:01:09] screenshot b02-start-menu
+[04:01:10] WhatIf dry run
+[04:01:12] {"seconds":2,"lines":112,"registryUnchanged":true}
+[04:01:28] GUI started (pid 7760) window found: True
+[04:01:36] screenshot g01-home
+[04:01:52] press 'Custom Setup' -> False
+[04:01:58] screenshot g02-apps
+[04:02:13] press 'Only show installed apps' -> False
+[04:02:24] screenshot g03-apps-installed
+[04:02:39] press 'Only show installed apps' -> False
+[04:02:42] press 'Next' -> True
+[04:02:47] screenshot g04-tweaks
+[04:02:53] screenshot g04b-tweaks-scrolled
+[04:02:53] press 'Next' -> True
+[04:02:58] screenshot g05-deployment
+[04:03:16] press 'Review selected changes' -> False
+[04:03:20] screenshot g06-review
+[04:03:28] press 'Options' -> True
+[04:03:30] screenshot g07-options-menu
+[04:03:34] Default mode via GUI
+[04:03:42] GUI started (pid 7016) window found: True
+[04:03:50] press 'Default Mode' -> True
+[04:03:56] screenshot g08-default-mode
+[04:03:57] press 'Review selected changes' -> True
+[04:04:01] screenshot g09-default-review
+[04:04:09] press 'Apply Changes' -> True
+[04:04:12] screenshot g10-applying
+[04:04:13] screenshot g10b-restore-point-failed
+[04:04:13] press 'Yes' -> True
+[04:04:55] screenshot g11-applying-later
+[04:05:08] screenshot g12-done
+[04:05:11] press 'Close' -> True
+[04:05:16] {"path":"gui","pressed":true,"restorePointDialog":"answered Yes (continue without a restore point)","seconds":57,"result":"Changes Applied with Errors"}
+[04:05:32] screenshot a01-desktop
+[04:05:35] screenshot a02-start-menu
+[04:05:46] screenshot a03-settings-diagnostics
+[04:05:53] screenshot a04-settings-taskbar
+[04:05:53] snapshot: after
+[04:06:10] diff: 92 registry values changed, 1 packages removed (all users)
+[04:06:10] CLI menu
+[04:06:27] screenshot c01-cli-menu
+[04:06:27] One-liner
+[04:06:40] screenshot l01-oneliner
+[04:06:40] {"seconds":13,"exited":true,"dns":["api.github.com","debloat.raphi.re","github.com","odc.officeapps.live.com","officeclient.microsoft.com","release-assets.githubusercontent.com","runnervm8z2it","runnervm8z2it.kqii2xrrqy4erebya3sugia5ma.xx.internal.cloudapp.net"],"tempFolder":[],"localAppDataFolder":["Backups","Logs","LastUsedSettings.json"]}
+[04:06:40] done

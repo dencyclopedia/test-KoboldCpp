@@ -1,0 +1,704 @@
+﻿ControlType.Text |  | Win11Debloat
+ControlType.Button | KofiBtn | Support the creator
+ControlType.Text | KofiIcon | 
+ControlType.Button | SettingsBtn | Settings
+ControlType.Text |  | 
+ControlType.Button | MenuBtn | Options
+ControlType.Text |  | 
+ControlType.Button | CloseBtn | Close
+ControlType.Text |  | 
+ControlType.TabItem | HomeTab | Home
+ControlType.Text |  | Welcome to Win11Debloat
+ControlType.Text |  | Your clean Windows experience is just a few clicks away!
+ControlType.Text |  | What user do you want to apply changes to?
+ControlType.ComboBox | UserSelectionCombo | Apply Changes To
+ControlType.Text | UsernameTextBoxPlaceholder | Enter username
+ControlType.Edit | OtherUsernameTextBox | Enter username
+ControlType.Text |  | 
+ControlType.Button | HomeDefaultModeBtn | Default Mode
+ControlType.Text |  | 
+ControlType.Text |  | Default Mode
+ControlType.Button | HomeStartBtn | Custom Mode
+ControlType.Text |  | 
+ControlType.Text |  | Custom Mode
+ControlType.TabItem |  | App Removal
+ControlType.Text |  | App Removal
+ControlType.Text |  | Select which apps you want to remove
+ControlType.Button | PresetsBtn | App Presets
+ControlType.Text |  | Quick Select
+ControlType.Text | PresetsArrow | 
+ControlType.Button | ClearAppSelectionBtn | Clear Selection
+ControlType.Text |  | 
+ControlType.Text |  | Clear Selection
+ControlType.CheckBox | OnlyInstalledAppsBox | Only show installed apps
+ControlType.Text |  | Only show installed apps
+ControlType.Text | AppSearchPlaceholder | Search apps...
+ControlType.Edit | AppSearchBox | Search app
+ControlType.Text |  | 
+ControlType.Text |  | Name
+ControlType.Text | SortArrowName | 
+ControlType.Text |  | Description
+ControlType.Text | SortArrowDescription | 
+ControlType.Text |  | App ID
+ControlType.Text | SortArrowAppId | 
+ControlType.CheckBox |  | 3D Builder
+ControlType.Text |  | 3D Builder
+ControlType.Text |  | Basic 3D modeling software (discontinued)
+ControlType.Text |  | Microsoft.3DBuilder
+ControlType.CheckBox |  | 3D Viewer
+ControlType.Text |  | 3D Viewer
+ControlType.Text |  | Viewer for 3D models (discontinued)
+ControlType.Text |  | Microsoft.Microsoft3DViewer
+ControlType.CheckBox |  | Acer Care Center
+ControlType.Text |  | Acer Care Center
+ControlType.Text |  | Acer device information, diagnostics, and maintenance tools
+ControlType.Text |  | AcerIncorporated.AcerCareCenterS
+ControlType.CheckBox |  | Acer Product Registration
+ControlType.Text |  | Acer Product Registration
+ControlType.Text |  | Acer product registration app
+ControlType.Text |  | AcerIncorporated.AcerRegistration
+ControlType.CheckBox |  | ACG Player
+ControlType.Text |  | ACG Player
+ControlType.Text |  | Play local audio and video with subtitles and DLNA streaming
+ControlType.Text |  | ACGMediaPlayer
+ControlType.CheckBox |  | Actipro apps (Code Writer)
+ControlType.Text |  | Actipro apps (Code Writer)
+ControlType.Text |  | Actipro apps, including the Code Writer text and code editor
+ControlType.Text |  | ActiproSoftwareLLC
+ControlType.CheckBox |  | Adobe Express Photos
+ControlType.Text |  | Adobe Express Photos
+ControlType.Text |  | Edit photos, remove objects and backgrounds, and annotate screenshots
+ControlType.Text |  | AdobeSystemsIncorporated.AdobePhotoshopExpress
+ControlType.CheckBox |  | Amazon
+ControlType.Text |  | Amazon
+ControlType.Text |  | Amazon shopping app
+ControlType.Text |  | Amazon.com.Amazon
+ControlType.CheckBox |  | Asphalt 8: Airborne
+ControlType.Text |  | Asphalt 8: Airborne
+ControlType.Text |  | Arcade racing with cars, motorcycles, and multiplayer races
+ControlType.Text |  | Asphalt8Airborne
+ControlType.CheckBox |  | ASUS GlideX
+ControlType.Text |  | ASUS GlideX
+ControlType.Text |  | ASUS app for screen sharing and file transfer between devices
+ControlType.Text |  | B9ECED6F.Glidex
+ControlType.CheckBox |  | ASUS ScreenXpert
+ControlType.Text |  | ASUS ScreenXpert
+ControlType.Text |  | ASUS window management and ScreenPad controls on supported models
+ControlType.Text |  | B9ECED6F.ScreenPadMaster
+ControlType.CheckBox |  | Autodesk SketchBook
+ControlType.Text |  | Autodesk SketchBook
+ControlType.Text |  | Legacy Autodesk drawing and sketching app (discontinued)
+ControlType.Text |  | AutodeskSketchBook
+ControlType.CheckBox |  | Bubble Witch 3 Saga
+ControlType.Text |  | Bubble Witch 3 Saga
+ControlType.Text |  | Bubble-shooting puzzle game with magical challenges
+ControlType.Text |  | king.com.BubbleWitch3Saga
+ControlType.CheckBox |  | Caesars Casino - Casino Slots Game
+ControlType.Text |  | Caesars Casino - Casino Slots Game
+ControlType.Text |  | Casino slot machine game
+ControlType.Text |  | CaesarsSlotsFreeCasino
+ControlType.CheckBox |  | Calculator
+ControlType.Text |  | Calculator
+ControlType.Text |  | Basic, scientific, and graphing calculations, plus unit conversions
+ControlType.Text |  | Microsoft.WindowsCalculator
+ControlType.CheckBox |  | Camera
+ControlType.Text |  | Camera
+ControlType.Text |  | Take photos and record videos with a built-in or connected camera
+ControlType.Text |  | Microsoft.WindowsCamera
+ControlType.CheckBox |  | Candy Crush Saga
+ControlType.Text |  | Candy Crush Saga
+ControlType.Text |  | Match-three candy puzzle game
+ControlType.Text |  | king.com.CandyCrushSaga
+ControlType.CheckBox |  | Candy Crush Soda Saga
+ControlType.Text |  | Candy Crush Soda Saga
+ControlType.Text |  | Match-three candy puzzles with soda-themed levels and game modes
+ControlType.Text |  | king.com.CandyCrushSodaSaga
+ControlType.CheckBox |  | Clock
+ControlType.Text |  | Clock
+ControlType.Text |  | App for alarms, timers, stopwatch, and focus sessions
+ControlType.Text |  | Microsoft.WindowsAlarms
+ControlType.CheckBox |  | Cooking Fever
+ControlType.Text |  | Cooking Fever
+ControlType.Text |  | Cooking and restaurant time-management game
+ControlType.Text |  | COOKINGFEVER
+ControlType.CheckBox |  | Copilot+ AI Hub
+ControlType.Text |  | Copilot+ AI Hub
+ControlType.Text |  | Explore AI features and apps for Copilot+ PCs
+ControlType.Text |  | Microsoft.Windows.AIHub
+ControlType.CheckBox |  | Cortana
+ControlType.Text |  | Cortana
+ControlType.Text |  | Microsoft Cortana voice assistant (discontinued)
+ControlType.Text |  | Microsoft.549981C3F5F10
+ControlType.CheckBox |  | CyberLink Media Suite
+ControlType.Text |  | CyberLink Media Suite
+ControlType.Text |  | Multimedia software suite (often preinstalled by OEMs)
+ControlType.Text |  | CyberLinkMediaSuiteEssentials
+ControlType.CheckBox |  | Dell Digital Delivery
+ControlType.Text |  | Dell Digital Delivery
+ControlType.Text |  | Dell OEM software for delivering pre-purchased software (discontinued)
+ControlType.Text |  | DellInc.DellDigitalDelivery
+ControlType.CheckBox |  | Dell Mobile Connect
+ControlType.Text |  | Dell Mobile Connect
+ControlType.Text |  | Connect Android phones and iPhones to a Dell PC (discontinued)
+ControlType.Text |  | DellInc.DellMobileConnect
+ControlType.CheckBox |  | Dell SupportAssist
+ControlType.Text |  | Dell SupportAssist
+ControlType.Text |  | Dell OEM support, diagnostic, and update tool
+ControlType.Text |  | DellInc.DellSupportAssistforPCs
+ControlType.CheckBox |  | Dev Home
+ControlType.Text |  | Dev Home
+ControlType.Text |  | Developer dashboard and tool configuration utility (discontinued)
+ControlType.Text |  | Microsoft.Windows.DevHome
+ControlType.CheckBox |  | Disney Magic Kingdoms
+ControlType.Text |  | Disney Magic Kingdoms
+ControlType.Text |  | Disney theme park building game
+ControlType.Text |  | DisneyMagicKingdoms
+ControlType.CheckBox |  | Disney+
+ControlType.Text |  | Disney+
+ControlType.Text |  | Disney+ streaming service app
+ControlType.Text |  | Disney.37853FC22B2CE
+ControlType.CheckBox |  | Drawboard PDF
+ControlType.Text |  | Drawboard PDF
+ControlType.Text |  | View, edit, and annotate PDF documents with a pen, touch, or mouse
+ControlType.Text |  | DrawboardPDF
+ControlType.CheckBox |  | Duolingo
+ControlType.Text |  | Duolingo
+ControlType.Text |  | Language learning app
+ControlType.Text |  | Duolingo-LearnLanguagesforFree
+ControlType.CheckBox |  | Facebook
+ControlType.Text |  | Facebook
+ControlType.Text |  | Facebook social media app
+ControlType.Text |  | FACEBOOK.FACEBOOK
+ControlType.CheckBox |  | Family
+ControlType.Text |  | Family
+ControlType.Text |  | App for managing family screen time, content filters, and activity reports
+ControlType.Text |  | MicrosoftCorporationII.MicrosoftFamily
+ControlType.CheckBox |  | FarmVille 2: Country Escape
+ControlType.Text |  | FarmVille 2: Country Escape
+ControlType.Text |  | Farming simulation game
+ControlType.Text |  | FarmVille2CountryEscape
+ControlType.CheckBox |  | Feedback Hub
+ControlType.Text |  | Feedback Hub
+ControlType.Text |  | App for providing feedback to Microsoft on Windows
+ControlType.Text |  | Microsoft.WindowsFeedbackHub
+ControlType.CheckBox |  | Flipboard
+ControlType.Text |  | Flipboard
+ControlType.Text |  | News and social network aggregator styled as a magazine
+ControlType.CheckBox |  | Game Bar
+ControlType.Text |  | Game Bar
+ControlType.Text |  | This app provides an in-game overlay and integration with Xbox services. This app is required for certain games. Warning: Uninstalling this app may reduce game performance on PCs with certain modern processors.
+ControlType.Text |  | Microsoft.XboxGamingOverlay
+ControlType.CheckBox |  | Game Speech Window
+ControlType.Text |  | Game Speech Window
+ControlType.Text |  | Speech-to-text and text-to-speech for chat in supported games. Warning: This Windows component can be difficult to reinstall after removal
+ControlType.Text |  | Microsoft.XboxSpeechToTextOverlay
+ControlType.CheckBox |  | Get Help
+ControlType.Text |  | Get Help
+ControlType.Text |  | Required for some Windows 11 Troubleshooters and support interactions
+ControlType.Text |  | Microsoft.GetHelp
+ControlType.CheckBox |  | Hidden City: Hidden Object Adventure
+ControlType.Text |  | Hidden City: Hidden Object Adventure
+ControlType.Text |  | Hidden object puzzle adventure game
+ControlType.Text |  | HiddenCity
+ControlType.CheckBox |  | HP
+ControlType.Text |  | HP
+ControlType.Text |  | HP device settings, support, and printer features on supported devices
+ControlType.Text |  | AD2F1837.myHP
+ControlType.CheckBox |  | HP AI Experience Center
+ControlType.Text |  | HP AI Experience Center
+ControlType.Text |  | HP app preinstalled on select HP AI PCs
+ControlType.Text |  | AD2F1837.HPAIExperienceCenter
+ControlType.CheckBox |  | HP Connected Music
+ControlType.Text |  | HP Connected Music
+ControlType.Text |  | Legacy HP app for local music, iTunes libraries, and streaming services
+ControlType.Text |  | AD2F1837.HPConnectedMusic
+ControlType.CheckBox |  | HP Connected Photo
+ControlType.Text |  | HP Connected Photo
+ControlType.Text |  | Legacy HP app for photo syncing, Snapfish sharing, and print orders
+ControlType.Text |  | AD2F1837.HPConnectedPhotopoweredbySnapfish
+ControlType.CheckBox |  | HP Desktop Support Utilities
+ControlType.Text |  | HP Desktop Support Utilities
+ControlType.Text |  | Displays the HP PC model, serial number, and BIOS information
+ControlType.Text |  | AD2F1837.HPDesktopSupportUtilities
+ControlType.CheckBox |  | HP Easy Clean
+ControlType.Text |  | HP Easy Clean
+ControlType.Text |  | Temporarily disables input devices for cleaning
+ControlType.Text |  | AD2F1837.HPEasyClean
+ControlType.CheckBox |  | HP File Viewer
+ControlType.Text |  | HP File Viewer
+ControlType.Text |  | HP file viewer; supported formats are unverified
+ControlType.Text |  | AD2F1837.HPFileViewer
+ControlType.CheckBox |  | HP JumpStarts
+ControlType.Text |  | HP JumpStarts
+ControlType.Text |  | HP PC setup, product registration, and app recommendations
+ControlType.Text |  | AD2F1837.HPJumpStarts
+ControlType.CheckBox |  | HP OMEN Gaming Hub
+ControlType.Text |  | HP OMEN Gaming Hub
+ControlType.Text |  | HP gaming hub for performance monitoring and device settings
+ControlType.Text |  | AD2F1837.OMENCommandCenter
+ControlType.CheckBox |  | HP PC Hardware Diagnostics Windows
+ControlType.Text |  | HP PC Hardware Diagnostics Windows
+ControlType.Text |  | Tests PC hardware, such as memory and storage, to help diagnose faults
+ControlType.Text |  | AD2F1837.HPPCHardwareDiagnosticsWindows
+ControlType.CheckBox |  | HP PC Privacy Settings
+ControlType.Text |  | HP PC Privacy Settings
+ControlType.Text |  | Manage privacy and data-sharing preferences for HP apps
+ControlType.Text |  | AD2F1837.HPPrivacySettings
+ControlType.CheckBox |  | HP Power Manager
+ControlType.Text |  | HP Power Manager
+ControlType.Text |  | Monitor battery health and manage charging settings on supported HP laptops
+ControlType.Text |  | AD2F1837.HPPowerManager
+ControlType.CheckBox |  | HP QuickDrop
+ControlType.Text |  | HP QuickDrop
+ControlType.Text |  | HP OEM software for quick file transfer between devices (discontinued)
+ControlType.Text |  | AD2F1837.HPQuickDrop
+ControlType.CheckBox |  | HP QuickTouch
+ControlType.Text |  | HP QuickTouch
+ControlType.Text |  | HP QuickTouch component; exact functionality is unverified
+ControlType.Text |  | AD2F1837.HPQuickTouch
+ControlType.CheckBox |  | HP Registration
+ControlType.Text |  | HP Registration
+ControlType.Text |  | HP OEM software for product registration
+ControlType.Text |  | AD2F1837.HPRegistration
+ControlType.CheckBox |  | HP Smart
+ControlType.Text |  | HP Smart
+ControlType.Text |  | Print, scan, and manage supported HP printers
+ControlType.Text |  | AD2F1837.HPPrinterControl
+ControlType.CheckBox |  | HP Support Assistant
+ControlType.Text |  | HP Support Assistant
+ControlType.Text |  | HP OEM software for support, updates, and troubleshooting
+ControlType.Text |  | AD2F1837.HPSupportAssistant
+ControlType.CheckBox |  | HP Sure Shield AI
+ControlType.Text |  | HP Sure Shield AI
+ControlType.Text |  | HP utility; exact functionality is unverified
+ControlType.Text |  | AD2F1837.HPSureShieldAI
+ControlType.CheckBox |  | HP System Information
+ControlType.Text |  | HP System Information
+ControlType.Text |  | AD2F1837.HPSystemInformation
+ControlType.CheckBox |  | HP Welcome
+ControlType.Text |  | HP Welcome
+ControlType.Text |  | HP welcome and support app
+ControlType.Text |  | AD2F1837.HPWelcome
+ControlType.CheckBox |  | HP WorkWell
+ControlType.Text |  | HP WorkWell
+ControlType.Text |  | Break reminders, stretching exercises, and tips for healthier PC use (discontinued)
+ControlType.Text |  | AD2F1837.HPWorkWell
+ControlType.CheckBox |  | Hulu
+ControlType.Text |  | Hulu
+ControlType.Text |  | Hulu streaming service app
+ControlType.Text |  | HULULLC.HULUPLUS
+ControlType.CheckBox |  | iHeart: Radio, Music, Podcasts
+ControlType.Text |  | iHeart: Radio, Music, Podcasts
+ControlType.Text |  | Stream live radio, music, and podcasts
+ControlType.Text |  | iHeartRadio
+ControlType.CheckBox |  | Instagram
+ControlType.Text |  | Instagram
+ControlType.Text |  | Instagram social media app
+ControlType.Text |  | Facebook.Instagram
+ControlType.CheckBox |  | Journal
+ControlType.Text |  | Journal
+ControlType.Text |  | Take handwritten notes and draw sketches with a digital pen
+ControlType.Text |  | Microsoft.MicrosoftJournal
+ControlType.CheckBox |  | Lenovo Smart Appearance
+ControlType.Text |  | Lenovo Smart Appearance
+ControlType.Text |  | Lenovo camera effects and video call enhancements
+ControlType.Text |  | E0469640.SmartAppearance
+ControlType.CheckBox |  | Lenovo Vantage
+ControlType.Text |  | Lenovo Vantage
+ControlType.Text |  | Lenovo OEM hub app for device settings, updates, and support
+ControlType.Text |  | E046963F.LenovoCompanion
+ControlType.CheckBox |  | Lenovo Vantage Service
+ControlType.Text |  | Lenovo Vantage Service
+ControlType.Text |  | Background service component for Lenovo Vantage
+ControlType.Text |  | LenovoCompanyLimited.LenovoVantageService
+ControlType.CheckBox |  | LG Monitor App Installer
+ControlType.Text |  | LG Monitor App Installer
+ControlType.Text |  | Installs compatible LG monitor utilities. Windows Update may reinstall it when an LG monitor is connected
+ControlType.Text |  | LGElectronics.LGMonitorApp
+ControlType.CheckBox |  | LinkedIn
+ControlType.Text |  | LinkedIn
+ControlType.Text |  | LinkedIn professional networking app
+ControlType.Text |  | LinkedInforWindows
+ControlType.CheckBox |  | Mail and Calendar
+ControlType.Text |  | Mail and Calendar
+ControlType.Text |  | Mail and Calendar app suite (discontinued)
+ControlType.Text |  | Microsoft.windowscommunicationsapps
+ControlType.CheckBox |  | Maps
+ControlType.Text |  | Maps
+ControlType.Text |  | Maps and navigation app (discontinued)
+ControlType.Text |  | Microsoft.WindowsMaps
+ControlType.CheckBox |  | March of Empires
+ControlType.Text |  | March of Empires
+ControlType.Text |  | Strategy game
+ControlType.Text |  | MarchofEmpires
+ControlType.CheckBox |  | Media Player
+ControlType.Text |  | Media Player
+ControlType.Text |  | Play local audio and video files and organize your music library
+ControlType.Text |  | Microsoft.ZuneMusic
+ControlType.CheckBox |  | Microsoft 365 Companions
+ControlType.Text |  | Microsoft 365 Companions
+ControlType.Text |  | Taskbar companions for Microsoft 365 calendars, people, and files (retiring)
+ControlType.Text |  | Microsoft.M365Companions
+ControlType.CheckBox |  | Microsoft 365 Copilot
+ControlType.Text |  | Microsoft 365 Copilot
+ControlType.Text |  | AI chat, content creation, file search, and access to Microsoft 365 apps
+ControlType.Text |  | Microsoft.MicrosoftOfficeHub
+ControlType.CheckBox |  | Microsoft Bing
+ControlType.Text |  | Microsoft Bing
+ControlType.Text |  | This app integrates Web Search from Microsoft Bing into Windows Search
+ControlType.Text |  | Microsoft.BingSearch
+ControlType.CheckBox |  | Microsoft Clipchamp
+ControlType.Text |  | Microsoft Clipchamp
+ControlType.Text |  | Create and edit videos with trimming, captions, and audio
+ControlType.Text |  | Clipchamp.Clipchamp
+ControlType.CheckBox |  | Microsoft Copilot
+ControlType.Text |  | Microsoft Copilot
+ControlType.Text |  | AI assistant for answering questions, drafting text, and generating images
+ControlType.Text |  | XP9CXNGPPJ97XX
+ControlType.CheckBox |  | Microsoft Edge
+ControlType.Text |  | Microsoft Edge
+ControlType.Text |  | Windows' default browser, WARNING: Removing this app also removes the only browser from Windows Sandbox and could affect other apps
+ControlType.Text |  | Microsoft.Edge, XPFFTQ037JWMHS
+ControlType.CheckBox |  | Microsoft Store
+ControlType.Text |  | Microsoft Store
+ControlType.Text |  | Install and update Windows apps and games. Warning: Removing the Store can make app installation and recovery more difficult
+ControlType.Text |  | Microsoft.WindowsStore
+ControlType.CheckBox |  | Microsoft Teams (New)
+ControlType.Text |  | Microsoft Teams (New)
+ControlType.Text |  | Chat, calls, and meetings for work, school, and personal accounts
+ControlType.Text |  | MSTeams
+ControlType.CheckBox |  | Microsoft Teams (Old)
+ControlType.Text |  | Microsoft Teams (Old)
+ControlType.Text |  | Legacy Teams client for personal chats and calls
+ControlType.Text |  | MicrosoftTeams
+ControlType.CheckBox |  | Microsoft To Do
+ControlType.Text |  | Microsoft To Do
+ControlType.Text |  | To-do list and task management app
+ControlType.Text |  | Microsoft.Todos
+ControlType.CheckBox |  | Microsoft Translator
+ControlType.Text |  | Microsoft Translator
+ControlType.Text |  | Translation app from Microsoft (discontinued)
+ControlType.Text |  | Microsoft.BingTranslator
+ControlType.CheckBox |  | Microsoft Whiteboard
+ControlType.Text |  | Microsoft Whiteboard
+ControlType.Text |  | Digital collaborative whiteboard app
+ControlType.Text |  | Microsoft.Whiteboard
+ControlType.CheckBox |  | Mixed Reality Portal
+ControlType.Text |  | Mixed Reality Portal
+ControlType.Text |  | Portal for Windows Mixed Reality headsets (deprecated)
+ControlType.Text |  | Microsoft.MixedReality.Portal
+ControlType.CheckBox |  | Mobile devices
+ControlType.Text |  | Mobile devices
+ControlType.Text |  | Mobile device integration with File Explorer and camera features
+ControlType.Text |  | MicrosoftWindows.CrossDevice
+ControlType.CheckBox |  | Mobile Plans
+ControlType.Text |  | Mobile Plans
+ControlType.Text |  | Choose a mobile data plan for a compatible PC with a supported SIM
+ControlType.Text |  | Microsoft.OneConnect
+ControlType.CheckBox |  | Money
+ControlType.Text |  | Money
+ControlType.Text |  | Finance news and tracking app from Microsoft
+ControlType.Text |  | Microsoft.BingFinance
+ControlType.CheckBox |  | Movies & TV
+ControlType.Text |  | Movies & TV
+ControlType.Text |  | App for playing purchased video content (new rentals and purchases have been discontinued)
+ControlType.Text |  | Microsoft.ZuneVideo
+ControlType.CheckBox |  | MSI Center
+ControlType.Text |  | MSI Center
+ControlType.Text |  | MSI device settings and performance monitoring
+ControlType.Text |  | 9426MICRO-STARINTERNATION.MSICenter
+ControlType.CheckBox |  | MSI Center Pro
+ControlType.Text |  | MSI Center Pro
+ControlType.Text |  | MSI device settings, diagnostics, and performance optimization
+ControlType.Text |  | 9426MICRO-STARINTERNATION.BusinessCenter
+ControlType.CheckBox |  | MSN Food & Drink
+ControlType.Text |  | MSN Food & Drink
+ControlType.Text |  | Recipes and food news (discontinued)
+ControlType.Text |  | Microsoft.BingFoodAndDrink
+ControlType.CheckBox |  | MSN Health & Fitness
+ControlType.Text |  | MSN Health & Fitness
+ControlType.Text |  | Health and fitness tracking/news (discontinued)
+ControlType.Text |  | Microsoft.BingHealthAndFitness
+ControlType.CheckBox |  | MSN Sports
+ControlType.Text |  | MSN Sports
+ControlType.Text |  | Sports news and scores (discontinued)
+ControlType.Text |  | Microsoft.BingSports
+ControlType.CheckBox |  | MSN Travel
+ControlType.Text |  | MSN Travel
+ControlType.Text |  | Travel planning and news (discontinued)
+ControlType.Text |  | Microsoft.BingTravel
+ControlType.CheckBox |  | MyASUS
+ControlType.Text |  | MyASUS
+ControlType.Text |  | ASUS device settings, diagnostics, and support, including battery and fan controls on supported models
+ControlType.Text |  | B9ECED6F.ASUSPCAssistant
+ControlType.CheckBox |  | Netflix
+ControlType.Text |  | Netflix
+ControlType.Text |  | Netflix streaming service app
+ControlType.Text |  | 4DF9E0F8.Netflix
+ControlType.CheckBox |  | Network Speed Test
+ControlType.Text |  | Network Speed Test
+ControlType.Text |  | Measure download and upload speeds and network latency
+ControlType.Text |  | Microsoft.NetworkSpeedTest
+ControlType.CheckBox |  | News
+ControlType.Text |  | News
+ControlType.Text |  | Personalized news feeds and breaking-news alerts
+ControlType.Text |  | Microsoft.BingNews
+ControlType.CheckBox |  | Notepad
+ControlType.Text |  | Notepad
+ControlType.Text |  | Create and edit plain-text files, notes, and scripts
+ControlType.Text |  | Microsoft.WindowsNotepad
+ControlType.CheckBox |  | NYT Crossword
+ControlType.Text |  | NYT Crossword
+ControlType.Text |  | New York Times crossword puzzle app
+ControlType.Text |  | NYTCrossword
+ControlType.CheckBox |  | One Calendar
+ControlType.Text |  | One Calendar
+ControlType.Text |  | View and manage calendars from multiple accounts in one place
+ControlType.Text |  | OneCalendar
+ControlType.CheckBox |  | OneDrive
+ControlType.Text |  | OneDrive
+ControlType.Text |  | Sync and back up files with OneDrive cloud storage
+ControlType.Text |  | Microsoft.OneDrive
+ControlType.CheckBox |  | OneNote for Windows 10
+ControlType.Text |  | OneNote for Windows 10
+ControlType.Text |  | Digital note-taking app (Universal Windows Platform version; discontinued)
+ControlType.Text |  | Microsoft.Office.OneNote
+ControlType.CheckBox |  | Operator messages
+ControlType.Text |  | Operator messages
+ControlType.Text |  | Receive data-plan and billing SMS on cellular-capable PCs; cannot send messages
+ControlType.Text |  | Microsoft.Messaging
+ControlType.CheckBox |  | Outlook
+ControlType.Text |  | Outlook
+ControlType.Text |  | Email and calendar app for Microsoft and other supported accounts
+ControlType.Text |  | Microsoft.OutlookForWindows
+ControlType.CheckBox |  | Paint
+ControlType.Text |  | Paint
+ControlType.Text |  | Draw, crop, resize, and edit images
+ControlType.Text |  | Microsoft.Paint
+ControlType.CheckBox |  | Paint 3D
+ControlType.Text |  | Paint 3D
+ControlType.Text |  | 3D drawing app (discontinued)
+ControlType.Text |  | Microsoft.MSPaint
+ControlType.CheckBox |  | Pandora
+ControlType.Text |  | Pandora
+ControlType.Text |  | Pandora music streaming app
+ControlType.Text |  | PandoraMediaInc
+ControlType.CheckBox |  | PC Manager
+ControlType.Text |  | PC Manager
+ControlType.Text |  | Microsoft PC Manager system cleanup and optimization tool (often preinstalled)
+ControlType.Text |  | Microsoft.PCManager, Microsoft.MicrosoftPCManager
+ControlType.CheckBox |  | People
+ControlType.Text |  | People
+ControlType.Text |  | Stores and organizes contacts for Mail and Calendar (discontinued)
+ControlType.Text |  | Microsoft.People
+ControlType.CheckBox |  | Phone Link
+ControlType.Text |  | Phone Link
+ControlType.Text |  | Connect an Android phone or iPhone to receive notifications, view messages, and make calls on your PC
+ControlType.Text |  | Microsoft.YourPhone
+ControlType.CheckBox |  | Photos
+ControlType.Text |  | Photos
+ControlType.Text |  | View and organize photos and videos, and edit pictures
+ControlType.Text |  | Microsoft.Windows.Photos
+ControlType.CheckBox |  | Phototastic Collage
+ControlType.Text |  | Phototastic Collage
+ControlType.Text |  | Photo collage creation app
+ControlType.Text |  | PhototasticCollage
+ControlType.CheckBox |  | Picsart - Photo Studio
+ControlType.Text |  | Picsart - Photo Studio
+ControlType.Text |  | Photo editing and creative app
+ControlType.Text |  | PicsArt-PhotoStudio
+ControlType.CheckBox |  | Polarr Pro Photo Editor
+ControlType.Text |  | Polarr Pro Photo Editor
+ControlType.Text |  | Edit photos with filters, color adjustments, and selective masks
+ControlType.Text |  | PolarrPhotoEditorAcademicEdition
+ControlType.CheckBox |  | Power Automate
+ControlType.Text |  | Power Automate
+ControlType.Text |  | Automate repetitive PC tasks with desktop workflows
+ControlType.Text |  | Microsoft.PowerAutomateDesktop
+ControlType.CheckBox |  | Power BI
+ControlType.Text |  | Power BI
+ControlType.Text |  | Business analytics service client (discontinued)
+ControlType.Text |  | Microsoft.MicrosoftPowerBIForWindows
+ControlType.CheckBox |  | Prime Video
+ControlType.Text |  | Prime Video
+ControlType.Text |  | Amazon Prime Video streaming service app
+ControlType.Text |  | AmazonVideo.PrimeVideo
+ControlType.CheckBox |  | Print 3D
+ControlType.Text |  | Print 3D
+ControlType.Text |  | Prepare 3D models for printing (deprecated)
+ControlType.Text |  | Microsoft.Print3D
+ControlType.CheckBox |  | Quick Assist
+ControlType.Text |  | Quick Assist
+ControlType.Text |  | Screen sharing and remote control for PC troubleshooting
+ControlType.Text |  | MicrosoftCorporationII.QuickAssist
+ControlType.CheckBox |  | Remote Desktop
+ControlType.Text |  | Remote Desktop
+ControlType.Text |  | Remote Desktop client app (Microsoft Store version; discontinued)
+ControlType.Text |  | Microsoft.RemoteDesktop
+ControlType.CheckBox |  | Royal Revolt! / Royal Revolt 2
+ControlType.Text |  | Royal Revolt! / Royal Revolt 2
+ControlType.Text |  | Lead troops and cast spells to conquer castles in action strategy battles
+ControlType.Text |  | flaregamesGmbH.RoyalRevolt
+ControlType.CheckBox |  | Samsung Bixby
+ControlType.Text |  | Samsung Bixby
+ControlType.Text |  | Voice commands for apps, files, and settings on supported Galaxy Books
+ControlType.Text |  | SAMSUNGELECTRONICSCO.LTD.Bixby
+ControlType.CheckBox |  | Samsung Flow
+ControlType.Text |  | Samsung Flow
+ControlType.Text |  | Samsung phone-to-PC connectivity, file sharing, and notification syncing
+ControlType.Text |  | SAMSUNGELECTRONICSCoLtd.SamsungFlux
+ControlType.CheckBox |  | Samsung Galaxy Book Experience
+ControlType.Text |  | Samsung Galaxy Book Experience
+ControlType.Text |  | Samsung app launcher and feature guides for Galaxy Book
+ControlType.Text |  | SAMSUNGELECTRONICSCO.LTD.SamsungWelcome
+ControlType.CheckBox |  | Samsung Gallery
+ControlType.Text |  | Samsung Gallery
+ControlType.Text |  | Samsung photo and video gallery
+ControlType.Text |  | SAMSUNGELECTRONICSCO.LTD.PCGallery
+ControlType.CheckBox |  | Samsung Live Wallpaper
+ControlType.Text |  | Samsung Live Wallpaper
+ControlType.Text |  | Static and animated wallpapers for Samsung Galaxy Books
+ControlType.Text |  | Sidia.LiveWallpaper
+ControlType.CheckBox |  | Samsung Multi control
+ControlType.Text |  | Samsung Multi control
+ControlType.Text |  | Samsung keyboard and mouse sharing across compatible Galaxy devices
+ControlType.Text |  | SAMSUNGELECTRONICSCoLtd.MultiControl
+ControlType.CheckBox |  | Samsung Notes
+ControlType.Text |  | Samsung Notes
+ControlType.Text |  | Notes, handwriting, and PDF annotation on supported Galaxy Books
+ControlType.Text |  | SAMSUNGELECTRONICSCoLtd.SamsungNotes
+ControlType.CheckBox |  | Samsung PENUP
+ControlType.Text |  | Samsung PENUP
+ControlType.Text |  | Samsung drawing and coloring app
+ControlType.Text |  | SAMSUNGELECTRONICSCO.LTD.PENUP
+ControlType.CheckBox |  | Samsung Quick Share
+ControlType.Text |  | Samsung Quick Share
+ControlType.Text |  | Samsung app for file sharing between nearby devices
+ControlType.Text |  | SAMSUNGELECTRONICSCoLtd.SamsungQuickShare
+ControlType.CheckBox |  | Samsung Screen recorder
+ControlType.Text |  | Samsung Screen recorder
+ControlType.Text |  | Record the screen and webcam on supported Galaxy Books
+ControlType.Text |  | SAMSUNGELECTRONICSCO.LTD.SamsungScreenRecording
+ControlType.CheckBox |  | Samsung Second screen
+ControlType.Text |  | Samsung Second screen
+ControlType.Text |  | Samsung app for using a compatible Galaxy tablet as an additional PC display
+ControlType.Text |  | SAMSUNGELECTRONICSCoLtd.SecondScreen
+ControlType.CheckBox |  | Samsung SmartThings
+ControlType.Text |  | Samsung SmartThings
+ControlType.Text |  | Samsung app for connecting, monitoring, and controlling smart home devices
+ControlType.Text |  | SAMSUNGELECTRONICSCO.LTD.SmartThingsWindows
+ControlType.CheckBox |  | Samsung Studio
+ControlType.Text |  | Samsung Studio
+ControlType.Text |  | Samsung video editing app
+ControlType.Text |  | SAMSUNGELECTRONICSCO.LTD.SamsungStudio
+ControlType.CheckBox |  | Skype
+ControlType.Text |  | Skype
+ControlType.Text |  | Skype communication app, Universal Windows Platform version (discontinued)
+ControlType.Text |  | Microsoft.SkypeApp
+ControlType.CheckBox |  | Sling TV
+ControlType.Text |  | Sling TV
+ControlType.Text |  | Live TV streaming service app
+ControlType.Text |  | SlingTV
+ControlType.CheckBox |  | Snipping Tool
+ControlType.Text |  | Snipping Tool
+ControlType.Text |  | Capture, annotate, save, and share screenshots
+ControlType.Text |  | Microsoft.ScreenSketch
+ControlType.CheckBox |  | Solitaire & Casual Games
+ControlType.Text |  | Solitaire & Casual Games
+ControlType.Text |  | Collection of solitaire card games
+ControlType.Text |  | Microsoft.MicrosoftSolitaireCollection
+ControlType.CheckBox |  | Sound Recorder
+ControlType.Text |  | Sound Recorder
+ControlType.Text |  | Record and play audio from a microphone
+ControlType.Text |  | Microsoft.WindowsSoundRecorder
+ControlType.CheckBox |  | Spotify
+ControlType.Text |  | Spotify
+ControlType.Text |  | Stream music and podcasts and manage playlists
+ControlType.Text |  | SpotifyAB.SpotifyMusic
+ControlType.CheckBox |  | Start Experiences App
+ControlType.Text |  | Start Experiences App
+ControlType.Text |  | This app powers Windows Widgets (My Feed)
+ControlType.Text |  | Microsoft.StartExperiencesApp
+ControlType.CheckBox |  | Sticky Notes
+ControlType.Text |  | Sticky Notes
+ControlType.Text |  | Create desktop notes and sync them across devices
+ControlType.Text |  | Microsoft.MicrosoftStickyNotes
+ControlType.CheckBox |  | Surface
+ControlType.Text |  | Surface
+ControlType.Text |  | Surface device settings and support, including smart charging controls on supported models
+ControlType.Text |  | Microsoft.SurfaceHub
+ControlType.CheckBox |  | Sway
+ControlType.Text |  | Sway
+ControlType.Text |  | Create and share interactive presentations, reports, and stories
+ControlType.Text |  | Microsoft.Office.Sway
+ControlType.CheckBox |  | Terminal
+ControlType.Text |  | Terminal
+ControlType.Text |  | Default terminal app in windows 11 (Command Prompt, PowerShell, WSL), WARNING: Do not remove if you launched Win11Debloat from Windows Terminal, as this will cause the script to fail.
+ControlType.Text |  | Microsoft.WindowsTerminal
+ControlType.CheckBox |  | TikTok
+ControlType.Text |  | TikTok
+ControlType.Text |  | TikTok short-form video app
+ControlType.Text |  | BytedancePte.Ltd.TikTok
+ControlType.CheckBox |  | Tips
+ControlType.Text |  | Tips
+ControlType.Text |  | Tips and guides for using Windows features (deprecated)
+ControlType.Text |  | Microsoft.Getstarted
+ControlType.CheckBox |  | TuneIn Radio
+ControlType.Text |  | TuneIn Radio
+ControlType.Text |  | Stream live radio, sports, news, and podcasts
+ControlType.Text |  | TuneInRadio
+ControlType.CheckBox |  | Weather
+ControlType.Text |  | Weather
+ControlType.Text |  | Weather forecast app from Microsoft
+ControlType.Text |  | Microsoft.BingWeather
+ControlType.CheckBox |  | Widgets Platform Runtime
+ControlType.Text |  | Widgets Platform Runtime
+ControlType.Text |  | Runtime required for Windows Widgets to function
+ControlType.Text |  | Microsoft.WidgetsPlatformRuntime
+ControlType.CheckBox |  | Windows App
+ControlType.Text |  | Windows App
+ControlType.Text |  | Remote desktop and cloud PC client (replaces the Remote Desktop app)
+ControlType.Text |  | MicrosoftCorporationII.Windows365
+ControlType.CheckBox |  | Windows Widgets
+ControlType.Text |  | Windows Widgets
+ControlType.Text |  | Helps deliver and update certain features, like Widgets, through the Microsoft Store
+ControlType.Text |  | MicrosoftWindows.Client.WebExperience
+ControlType.CheckBox |  | WinZip Universal
+ControlType.Text |  | WinZip Universal
+ControlType.Text |  | File compression and extraction utility (Universal Windows Platform version)
+ControlType.Text |  | WinZipUniversal
+ControlType.CheckBox |  | XBOX
+ControlType.Text |  | XBOX
+ControlType.Text |  | Xbox gaming app for Windows, required to install some PC games
+ControlType.Text |  | Microsoft.GamingApp
+ControlType.CheckBox |  | Xbox Console Companion
+ControlType.Text |  | Xbox Console Companion
+ControlType.Text |  | Old Xbox Console Companion App (discontinued)
+ControlType.Text |  | Microsoft.XboxApp
+ControlType.CheckBox |  | Xbox Game Overlay
+ControlType.Text |  | Xbox Game Overlay
+ControlType.Text |  | Game overlay that's part of Xbox Game Bar. This app is required for certain games. Warning: Uninstalling this app may reduce game performance on PCs with certain modern processors.
+ControlType.Text |  | Microsoft.XboxGameOverlay
+ControlType.CheckBox |  | Xbox Identity Provider
+ControlType.Text |  | Xbox Identity Provider
+ControlType.Text |  | Xbox sign-in framework, required for some games and Xbox services
+ControlType.Text |  | Microsoft.XboxIdentityProvider
+ControlType.CheckBox |  | Xbox Live (TCUI)
+ControlType.Text |  | Xbox Live (TCUI)
+ControlType.Text |  | Provides Xbox profile cards, invitations, and other in-game Xbox interfaces
+ControlType.Text |  | Microsoft.Xbox.TCUI
+ControlType.Text |  | 
+ControlType.Text |  | Loading apps...
+ControlType.Text | AppSelectionStatus | 0 apps selected for removal
+ControlType.Text |  | Legend:
+ControlType.Text |  | Recommended
+ControlType.Text |  | Optional
+ControlType.Text |  | Not Recommended
+ControlType.TabItem |  | Tweaks
+ControlType.TabItem | DeploymentSettingsTab | Deployment Settings
+ControlType.Button | PreviousBtn | Back
+ControlType.Text |  | 
+ControlType.Text |  | Back
+ControlType.Button | NextBtn | Next
+ControlType.Text |  | Next
+ControlType.Text |  | 

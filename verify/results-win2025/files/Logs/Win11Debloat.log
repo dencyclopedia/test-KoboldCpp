@@ -1,0 +1,193 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261224040113
+Username: runnervm8z2it\runneradmin
+RunAs User: runnervm8z2it\runneradmin
+Configuration Name: 
+Machine: runnervm8z2it (Microsoft Windows NT 10.0.26100.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1
+Process ID: 7760
+PSVersion: 5.1.26100.34029
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.34029
+BuildVersion: 10.0.26100.34029
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261224040335
+Username: runnervm8z2it\runneradmin
+RunAs User: runnervm8z2it\runneradmin
+Configuration Name: 
+Machine: runnervm8z2it (Microsoft Windows NT 10.0.26100.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\W11D\Win11Debloat.ps1
+Process ID: 7016
+PSVersion: 5.1.26100.34029
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.34029
+BuildVersion: 10.0.26100.34029
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Selected user mode: current user (runneradmin)
+> Creating registry backup...
+Backup successfully created: C:\Users\runneradmin\AppData\Local\Win11Debloat\Backups\Win11Debloat-RegistryBackup-20261224_040409.json
+
+> Creating a system restore point...
+**********************
+Command start time: 20261224040409
+**********************
+PS>TerminatingError(Get-ItemProperty): "The running command stopped because the preference variable "ErrorActionPreference" or common parameter is set to Stop: Cannot find path 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\SystemRestore' because it does not exist."
+Error: Unable to determine whether System Restore is enabled: Cannot find path 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\SystemRestore' because it does not exist.
+Warning: Continuing without restore point
+
+> Removing selected apps for all users...
+83 apps selected for removal
+Removing Microsoft.3DBuilder
+Removing Microsoft.Microsoft3DViewer
+Removing ACGMediaPlayer
+Removing ActiproSoftwareLLC
+Removing AdobeSystemsIncorporated.AdobePhotoshopExpress
+Removing Amazon.com.Amazon
+Removing Asphalt8Airborne
+Removing AutodeskSketchBook
+Removing king.com.BubbleWitch3Saga
+Removing CaesarsSlotsFreeCasino
+Removing king.com.CandyCrushSaga
+Removing king.com.CandyCrushSodaSaga
+Removing Microsoft.WindowsAlarms
+Removing COOKINGFEVER
+Removing Microsoft.Windows.AIHub
+Removing Microsoft.549981C3F5F10
+Removing CyberLinkMediaSuiteEssentials
+Removing Microsoft.Windows.DevHome
+Removing DisneyMagicKingdoms
+Removing Disney.37853FC22B2CE
+Removing DrawboardPDF
+Removing Duolingo-LearnLanguagesforFree
+Removing FACEBOOK.FACEBOOK
+Removing MicrosoftCorporationII.MicrosoftFamily
+Removing FarmVille2CountryEscape
+Removing Microsoft.WindowsFeedbackHub
+Removing Flipboard
+Removing HiddenCity
+Removing HULULLC.HULUPLUS
+Removing iHeartRadio
+Removing Facebook.Instagram
+Removing Microsoft.MicrosoftJournal
+Removing LinkedInforWindows
+Removing Microsoft.WindowsMaps
+Removing MarchofEmpires
+Removing Microsoft.MicrosoftOfficeHub
+Removing Clipchamp.Clipchamp
+Removing XP9CXNGPPJ97XX
+Removing MSTeams
+Removing MicrosoftTeams
+Removing Microsoft.Todos
+Removing Microsoft.BingTranslator
+Removing Microsoft.MixedReality.Portal
+Removing Microsoft.OneConnect
+Removing Microsoft.BingFinance
+Removing Microsoft.ZuneVideo
+Removing Microsoft.BingFoodAndDrink
+Removing Microsoft.BingHealthAndFitness
+Removing Microsoft.BingSports
+Removing Microsoft.BingTravel
+Removing 4DF9E0F8.Netflix
+Removing Microsoft.NetworkSpeedTest
+Removing Microsoft.BingNews
+Removing NYTCrossword
+Removing OneCalendar
+Removing Microsoft.Office.OneNote
+Removing Microsoft.Messaging
+Removing PandoraMediaInc
+Removing Microsoft.PCManager
+Removing Microsoft.MicrosoftPCManager
+Removing PhototasticCollage
+Removing PicsArt-PhotoStudio
+Removing PolarrPhotoEditorAcademicEdition
+Removing Microsoft.PowerAutomateDesktop
+Removing Microsoft.MicrosoftPowerBIForWindows
+Removing AmazonVideo.PrimeVideo
+Removing Microsoft.Print3D
+Removing MicrosoftCorporationII.QuickAssist
+Removing flaregamesGmbH.RoyalRevolt
+Removing Sidia.LiveWallpaper
+Removing Microsoft.SkypeApp
+Removing SlingTV
+Removing Microsoft.MicrosoftSolitaireCollection
+Removing Microsoft.WindowsSoundRecorder
+Removing SpotifyAB.SpotifyMusic
+Removing Microsoft.MicrosoftStickyNotes
+Removing Microsoft.Office.Sway
+Removing BytedancePte.Ltd.TikTok
+Removing Microsoft.Getstarted
+Removing TuneInRadio
+Removing Microsoft.BingWeather
+Removing WinZipUniversal
+Removing Microsoft.XboxApp
+
+> Disabling Windows Recall...
+The operation completed successfully.
+
+> Enabling file extensions for known file types...
+The operation completed successfully.
+
+> Disabling Microsoft Copilot...
+The operation completed successfully.
+Removing Microsoft.Copilot
+Removing XP9CXNGPPJ97XX
+
+> Disabling widgets on the taskbar & lock screen...
+Removing Microsoft.StartExperiencesApp
+Removing MicrosoftWindows.Client.WebExperience
+Removing Microsoft.WidgetsPlatformRuntime
+
+> Disabling Bing web search & Copilot integration in Windows search...
+The operation completed successfully.
+Removing Microsoft.BingSearch
+
+> Disabling tips & tricks on the lock screen...
+The operation completed successfully.
+
+> Preventing AI service from starting automatically...
+The operation completed successfully.
+
+> Disabling ads, suggestions and the MSN news feed in Microsoft Edge...
+The operation completed successfully.
+
+> Disabling telemetry and diagnostic data collection...
+The operation completed successfully.
+> Disabling telemetry scheduled tasks...
+Scheduled Task \Microsoft\Windows\Application Experience\Microsoft Compatibility Appraiser not found
+Scheduled Task \Microsoft\Windows\Application Experience\Microsoft Compatibility Appraiser Exp is already disabled
+Scheduled Task \Microsoft\Windows\Application Experience\ProgramDataUpdater not found
+Scheduled Task \Microsoft\Windows\Application Experience\StartupAppTask is already disabled
+Scheduled Task \Microsoft\Windows\Customer Experience Improvement Program\Consolidator is already disabled
+Scheduled Task \Microsoft\Windows\Customer Experience Improvement Program\UsbCeip is already disabled
+Scheduled Task \Microsoft\Windows\DiskDiagnostic\Microsoft-Windows-DiskDiagnosticDataCollector is already disabled
+Scheduled Task \Microsoft\Windows\Autochk\Proxy is already disabled
+
+> Disabling tips, tricks, suggestions and ads throughout Windows...
+The operation completed successfully.
+
+> Disabling network connectivity during Modern Standby...
+The operation completed successfully.
+
+> Disabling Microsoft Store search suggestions for user runneradmin...
+Unable to find Store app database for user runneradmin, creating it now to prevent Windows from creating it later...
+Disabled Microsoft Store search suggestions for user runneradmin
+
+
+WARNING: 1 feature change(s) failed. See output above for details.
+
+Script completed with 1 error(s).
+**********************
+Windows PowerShell transcript end
+End time: 20261224040511
+**********************
